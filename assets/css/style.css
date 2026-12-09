@@ -798,6 +798,9 @@ input {
 .brand-heading h1 {
   margin: 14px 0 20px;
 }
+.brands-page .brands-grid .card[hidden] {
+  display: none;
+}
 .brand-back {
   color: #914c65;
   font-size: 13px;
