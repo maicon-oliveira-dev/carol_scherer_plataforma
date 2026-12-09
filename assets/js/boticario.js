@@ -1,31 +1,75 @@
 (() => {
   "use strict";
 
-  const fields = ["sku", "nome", "descricao", "categoria", "apresentacao", "linha", "tipo", "volume", "imagemOficial"];
-  const imagePath = /^assets\/images\/catalogos\/boticario\/(?:[A-Z]\d{5}\.(?:avif|jpe?g|png|webp)|foto-pendente\.webp)$/;
+  const fields = [
+    "sku",
+    "nome",
+    "descricao",
+    "categoria",
+    "apresentacao",
+    "linha",
+    "tipo",
+    "volume",
+    "imagemOficial",
+  ];
+  const imagePath =
+    /^assets\/images\/catalogos\/boticario\/(?:[A-Z]\d{5}\.(?:avif|jpe?g|png|webp)|foto-pendente\.webp)$/;
   // Tons escritos nos nomes do catálogo sem a indicação “Tom”.
   const namedShades = {
-    B59051: "Red Velvet", B59052: "Pink Hibiscus", B59053: "Caramel Classic",
+    B59051: "Red Velvet",
+    B59052: "Pink Hibiscus",
+    B59053: "Caramel Classic",
     B58981: "Invisível",
-    B52794: "Cor 1 (tons 100–150)", B52795: "Cor 2 (tons 160–220)",
-    B52798: "Cor 3 (tons 220–260)", B52797: "Cor 4 (tons 270–330)",
-    B50706: "Rose", B51179: "Brown", B50705: "Coral", B50704: "Berry",
-    B59134: "Gold", B85668: "Rose", B85666: "Pink Hit", B85667: "Cherry Hit",
+    B52794: "Cor 1 (tons 100–150)",
+    B52795: "Cor 2 (tons 160–220)",
+    B52798: "Cor 3 (tons 220–260)",
+    B52797: "Cor 4 (tons 270–330)",
+    B50706: "Rose",
+    B51179: "Brown",
+    B50705: "Coral",
+    B50704: "Berry",
+    B59134: "Gold",
+    B85668: "Rose",
+    B85666: "Pink Hit",
+    B85667: "Cherry Hit",
   };
 
   function validate(manifest, seen = new Set()) {
-    if (!manifest || manifest.versao !== 1 || typeof manifest.ativo !== "boolean" || !Array.isArray(manifest.produtos)) {
+    if (
+      !manifest ||
+      manifest.versao !== 1 ||
+      typeof manifest.ativo !== "boolean" ||
+      !Array.isArray(manifest.produtos)
+    ) {
       throw new Error("Manifesto O Boticário v1 inválido.");
     }
 
     manifest.produtos.forEach((product, index) => {
       const row = index + 1;
-      if (!product || Object.keys(product).length !== fields.length || !fields.every((field) =>
-        Object.hasOwn(product, field) && typeof product[field] === "string" && product[field].trim() && product[field] === product[field].trim())) {
-        throw new Error(`Produto O Boticário ${row}: campos obrigatórios inválidos.`);
+      if (
+        !product ||
+        Object.keys(product).length !== fields.length ||
+        !fields.every(
+          (field) =>
+            Object.hasOwn(product, field) &&
+            typeof product[field] === "string" &&
+            product[field].trim() &&
+            product[field] === product[field].trim(),
+        )
+      ) {
+        throw new Error(
+          `Produto O Boticário ${row}: campos obrigatórios inválidos.`,
+        );
       }
-      if (!/^B\d{5}$/.test(product.sku) || seen.has(product.sku) || fields.some((field) => /[<>]/.test(product[field])) || !imagePath.test(product.imagemOficial)) {
-        throw new Error(`Produto O Boticário ${row}: SKU, texto ou imagem inválidos.`);
+      if (
+        !/^B\d{5}$/.test(product.sku) ||
+        seen.has(product.sku) ||
+        fields.some((field) => /[<>]/.test(product[field])) ||
+        !imagePath.test(product.imagemOficial)
+      ) {
+        throw new Error(
+          `Produto O Boticário ${row}: SKU, texto ou imagem inválidos.`,
+        );
       }
       seen.add(product.sku);
     });
@@ -82,11 +126,15 @@
   ];
 
   async function load() {
-    const results = await Promise.allSettled(manifests.map(async (path) => {
-      const response = await fetch(new URL(path, root), { cache: "no-cache" });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      return response.json();
-    }));
+    const results = await Promise.allSettled(
+      manifests.map(async (path) => {
+        const response = await fetch(new URL(path, root), {
+          cache: "no-cache",
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      }),
+    );
     const products = [];
     let seen = new Set();
     results.forEach((result, index) => {
@@ -99,7 +147,10 @@
           seen = batchSeen;
         }
       } catch (error) {
-        console.error(`Catálogo O Boticário: falha no manifesto ${manifests[index]}.`, error);
+        console.error(
+          `Catálogo O Boticário: falha no manifesto ${manifests[index]}.`,
+          error,
+        );
       }
     });
     return products.map((product) => ({
@@ -111,7 +162,10 @@
       line: product.linha,
       productType: product.tipo,
       volume: product.volume,
-      shade: product.nome.match(/\bTom (\d+[A-Z])\b/u)?.[1] || namedShades[product.sku] || "",
+      shade:
+        product.nome.match(/\bTom (\d+[A-Z])\b/u)?.[1] ||
+        namedShades[product.sku] ||
+        "",
       shortDescription: product.descricao,
       image: product.imagemOficial,
     }));
