@@ -1,0 +1,206 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-135151",
+      "sku": "135151",
+      "nome": "Advance Techniques Nutrição Completa Shampoo",
+      "volume": "700 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/135151.webp"
+    },
+    {
+      "id": "produto-135127",
+      "sku": "135127",
+      "nome": "Advance Techniques Nutrição Completa Condicionador",
+      "volume": "700 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/135127.webp"
+    },
+    {
+      "id": "produto-160278",
+      "sku": "160278",
+      "nome": "Advance Techniques Cachos Poderosos Shampoo",
+      "volume": "300 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/160278.webp"
+    },
+    {
+      "id": "produto-160281",
+      "sku": "160281",
+      "nome": "Advance Techniques Cachos Poderosos Condicionador",
+      "volume": "250 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/160281.webp"
+    },
+    {
+      "id": "produto-160279",
+      "sku": "160279",
+      "nome": "Advance Techniques Cachos Poderosos Shampoo",
+      "volume": "700 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/160279.webp"
+    },
+    {
+      "id": "produto-160280",
+      "sku": "160280",
+      "nome": "Advance Techniques Cachos Poderosos Condicionador",
+      "volume": "700 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/160280.webp"
+    },
+    {
+      "id": "produto-160277",
+      "sku": "160277",
+      "nome": "Advance Techniques Cachos Poderosos Creme para Pentear",
+      "volume": "250 ml",
+      "tipo": "Creme para pentear",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Creme para Pentear.",
+      "imagemOficial": "assets/images/catalogos/avon/160277.webp"
+    },
+    {
+      "id": "produto-164957",
+      "sku": "164957",
+      "nome": "Advance Techniques Cachos Poderosos Máscara de Tratamento",
+      "volume": "150 g",
+      "tipo": "Máscara capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Máscara de Tratamento.",
+      "imagemOficial": "assets/images/catalogos/avon/164957.webp"
+    },
+    {
+      "id": "produto-193725",
+      "sku": "193725",
+      "nome": "Advance Techniques Cachos Poderosos Loção de Tratamento Day After em Spray",
+      "volume": "200 ml",
+      "tipo": "Loção capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Loção de Tratamento Day After em Spray.",
+      "imagemOficial": "assets/images/catalogos/avon/193725.webp"
+    },
+    {
+      "id": "produto-135947",
+      "sku": "135947",
+      "nome": "Advance Techniques Ultra Liso Shampoo",
+      "volume": "300 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Ultra Liso Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/135947.webp"
+    },
+    {
+      "id": "produto-135124",
+      "sku": "135124",
+      "nome": "Advance Techniques Ultra Liso Condicionador",
+      "volume": "250 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Ultra Liso Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/135124.webp"
+    },
+    {
+      "id": "produto-167757",
+      "sku": "167757",
+      "nome": "Advance Techniques Crespos Empoderados Shampoo",
+      "volume": "700 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Crespos Empoderados Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/167757.webp"
+    },
+    {
+      "id": "produto-167758",
+      "sku": "167758",
+      "nome": "Advance Techniques Crespos Empoderados Condicionador",
+      "volume": "700 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Crespos Empoderados Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/167758.webp"
+    },
+    {
+      "id": "produto-136202",
+      "sku": "136202",
+      "nome": "Avon Disney Sabonetes em Barra Mickey e Amigos",
+      "volume": "3 × 50 g",
+      "tipo": "Sabonete em barra",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Disney Sabonetes em Barra Mickey e Amigos.",
+      "imagemOficial": "assets/images/catalogos/avon/136202.webp"
+    },
+    {
+      "id": "produto-136208",
+      "sku": "136208",
+      "nome": "Avon Disney Sabonetes em Barra Minnie",
+      "volume": "3 × 50 g",
+      "tipo": "Sabonete em barra",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Disney Sabonetes em Barra Minnie.",
+      "imagemOficial": "assets/images/catalogos/avon/136208.webp"
+    },
+    {
+      "id": "produto-136203",
+      "sku": "136203",
+      "nome": "Avon Disney Sabonetes em Barra Frozen",
+      "volume": "3 × 50 g",
+      "tipo": "Sabonete em barra",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Disney Sabonetes em Barra Frozen.",
+      "imagemOficial": "assets/images/catalogos/avon/136203.webp"
+    },
+    {
+      "id": "produto-136200",
+      "sku": "136200",
+      "nome": "Avon Disney Sabonetes em Barra Avengers",
+      "volume": "3 × 50 g",
+      "tipo": "Sabonete em barra",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Disney Sabonetes em Barra Avengers.",
+      "imagemOficial": "assets/images/catalogos/avon/136200.webp"
+    },
+    {
+      "id": "produto-247120",
+      "sku": "247120",
+      "nome": "Avon Disney Sabonetes em Barra Toy Story",
+      "volume": "3 × 50 g",
+      "tipo": "Sabonete em barra",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Disney Sabonetes em Barra Toy Story.",
+      "imagemOficial": "assets/images/catalogos/avon/247120.webp"
+    },
+    {
+      "id": "produto-219312",
+      "sku": "219312",
+      "nome": "Avon Disney Colônia Homem-Aranha",
+      "volume": "70 ml",
+      "tipo": "Colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Disney Colônia Homem-Aranha.",
+      "imagemOficial": "assets/images/catalogos/avon/219312.webp"
+    },
+    {
+      "id": "produto-152071",
+      "sku": "152071",
+      "nome": "Avon Disney Colônia Branca de Neve",
+      "volume": "70 ml",
+      "tipo": "Colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Disney Colônia Branca de Neve.",
+      "imagemOficial": "assets/images/catalogos/avon/152071.webp"
+    }
+  ]
+}

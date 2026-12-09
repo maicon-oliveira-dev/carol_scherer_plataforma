@@ -1,0 +1,253 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-135223",
+      "sku": "135223",
+      "nome": "Avon Brow Boost Gel para Sobrancelhas Incolor",
+      "volume": "3,3 g",
+      "tipo": "Gel para sobrancelhas",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Brow Boost Gel para Sobrancelhas Incolor.",
+      "imagemOficial": "assets/images/catalogos/avon/135223.webp"
+    },
+    {
+      "id": "produto-152722",
+      "sku": "152722",
+      "nome": "Avon Exxtravagant Máscara para Cílios à Prova D’Água",
+      "volume": "9,5 ml",
+      "tipo": "Máscara para cílios",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Exxtravagant Máscara para Cílios à Prova D’Água.",
+      "imagemOficial": "assets/images/catalogos/avon/152722.webp"
+    },
+    {
+      "id": "produto-152716",
+      "sku": "152716",
+      "nome": "Avon Exxtravagant Máscara para Cílios",
+      "volume": "9,5 ml",
+      "tipo": "Máscara para cílios",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Exxtravagant Máscara para Cílios.",
+      "imagemOficial": "assets/images/catalogos/avon/152716.webp"
+    },
+    {
+      "id": "power-stay-delineador-liquido-72h",
+      "nome": "Avon Power Stay Delineador Líquido para Olhos 72h",
+      "volume": "3,5 ml",
+      "tipo": "Delineador líquido",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Delineador Líquido para Olhos 72h.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-delineador-liquido-72h.webp",
+      "tons": [
+        {
+          "nome": "Vermelho Cereja",
+          "sku": "139328"
+        },
+        {
+          "nome": "Marrom Café",
+          "sku": "139325"
+        },
+        {
+          "nome": "Ouro Poderoso",
+          "sku": "152758"
+        },
+        {
+          "nome": "Cobre Inspirador",
+          "sku": "152759"
+        },
+        {
+          "nome": "Lima Guerreira",
+          "sku": "152760"
+        },
+        {
+          "nome": "Lilás Empoderado",
+          "sku": "152761"
+        }
+      ]
+    },
+    {
+      "id": "produto-174928",
+      "sku": "174928",
+      "nome": "Color Trend Brilho Labial Moranguinho",
+      "volume": "10 g",
+      "tipo": "Brilho labial",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Brilho Labial Moranguinho.",
+      "imagemOficial": "assets/images/catalogos/avon/174928.webp"
+    },
+    {
+      "id": "color-trend-esmalte-moranguinho",
+      "nome": "Color Trend Esmalte Coleção Moranguinho",
+      "volume": "7 ml",
+      "tipo": "Esmalte",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Esmalte Coleção Moranguinho.",
+      "imagemOficial": "assets/images/catalogos/avon/color-trend-esmalte-moranguinho.webp",
+      "tons": [
+        {
+          "nome": "Rosê Sabe Tudo",
+          "sku": "189858"
+        },
+        {
+          "nome": "Pêssego Baby",
+          "sku": "189859"
+        },
+        {
+          "nome": "Quarta de Clássico",
+          "sku": "189857"
+        }
+      ]
+    },
+    {
+      "id": "color-trend-lapis-olhos-boca-moranguinho",
+      "nome": "Color Trend Lápis Delineador para Olhos e Boca Coleção Moranguinho",
+      "volume": "1,1 g",
+      "tipo": "Lápis para olhos e boca",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Lápis Delineador para Olhos e Boca Coleção Moranguinho.",
+      "imagemOficial": "assets/images/catalogos/avon/color-trend-lapis-olhos-boca-moranguinho.webp",
+      "tons": [
+        {
+          "nome": "Pink Dopamina",
+          "sku": "190149"
+        },
+        {
+          "nome": "Batida de Vinho",
+          "sku": "190151"
+        }
+      ]
+    },
+    {
+      "id": "produto-135721",
+      "sku": "135721",
+      "nome": "Color Trend Removedor de Esmalte",
+      "volume": "60 ml",
+      "tipo": "Removedor de esmalte",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Removedor de Esmalte.",
+      "imagemOficial": "assets/images/catalogos/avon/135721.webp"
+    },
+    {
+      "id": "produto-161078",
+      "sku": "161078",
+      "nome": "Avon Care Frutas Vermelhas Loção Corporal",
+      "volume": "700 ml",
+      "tipo": "Loção corporal",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Frutas Vermelhas Loção Corporal.",
+      "imagemOficial": "assets/images/catalogos/avon/161078.webp"
+    },
+    {
+      "id": "produto-196330",
+      "sku": "196330",
+      "nome": "Avon Care Footworks Goiaba e Maracujá Creme Hidratante para os Pés",
+      "volume": "80 g",
+      "tipo": "Creme para pés",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Footworks Goiaba e Maracujá Creme Hidratante para os Pés.",
+      "imagemOficial": "assets/images/catalogos/avon/196330.webp"
+    },
+    {
+      "id": "produto-196329",
+      "sku": "196329",
+      "nome": "Avon Care Footworks Goiaba e Maracujá Creme Esfoliante para os Pés",
+      "volume": "80 g",
+      "tipo": "Esfoliante para pés",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Footworks Goiaba e Maracujá Creme Esfoliante para os Pés.",
+      "imagemOficial": "assets/images/catalogos/avon/196329.webp"
+    },
+    {
+      "id": "produto-206233",
+      "sku": "206233",
+      "nome": "Avon Care Footworks Goiaba e Maracujá Spray Refrescante para os Pés",
+      "volume": "100 ml",
+      "tipo": "Spray para pés",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Footworks Goiaba e Maracujá Spray Refrescante para os Pés.",
+      "imagemOficial": "assets/images/catalogos/avon/206233.webp"
+    },
+    {
+      "id": "produto-136072",
+      "sku": "136072",
+      "nome": "Avon Care Sun+ Kids Protetor Solar com Cor FPS 50",
+      "volume": "120 g",
+      "tipo": "Protetor solar",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Sun+ Kids Protetor Solar com Cor FPS 50.",
+      "imagemOficial": "assets/images/catalogos/avon/136072.webp"
+    },
+    {
+      "id": "produto-136068",
+      "sku": "136068",
+      "nome": "Avon Care Sun+ Gel Hidratante Pós-Sol",
+      "volume": "120 g",
+      "tipo": "Pós-sol",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Sun+ Gel Hidratante Pós-Sol.",
+      "imagemOficial": "assets/images/catalogos/avon/136068.webp"
+    },
+    {
+      "id": "produto-169004",
+      "sku": "169004",
+      "nome": "Avon Care Intimate Sabonete Líquido Íntimo Gentle",
+      "volume": "125 ml",
+      "tipo": "Sabonete íntimo",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Intimate Sabonete Líquido Íntimo Gentle.",
+      "imagemOficial": "assets/images/catalogos/avon/169004.webp"
+    },
+    {
+      "id": "produto-169005",
+      "sku": "169005",
+      "nome": "Avon Care Intimate Sabonete Líquido Íntimo Active",
+      "volume": "125 ml",
+      "tipo": "Sabonete íntimo",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Intimate Sabonete Líquido Íntimo Active.",
+      "imagemOficial": "assets/images/catalogos/avon/169005.webp"
+    },
+    {
+      "id": "produto-169009",
+      "sku": "169009",
+      "nome": "Avon Care Intimate Sabonete Líquido Íntimo Hydrating",
+      "volume": "250 ml",
+      "tipo": "Sabonete íntimo",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Intimate Sabonete Líquido Íntimo Hydrating.",
+      "imagemOficial": "assets/images/catalogos/avon/169009.webp"
+    },
+    {
+      "id": "produto-152981",
+      "sku": "152981",
+      "nome": "Aquavibe Refrescantes Pretty Blue Body Splash",
+      "volume": "150 ml",
+      "tipo": "Body splash",
+      "categoria": "Perfumaria",
+      "descricao": "Aquavibe Refrescantes Pretty Blue Body Splash.",
+      "imagemOficial": "assets/images/catalogos/avon/152981.webp"
+    },
+    {
+      "id": "produto-135768",
+      "sku": "135768",
+      "nome": "Aquavibe Refrescantes Jabuticaba Body Splash",
+      "volume": "150 ml",
+      "tipo": "Body splash",
+      "categoria": "Perfumaria",
+      "descricao": "Aquavibe Refrescantes Jabuticaba Body Splash.",
+      "imagemOficial": "assets/images/catalogos/avon/135768.webp"
+    },
+    {
+      "id": "produto-135769",
+      "sku": "135769",
+      "nome": "Aquavibe Refrescantes Baby Smell Body Splash",
+      "volume": "150 ml",
+      "tipo": "Body splash",
+      "categoria": "Perfumaria",
+      "descricao": "Aquavibe Refrescantes Baby Smell Body Splash.",
+      "imagemOficial": "assets/images/catalogos/avon/135769.webp"
+    }
+  ]
+}

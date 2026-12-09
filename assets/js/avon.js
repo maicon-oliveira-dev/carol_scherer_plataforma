@@ -17,6 +17,12 @@
     "data/avon-lote-13.v1.json",
     "data/avon-lote-14.v1.json",
     "data/avon-lote-15.v1.json",
+    "data/avon-lote-16.v1.json",
+    "data/avon-lote-17.v1.json",
+    "data/avon-lote-18.v1.json",
+    "data/avon-lote-19.v1.json",
+    "data/avon-lote-20.v1.json",
+    "data/avon-lote-21.v1.json",
   ];
   const imagePath =
     /^assets\/images\/catalogos\/avon\/[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/;

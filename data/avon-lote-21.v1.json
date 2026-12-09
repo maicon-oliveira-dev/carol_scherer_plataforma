@@ -1,0 +1,146 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-135766",
+      "sku": "135766",
+      "nome": "Aquavibe Refrescantes Lavanda Body Splash",
+      "volume": "150 ml",
+      "tipo": "Body splash",
+      "categoria": "Perfumaria",
+      "descricao": "Aquavibe Refrescantes Lavanda Body Splash.",
+      "imagemOficial": "assets/images/catalogos/avon/135766.webp"
+    },
+    {
+      "id": "produto-135857",
+      "sku": "135857",
+      "nome": "Avon Imari Queen Deo Colônia",
+      "volume": "50 ml",
+      "tipo": "Deo colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Imari Queen Deo Colônia.",
+      "imagemOficial": "assets/images/catalogos/avon/135857.webp"
+    },
+    {
+      "id": "produto-135858",
+      "sku": "135858",
+      "nome": "Avon Imari Rouge Deo Colônia",
+      "volume": "50 ml",
+      "tipo": "Deo colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Imari Rouge Deo Colônia.",
+      "imagemOficial": "assets/images/catalogos/avon/135858.webp"
+    },
+    {
+      "id": "produto-136091",
+      "sku": "136091",
+      "nome": "Avon Imari Eclipse Deo Colônia",
+      "volume": "50 ml",
+      "tipo": "Deo colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Imari Eclipse Deo Colônia.",
+      "imagemOficial": "assets/images/catalogos/avon/136091.webp"
+    },
+    {
+      "id": "produto-152799",
+      "sku": "152799",
+      "nome": "Avon Imari Corset Deo Colônia",
+      "volume": "50 ml",
+      "tipo": "Deo colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Imari Corset Deo Colônia.",
+      "imagemOficial": "assets/images/catalogos/avon/152799.webp"
+    },
+    {
+      "id": "produto-156981",
+      "sku": "156981",
+      "nome": "Avon Imari Naturelle Deo Colônia",
+      "volume": "50 ml",
+      "tipo": "Deo colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Imari Naturelle Deo Colônia.",
+      "imagemOficial": "assets/images/catalogos/avon/156981.webp"
+    },
+    {
+      "id": "produto-245999",
+      "sku": "245999",
+      "nome": "Avon Iconic Collection Charisma Magnetic Deo Parfum",
+      "volume": "100 ml",
+      "tipo": "Deo parfum",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Iconic Collection Charisma Magnetic Deo Parfum.",
+      "imagemOficial": "assets/images/catalogos/avon/245999.webp"
+    },
+    {
+      "id": "produto-245994",
+      "sku": "245994",
+      "nome": "Avon Iconic Collection Sweet Honesty Fun Deo Parfum",
+      "volume": "100 ml",
+      "tipo": "Deo parfum",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Iconic Collection Sweet Honesty Fun Deo Parfum.",
+      "imagemOficial": "assets/images/catalogos/avon/245994.webp"
+    },
+    {
+      "id": "produto-245993",
+      "sku": "245993",
+      "nome": "Avon Iconic Collection Topaze Elegant Deo Parfum",
+      "volume": "100 ml",
+      "tipo": "Deo parfum",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Iconic Collection Topaze Elegant Deo Parfum.",
+      "imagemOficial": "assets/images/catalogos/avon/245993.webp"
+    },
+    {
+      "id": "produto-245995",
+      "sku": "245995",
+      "nome": "Avon Iconic Collection Toque de Amor Lovely Deo Parfum",
+      "volume": "100 ml",
+      "tipo": "Deo parfum",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Iconic Collection Toque de Amor Lovely Deo Parfum.",
+      "imagemOficial": "assets/images/catalogos/avon/245995.webp"
+    },
+    {
+      "id": "produto-136028",
+      "sku": "136028",
+      "nome": "Avon Care Gel Creme Facial Hidratante Matificante",
+      "volume": "20 g",
+      "tipo": "Gel creme facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Gel Creme Facial Hidratante Matificante.",
+      "imagemOficial": "assets/images/catalogos/avon/136028.webp"
+    },
+    {
+      "id": "produto-169002",
+      "sku": "169002",
+      "nome": "Avon Care Sérum Facial Hidratante Multibenefícios 6 em 1",
+      "volume": "30 g",
+      "tipo": "Sérum facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Sérum Facial Hidratante Multibenefícios 6 em 1.",
+      "imagemOficial": "assets/images/catalogos/avon/169002.webp"
+    },
+    {
+      "id": "produto-202626",
+      "sku": "202626",
+      "nome": "Avon Care Sérum Facial Antissinais 6 em 1",
+      "volume": "30 g",
+      "tipo": "Sérum facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Sérum Facial Antissinais 6 em 1.",
+      "imagemOficial": "assets/images/catalogos/avon/202626.webp"
+    },
+    {
+      "id": "produto-224050",
+      "sku": "224050",
+      "nome": "Avon Care Tônico Facial 6 em 1",
+      "volume": "200 ml",
+      "tipo": "Tônico facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Tônico Facial 6 em 1.",
+      "imagemOficial": "assets/images/catalogos/avon/224050.webp"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-219314",
+      "sku": "219314",
+      "nome": "Avon Disney Colônia Frozen",
+      "volume": "70 ml",
+      "tipo": "Colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Disney Colônia Frozen.",
+      "imagemOficial": "assets/images/catalogos/avon/219314.webp"
+    },
+    {
+      "id": "produto-213688",
+      "sku": "213688",
+      "nome": "Avon Disney Colônia Stitch",
+      "volume": "70 ml",
+      "tipo": "Colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Disney Colônia Stitch.",
+      "imagemOficial": "assets/images/catalogos/avon/213688.webp"
+    },
+    {
+      "id": "produto-152070",
+      "sku": "152070",
+      "nome": "Avon Disney Colônia Ariel",
+      "volume": "70 ml",
+      "tipo": "Colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Disney Colônia Ariel.",
+      "imagemOficial": "assets/images/catalogos/avon/152070.webp"
+    },
+    {
+      "id": "produto-148589",
+      "sku": "148589",
+      "nome": "Avon Disney Colônia Avengers",
+      "volume": "70 ml",
+      "tipo": "Colônia",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Disney Colônia Avengers.",
+      "imagemOficial": "assets/images/catalogos/avon/148589.webp"
+    },
+    {
+      "id": "produto-176052",
+      "sku": "176052",
+      "nome": "Avon Care Footworks Sérum Hidratante para os Pés",
+      "volume": "30 ml",
+      "tipo": "Sérum para pés",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Footworks Sérum Hidratante para os Pés.",
+      "imagemOficial": "assets/images/catalogos/avon/176052.webp"
+    },
+    {
+      "id": "produto-174930",
+      "sku": "174930",
+      "nome": "Avon Care Footworks Desodorante para os Pés em Spray",
+      "volume": "100 ml",
+      "tipo": "Desodorante para pés",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Footworks Desodorante para os Pés em Spray.",
+      "imagemOficial": "assets/images/catalogos/avon/174930.webp"
+    },
+    {
+      "id": "produto-174932",
+      "sku": "174932",
+      "nome": "Avon Care Footworks Creme Esfoliante para os Pés",
+      "volume": "80 g",
+      "tipo": "Esfoliante para pés",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Footworks Creme Esfoliante para os Pés.",
+      "imagemOficial": "assets/images/catalogos/avon/174932.webp"
+    },
+    {
+      "id": "produto-224572",
+      "sku": "224572",
+      "nome": "Avon Care Creme Depilatório para o Rosto",
+      "volume": "30 g",
+      "tipo": "Creme depilatório",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Creme Depilatório para o Rosto.",
+      "imagemOficial": "assets/images/catalogos/avon/224572.webp"
+    },
+    {
+      "id": "produto-169008",
+      "sku": "169008",
+      "nome": "Avon Care Intimate Sabonete Líquido Íntimo Fresh",
+      "volume": "250 ml",
+      "tipo": "Sabonete íntimo",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Intimate Sabonete Líquido Íntimo Fresh.",
+      "imagemOficial": "assets/images/catalogos/avon/169008.webp"
+    },
+    {
+      "id": "produto-169007",
+      "sku": "169007",
+      "nome": "Avon Care Intimate Sabonete Líquido Íntimo Active",
+      "volume": "250 ml",
+      "tipo": "Sabonete íntimo",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Intimate Sabonete Líquido Íntimo Active.",
+      "imagemOficial": "assets/images/catalogos/avon/169007.webp"
+    },
+    {
+      "id": "produto-136070",
+      "sku": "136070",
+      "nome": "Avon Care Sun+ Protetor Solar Rosto Controle de Brilho FPS 50",
+      "volume": "40 g",
+      "tipo": "Protetor solar",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Sun+ Protetor Solar Rosto Controle de Brilho FPS 50.",
+      "imagemOficial": "assets/images/catalogos/avon/136070.webp"
+    },
+    {
+      "id": "produto-136061",
+      "sku": "136061",
+      "nome": "Avon Care Sun+ Protetor Solar FPS 30",
+      "volume": "120 g",
+      "tipo": "Protetor solar",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Care Sun+ Protetor Solar FPS 30.",
+      "imagemOficial": "assets/images/catalogos/avon/136061.webp"
+    },
+    {
+      "id": "produto-160379",
+      "sku": "160379",
+      "nome": "Avon Renew Solar FPS 50",
+      "volume": "40 g",
+      "tipo": "Protetor solar facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Renew Solar FPS 50.",
+      "imagemOficial": "assets/images/catalogos/avon/160379.webp"
+    },
+    {
+      "id": "produto-152723",
+      "sku": "152723",
+      "nome": "Avon Renew Solar Fluido Facial Extra Matte FPS 30",
+      "volume": "40 g",
+      "tipo": "Protetor solar facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Renew Solar Fluido Facial Extra Matte FPS 30.",
+      "imagemOficial": "assets/images/catalogos/avon/152723.webp"
+    },
+    {
+      "id": "produto-214479",
+      "sku": "214479",
+      "nome": "Avon Care Creme Facial 6 em 1 Noturno",
+      "volume": "100 g",
+      "tipo": "Creme facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Creme Facial 6 em 1 Noturno.",
+      "imagemOficial": "assets/images/catalogos/avon/214479.webp"
+    },
+    {
+      "id": "produto-214477",
+      "sku": "214477",
+      "nome": "Avon Care Creme Facial 6 em 1 Uniformizador",
+      "volume": "100 g",
+      "tipo": "Creme facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Creme Facial 6 em 1 Uniformizador.",
+      "imagemOficial": "assets/images/catalogos/avon/214477.webp"
+    },
+    {
+      "id": "produto-214482",
+      "sku": "214482",
+      "nome": "Avon Care Hidratante Labial 6 em 1",
+      "volume": "4,2 g",
+      "tipo": "Hidratante labial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Hidratante Labial 6 em 1.",
+      "imagemOficial": "assets/images/catalogos/avon/214482.webp"
+    },
+    {
+      "id": "produto-136025",
+      "sku": "136025",
+      "nome": "Avon Care Creme Facial Antissinais",
+      "volume": "20 g",
+      "tipo": "Creme facial",
+      "categoria": "Cuidados faciais",
+      "descricao": "Avon Care Creme Facial Antissinais.",
+      "imagemOficial": "assets/images/catalogos/avon/136025.webp"
+    },
+    {
+      "id": "produto-163471",
+      "sku": "163471",
+      "nome": "Advance Techniques Creme Finalizador Capilar",
+      "volume": "150 ml",
+      "tipo": "Finalizador capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Creme Finalizador Capilar.",
+      "imagemOficial": "assets/images/catalogos/avon/163471.webp"
+    },
+    {
+      "id": "produto-169011",
+      "sku": "169011",
+      "nome": "Advance Techniques Cachos Poderosos Gelatina Fixadora",
+      "volume": "250 g",
+      "tipo": "Gelatina capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Gelatina Fixadora.",
+      "imagemOficial": "assets/images/catalogos/avon/169011.webp"
+    }
+  ]
+}

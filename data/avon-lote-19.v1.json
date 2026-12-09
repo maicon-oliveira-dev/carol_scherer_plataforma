@@ -1,0 +1,769 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-169010",
+      "sku": "169010",
+      "nome": "Advance Techniques Crespos Empoderados Gelatina Fixadora",
+      "volume": "250 g",
+      "tipo": "Gelatina capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Crespos Empoderados Gelatina Fixadora.",
+      "imagemOficial": "assets/images/catalogos/avon/169010.webp"
+    },
+    {
+      "id": "produto-135141",
+      "sku": "135141",
+      "nome": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Coco Hidratante",
+      "volume": "30 ml",
+      "tipo": "Óleo capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Coco Hidratante.",
+      "imagemOficial": "assets/images/catalogos/avon/135141.webp"
+    },
+    {
+      "id": "produto-135140",
+      "sku": "135140",
+      "nome": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Camélia Restaurador",
+      "volume": "30 ml",
+      "tipo": "Óleo capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Camélia Restaurador.",
+      "imagemOficial": "assets/images/catalogos/avon/135140.webp"
+    },
+    {
+      "id": "produto-135899",
+      "sku": "135899",
+      "nome": "Avon Segno True Deo Parfum",
+      "volume": "100 ml",
+      "tipo": "Deo parfum",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Segno True Deo Parfum.",
+      "imagemOficial": "assets/images/catalogos/avon/135899.webp"
+    },
+    {
+      "id": "produto-135896",
+      "sku": "135896",
+      "nome": "Avon Segno Impact Deo Parfum",
+      "volume": "100 ml",
+      "tipo": "Deo parfum",
+      "categoria": "Perfumaria",
+      "descricao": "Avon Segno Impact Deo Parfum.",
+      "imagemOficial": "assets/images/catalogos/avon/135896.webp"
+    },
+    {
+      "id": "produto-135271",
+      "sku": "135271",
+      "nome": "Color Trend Máscara para Cílios Alongadora",
+      "volume": "7 ml",
+      "tipo": "Máscara para cílios",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Máscara para Cílios Alongadora.",
+      "imagemOficial": "assets/images/catalogos/avon/135271.webp"
+    },
+    {
+      "id": "color-trend-lapis-delinear-olhos",
+      "nome": "Color Trend Lápis para Delinear os Olhos",
+      "volume": "1,1 g",
+      "tipo": "Lápis para olhos",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Lápis para Delinear os Olhos.",
+      "imagemOficial": "assets/images/catalogos/avon/color-trend-lapis-delinear-olhos.webp",
+      "tons": [
+        {
+          "nome": "Tudo Nude",
+          "sku": "135260"
+        },
+        {
+          "nome": "Preto Matte",
+          "sku": "135258"
+        },
+        {
+          "nome": "Rosa Flamingo",
+          "sku": "135075"
+        },
+        {
+          "nome": "Marrom Matte",
+          "sku": "135257"
+        },
+        {
+          "nome": "Azul Matte",
+          "sku": "135256"
+        }
+      ]
+    },
+    {
+      "id": "color-trend-kiss-matte-batom",
+      "nome": "Color Trend Kiss Matte Batom FPS 15",
+      "volume": "3,6 g",
+      "tipo": "Batom",
+      "categoria": "Maquiagem",
+      "descricao": "Color Trend Kiss Matte Batom FPS 15.",
+      "imagemOficial": "assets/images/catalogos/avon/color-trend-kiss-matte-batom.webp",
+      "tons": [
+        {
+          "nome": "Rosa Bikini",
+          "sku": "135598"
+        },
+        {
+          "nome": "Rosa Rústico",
+          "sku": "198700"
+        },
+        {
+          "nome": "Rosa Fantasia",
+          "sku": "198707"
+        },
+        {
+          "nome": "Vinho Tinto",
+          "sku": "198704"
+        },
+        {
+          "nome": "Canela",
+          "sku": "198701"
+        },
+        {
+          "nome": "Nude Mousse",
+          "sku": "198708"
+        },
+        {
+          "nome": "Classic Mocca",
+          "sku": "198703"
+        },
+        {
+          "nome": "Marrom Intenso",
+          "sku": "198699"
+        },
+        {
+          "nome": "Rose in Love",
+          "sku": "198698"
+        },
+        {
+          "nome": "Frapê de Groselha",
+          "sku": "198705"
+        },
+        {
+          "nome": "Essência de Cranberry",
+          "sku": "198697"
+        },
+        {
+          "nome": "Spray de Pimenta",
+          "sku": "198702"
+        },
+        {
+          "nome": "Atitude Rosa",
+          "sku": "198706"
+        }
+      ]
+    },
+    {
+      "id": "produto-135235",
+      "sku": "135235",
+      "nome": "Avon Legendary Extension Máscara para Cílios",
+      "volume": "10 ml",
+      "tipo": "Máscara para cílios",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Legendary Extension Máscara para Cílios.",
+      "imagemOficial": "assets/images/catalogos/avon/135235.webp"
+    },
+    {
+      "id": "power-stay-batom-liquido-matte-16h",
+      "nome": "Avon Power Stay Batom Líquido Matte 16h",
+      "volume": "6 ml",
+      "tipo": "Batom líquido",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Batom Líquido Matte 16h.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-batom-liquido-matte-16h.webp",
+      "tons": [
+        {
+          "nome": "Quase Vermelho",
+          "sku": "216714"
+        },
+        {
+          "nome": "Marrom Rubi",
+          "sku": "135558"
+        },
+        {
+          "nome": "Rosa Super Malva",
+          "sku": "135572"
+        },
+        {
+          "nome": "Rosa Magenta",
+          "sku": "135559"
+        },
+        {
+          "nome": "Nude Caramelito",
+          "sku": "135567"
+        },
+        {
+          "nome": "Rosa Toque Rosê",
+          "sku": "135571"
+        },
+        {
+          "nome": "Nude Queimado",
+          "sku": "135570"
+        },
+        {
+          "nome": "Nude Coral",
+          "sku": "152753"
+        },
+        {
+          "nome": "Nude Blush",
+          "sku": "152714"
+        },
+        {
+          "nome": "Toda Nude Cobre",
+          "sku": "135569"
+        },
+        {
+          "nome": "Vermelho Radiante",
+          "sku": "216712"
+        },
+        {
+          "nome": "Vermelho Escarlate",
+          "sku": "152752"
+        },
+        {
+          "nome": "Vermelho Terra",
+          "sku": "152751"
+        },
+        {
+          "nome": "Uva Rosada",
+          "sku": "135562"
+        },
+        {
+          "nome": "Vermelhaço",
+          "sku": "135563"
+        },
+        {
+          "nome": "Vermelho Mais Quente",
+          "sku": "135565"
+        },
+        {
+          "nome": "Nude Malva",
+          "sku": "135560"
+        },
+        {
+          "nome": "Vinho Escuro",
+          "sku": "135564"
+        },
+        {
+          "nome": "Tô de Vinho Marsala",
+          "sku": "135568"
+        },
+        {
+          "nome": "Vermelho Canela",
+          "sku": "216713"
+        }
+      ]
+    },
+    {
+      "id": "power-stay-batom-preciso-matte-10h",
+      "nome": "Avon Power Stay Batom Preciso Matte 10h",
+      "volume": "1,2 g",
+      "tipo": "Batom",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Batom Preciso Matte 10h.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-batom-preciso-matte-10h.webp",
+      "tons": [
+        {
+          "nome": "Vinho Profundo",
+          "sku": "159444"
+        },
+        {
+          "nome": "Vinho Intenso",
+          "sku": "159449"
+        },
+        {
+          "nome": "Nude Glamour",
+          "sku": "159446"
+        },
+        {
+          "nome": "Nude Elegante",
+          "sku": "159443"
+        },
+        {
+          "nome": "Vermelho Impacto",
+          "sku": "159451"
+        },
+        {
+          "nome": "Coral Sutil",
+          "sku": "159442"
+        },
+        {
+          "nome": "Rosé Delicado",
+          "sku": "159447"
+        },
+        {
+          "nome": "Rosa Poderoso",
+          "sku": "159448"
+        },
+        {
+          "nome": "Nude Imponente",
+          "sku": "159445"
+        }
+      ]
+    },
+    {
+      "id": "power-stay-delineador-labial-retratil",
+      "nome": "Avon Power Stay Delineador Labial Retrátil",
+      "volume": "280 mg",
+      "tipo": "Delineador labial",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Delineador Labial Retrátil.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-delineador-labial-retratil.webp",
+      "tons": [
+        {
+          "nome": "Vinho Marsala",
+          "sku": "245289"
+        },
+        {
+          "nome": "Vermelhaço",
+          "sku": "245290"
+        },
+        {
+          "nome": "Rosa Magenta",
+          "sku": "245291"
+        },
+        {
+          "nome": "Vermelho Mais Quente",
+          "sku": "245293"
+        },
+        {
+          "nome": "Uva Rosada",
+          "sku": "245294"
+        }
+      ]
+    },
+    {
+      "id": "power-stay-batom-liquido-creamy-vinyl",
+      "nome": "Avon Power Stay Batom Líquido Creamy Vinyl",
+      "volume": "6 ml",
+      "tipo": "Batom líquido",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Batom Líquido Creamy Vinyl.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-batom-liquido-creamy-vinyl.webp",
+      "tons": [
+        {
+          "nome": "Vermelhaço",
+          "sku": "204683"
+        },
+        {
+          "nome": "Malva Magnético",
+          "sku": "204680"
+        },
+        {
+          "nome": "Vermelho Rosado",
+          "sku": "204687"
+        },
+        {
+          "nome": "Nude Musa",
+          "sku": "204679"
+        },
+        {
+          "nome": "Magenta Fascinante",
+          "sku": "204681"
+        },
+        {
+          "nome": "Marrom Coral",
+          "sku": "204685"
+        },
+        {
+          "nome": "Rosa Castanho",
+          "sku": "204686"
+        },
+        {
+          "nome": "Vermelho Rosê",
+          "sku": "204678"
+        },
+        {
+          "nome": "Uva Rosada",
+          "sku": "204684"
+        },
+        {
+          "nome": "Tô de Vinho",
+          "sku": "204682"
+        }
+      ]
+    },
+    {
+      "id": "power-stay-corretivo-liquido-matte-18h",
+      "nome": "Avon Power Stay Corretivo Líquido Matte 18h",
+      "volume": "4 ml",
+      "tipo": "Corretivo",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Corretivo Líquido Matte 18h.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-corretivo-liquido-matte-18h.webp",
+      "tons": [
+        {
+          "nome": "115 Q",
+          "sku": "177796"
+        },
+        {
+          "nome": "135 N",
+          "sku": "177800"
+        },
+        {
+          "nome": "215 N",
+          "sku": "177809"
+        },
+        {
+          "nome": "235 N",
+          "sku": "177810"
+        },
+        {
+          "nome": "315 N",
+          "sku": "177815"
+        },
+        {
+          "nome": "335 Q",
+          "sku": "177749"
+        },
+        {
+          "nome": "415 Q",
+          "sku": "177768"
+        },
+        {
+          "nome": "435 N",
+          "sku": "177754"
+        },
+        {
+          "nome": "515 N",
+          "sku": "177804"
+        },
+        {
+          "nome": "535 N",
+          "sku": "177797"
+        }
+      ]
+    },
+    {
+      "id": "power-stay-base-liquida-matte-24h",
+      "nome": "Avon Power Stay Base Líquida Matte 24h",
+      "volume": "30 ml",
+      "tipo": "Base",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Base Líquida Matte 24h.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-base-liquida-matte-24h.webp",
+      "tons": [
+        {
+          "nome": "230 NF",
+          "sku": "155684"
+        },
+        {
+          "nome": "240 N",
+          "sku": "155672"
+        },
+        {
+          "nome": "310 NF",
+          "sku": "155686"
+        },
+        {
+          "nome": "320 Q",
+          "sku": "155675"
+        },
+        {
+          "nome": "330 Q",
+          "sku": "155673"
+        },
+        {
+          "nome": "340 Q",
+          "sku": "155677"
+        },
+        {
+          "nome": "410 NQ",
+          "sku": "155680"
+        },
+        {
+          "nome": "420 Q",
+          "sku": "155679"
+        },
+        {
+          "nome": "430 F",
+          "sku": "155676"
+        },
+        {
+          "nome": "440 NF",
+          "sku": "155678"
+        },
+        {
+          "nome": "510 N",
+          "sku": "155681"
+        },
+        {
+          "nome": "520 NQ",
+          "sku": "155682"
+        },
+        {
+          "nome": "530 N",
+          "sku": "155683"
+        },
+        {
+          "nome": "540 F",
+          "sku": "155685"
+        },
+        {
+          "nome": "110 F",
+          "sku": "155674"
+        },
+        {
+          "nome": "120 NQ",
+          "sku": "155668"
+        },
+        {
+          "nome": "130 F",
+          "sku": "155687"
+        },
+        {
+          "nome": "140 Q",
+          "sku": "155671"
+        },
+        {
+          "nome": "210 Q",
+          "sku": "155669"
+        },
+        {
+          "nome": "220 NQ",
+          "sku": "155670"
+        }
+      ]
+    },
+    {
+      "id": "produto-135232",
+      "sku": "135232",
+      "nome": "Avon Power Stay Caneta Delineadora para Olhos 24h",
+      "volume": "1,2 ml",
+      "tipo": "Caneta delineadora",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Caneta Delineadora para Olhos 24h.",
+      "imagemOficial": "assets/images/catalogos/avon/135232.webp"
+    },
+    {
+      "id": "power-stay-lapis-delineador-gel-24h",
+      "nome": "Avon Power Stay Lápis Delineador em Gel para Olhos 24h",
+      "volume": "1,2 g",
+      "tipo": "Lápis para olhos",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Lápis Delineador em Gel para Olhos 24h.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-lapis-delineador-gel-24h.webp",
+      "tons": [
+        {
+          "nome": "Preto Estrelar",
+          "sku": "152786"
+        },
+        {
+          "nome": "Preto Iluminado",
+          "sku": "177805"
+        },
+        {
+          "nome": "Marsala",
+          "sku": "152789"
+        },
+        {
+          "nome": "Azul-Cobalto",
+          "sku": "152788"
+        },
+        {
+          "nome": "Branco",
+          "sku": "152790"
+        },
+        {
+          "nome": "Marrom",
+          "sku": "152787"
+        }
+      ]
+    },
+    {
+      "id": "produto-245329",
+      "sku": "245329",
+      "nome": "Avon Power Stay Máscara para Cílios à Prova D’Água 24h",
+      "volume": "10 ml",
+      "tipo": "Máscara para cílios",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Máscara para Cílios à Prova D’Água 24h.",
+      "imagemOficial": "assets/images/catalogos/avon/245329.webp"
+    },
+    {
+      "id": "power-stay-base-compacta-estojo-completo",
+      "nome": "Avon Power Stay Base Compacta 3 em 1 — Estojo Completo",
+      "volume": "10 g",
+      "tipo": "Base compacta",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Base Compacta 3 em 1 — Estojo Completo.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-base-compacta-estojo-completo.webp",
+      "tons": [
+        {
+          "nome": "120 NQ",
+          "sku": "250170"
+        },
+        {
+          "nome": "130 F",
+          "sku": "250176"
+        },
+        {
+          "nome": "140 Q",
+          "sku": "250174"
+        },
+        {
+          "nome": "210 Q",
+          "sku": "250162"
+        },
+        {
+          "nome": "220 NQ",
+          "sku": "250161"
+        },
+        {
+          "nome": "230 NF",
+          "sku": "250167"
+        },
+        {
+          "nome": "240 N",
+          "sku": "250164"
+        },
+        {
+          "nome": "310 NF",
+          "sku": "250166"
+        },
+        {
+          "nome": "320 Q",
+          "sku": "250168"
+        },
+        {
+          "nome": "330 Q",
+          "sku": "250163"
+        },
+        {
+          "nome": "340 Q",
+          "sku": "250165"
+        },
+        {
+          "nome": "410 NQ",
+          "sku": "250175"
+        },
+        {
+          "nome": "420 Q",
+          "sku": "250177"
+        },
+        {
+          "nome": "520 NQ",
+          "sku": "250179"
+        },
+        {
+          "nome": "510 N",
+          "sku": "250180"
+        },
+        {
+          "nome": "440 NF",
+          "sku": "250173"
+        },
+        {
+          "nome": "430 F",
+          "sku": "250171"
+        },
+        {
+          "nome": "540 F",
+          "sku": "250169"
+        },
+        {
+          "nome": "530 N",
+          "sku": "250160"
+        },
+        {
+          "nome": "110 F",
+          "sku": "250172"
+        }
+      ]
+    },
+    {
+      "id": "power-stay-base-compacta-refil",
+      "nome": "Avon Power Stay Base Compacta 3 em 1 — Refil",
+      "volume": "42 g",
+      "tipo": "Refil de base",
+      "categoria": "Maquiagem",
+      "descricao": "Avon Power Stay Base Compacta 3 em 1 — Refil.",
+      "imagemOficial": "assets/images/catalogos/avon/power-stay-base-compacta-refil.webp",
+      "tons": [
+        {
+          "nome": "120 NQ",
+          "sku": "244311"
+        },
+        {
+          "nome": "130 F",
+          "sku": "244315"
+        },
+        {
+          "nome": "140 Q",
+          "sku": "244316"
+        },
+        {
+          "nome": "210 Q",
+          "sku": "244317"
+        },
+        {
+          "nome": "220 NQ",
+          "sku": "244318"
+        },
+        {
+          "nome": "230 NF",
+          "sku": "244307"
+        },
+        {
+          "nome": "240 N",
+          "sku": "244308"
+        },
+        {
+          "nome": "310 NF",
+          "sku": "244310"
+        },
+        {
+          "nome": "320 Q",
+          "sku": "244309"
+        },
+        {
+          "nome": "330 Q",
+          "sku": "244312"
+        },
+        {
+          "nome": "340 Q",
+          "sku": "244325"
+        },
+        {
+          "nome": "410 NQ",
+          "sku": "244326"
+        },
+        {
+          "nome": "420 Q",
+          "sku": "244324"
+        },
+        {
+          "nome": "520 NQ",
+          "sku": "244319"
+        },
+        {
+          "nome": "510 N",
+          "sku": "244322"
+        },
+        {
+          "nome": "440 NF",
+          "sku": "244321"
+        },
+        {
+          "nome": "430 F",
+          "sku": "244323"
+        },
+        {
+          "nome": "540 F",
+          "sku": "244314"
+        },
+        {
+          "nome": "530 N",
+          "sku": "244320"
+        },
+        {
+          "nome": "110 F",
+          "sku": "244313"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-230384",
+      "sku": "230384",
+      "nome": "Avon Desodorante Antitranspirante Roll-On Men Ultra Sport",
+      "volume": "48 ml",
+      "tipo": "Desodorante roll-on",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Desodorante Antitranspirante Roll-On Men Ultra Sport.",
+      "imagemOficial": "assets/images/catalogos/avon/230384.webp"
+    },
+    {
+      "id": "produto-230392",
+      "sku": "230392",
+      "nome": "Avon Desodorante Antitranspirante Roll-On Men Max Protection",
+      "volume": "48 ml",
+      "tipo": "Desodorante roll-on",
+      "categoria": "Corpo e banho",
+      "descricao": "Avon Desodorante Antitranspirante Roll-On Men Max Protection.",
+      "imagemOficial": "assets/images/catalogos/avon/230392.webp"
+    },
+    {
+      "id": "produto-248335",
+      "sku": "248335",
+      "nome": "Avon Ultra Braids Shampoo Spray",
+      "volume": "300 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Avon Ultra Braids Shampoo Spray.",
+      "imagemOficial": "assets/images/catalogos/avon/248335.webp"
+    },
+    {
+      "id": "produto-248328",
+      "sku": "248328",
+      "nome": "Avon Ultra Braids Condicionador para Fibras Orgânicas",
+      "volume": "300 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Avon Ultra Braids Condicionador para Fibras Orgânicas.",
+      "imagemOficial": "assets/images/catalogos/avon/248328.webp"
+    },
+    {
+      "id": "produto-248321",
+      "sku": "248321",
+      "nome": "Avon Ultra Braids Gel Tônico Capilar Alívio e Fortalecimento",
+      "volume": "50 ml",
+      "tipo": "Tônico capilar",
+      "categoria": "Cabelos",
+      "descricao": "Avon Ultra Braids Gel Tônico Capilar Alívio e Fortalecimento.",
+      "imagemOficial": "assets/images/catalogos/avon/248321.webp"
+    },
+    {
+      "id": "produto-135143",
+      "sku": "135143",
+      "nome": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Camélia Restaurador",
+      "volume": "90 ml",
+      "tipo": "Óleo capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Camélia Restaurador.",
+      "imagemOficial": "assets/images/catalogos/avon/135143.webp"
+    },
+    {
+      "id": "produto-135144",
+      "sku": "135144",
+      "nome": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Coco Hidratante",
+      "volume": "90 ml",
+      "tipo": "Óleo capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Óleo de Tratamento Argan e Coco Hidratante.",
+      "imagemOficial": "assets/images/catalogos/avon/135144.webp"
+    },
+    {
+      "id": "produto-135145",
+      "sku": "135145",
+      "nome": "Advance Techniques Nutrição Completa Óleo de Tratamento Bifásico",
+      "volume": "90 ml",
+      "tipo": "Óleo capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Óleo de Tratamento Bifásico.",
+      "imagemOficial": "assets/images/catalogos/avon/135145.webp"
+    },
+    {
+      "id": "produto-135137",
+      "sku": "135137",
+      "nome": "Advance Techniques Nutrição Completa Sérum de Tratamento Finalizador",
+      "volume": "30 ml",
+      "tipo": "Sérum capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Sérum de Tratamento Finalizador.",
+      "imagemOficial": "assets/images/catalogos/avon/135137.webp"
+    },
+    {
+      "id": "produto-160276",
+      "sku": "160276",
+      "nome": "Advance Techniques Cachos Poderosos Sérum de Tratamento Finalizador",
+      "volume": "30 ml",
+      "tipo": "Sérum capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Cachos Poderosos Sérum de Tratamento Finalizador.",
+      "imagemOficial": "assets/images/catalogos/avon/160276.webp"
+    },
+    {
+      "id": "produto-135945",
+      "sku": "135945",
+      "nome": "Advance Techniques Ultra Liso Sérum de Tratamento Finalizador",
+      "volume": "30 ml",
+      "tipo": "Sérum capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Ultra Liso Sérum de Tratamento Finalizador.",
+      "imagemOficial": "assets/images/catalogos/avon/135945.webp"
+    },
+    {
+      "id": "produto-135138",
+      "sku": "135138",
+      "nome": "Advance Techniques Reconstrução Extrema Sérum de Tratamento Finalizador",
+      "volume": "30 ml",
+      "tipo": "Sérum capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Reconstrução Extrema Sérum de Tratamento Finalizador.",
+      "imagemOficial": "assets/images/catalogos/avon/135138.webp"
+    },
+    {
+      "id": "produto-195703",
+      "sku": "195703",
+      "nome": "Advance Techniques Expert Bond Repair Shampoo",
+      "volume": "300 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Expert Bond Repair Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/195703.webp"
+    },
+    {
+      "id": "produto-197392",
+      "sku": "197392",
+      "nome": "Advance Techniques Expert Bond Repair Condicionador",
+      "volume": "250 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Expert Bond Repair Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/197392.webp"
+    },
+    {
+      "id": "produto-198668",
+      "sku": "198668",
+      "nome": "Advance Techniques Expert Bond Repair Máscara de Tratamento",
+      "volume": "150 ml",
+      "tipo": "Máscara capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Expert Bond Repair Máscara de Tratamento.",
+      "imagemOficial": "assets/images/catalogos/avon/198668.webp"
+    },
+    {
+      "id": "produto-135120",
+      "sku": "135120",
+      "nome": "Advance Techniques Anticaspa Shampoo 2 em 1",
+      "volume": "300 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Anticaspa Shampoo 2 em 1.",
+      "imagemOficial": "assets/images/catalogos/avon/135120.webp"
+    },
+    {
+      "id": "produto-161086",
+      "sku": "161086",
+      "nome": "Advance Techniques Nutrição Completa Máscara de Tratamento",
+      "volume": "150 g",
+      "tipo": "Máscara capilar",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Máscara de Tratamento.",
+      "imagemOficial": "assets/images/catalogos/avon/161086.webp"
+    },
+    {
+      "id": "produto-135146",
+      "sku": "135146",
+      "nome": "Advance Techniques Nutrição Completa Shampoo",
+      "volume": "300 ml",
+      "tipo": "Shampoo",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Shampoo.",
+      "imagemOficial": "assets/images/catalogos/avon/135146.webp"
+    },
+    {
+      "id": "produto-135121",
+      "sku": "135121",
+      "nome": "Advance Techniques Nutrição Completa Condicionador",
+      "volume": "250 ml",
+      "tipo": "Condicionador",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Condicionador.",
+      "imagemOficial": "assets/images/catalogos/avon/135121.webp"
+    },
+    {
+      "id": "produto-135130",
+      "sku": "135130",
+      "nome": "Advance Techniques Nutrição Completa Creme para Pentear",
+      "volume": "250 ml",
+      "tipo": "Creme para pentear",
+      "categoria": "Cabelos",
+      "descricao": "Advance Techniques Nutrição Completa Creme para Pentear.",
+      "imagemOficial": "assets/images/catalogos/avon/135130.webp"
+    }
+  ]
+}
