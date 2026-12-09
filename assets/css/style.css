@@ -798,6 +798,23 @@ input {
 .brand-heading h1 {
   margin: 14px 0 20px;
 }
+.eudora-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.eudora-heading img {
+  width: clamp(150px, 25vw, 240px);
+  height: auto;
+}
+.eudora-page .breadcrumbs {
+  flex-direction: row;
+}
+.eudora-page .breadcrumbs a {
+  padding: 0;
+}
 .brands-page .brands-grid .card[hidden] {
   display: none;
 }

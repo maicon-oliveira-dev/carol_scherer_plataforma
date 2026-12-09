@@ -1194,6 +1194,10 @@ const catalogContexts = {
     refinementFilters: ["category", "shade"],
     showOnlyUsefulFilters: true,
   },
+  eudora: {
+    primaryFilters: ["search", "category"],
+    refinementFilters: ["category", "line", "volume"],
+  },
   combined: {
     primaryFilters: ["search", "category"],
     refinementFilters: [
@@ -1439,7 +1443,7 @@ if (menuNav && menuButton) {
               product.audience === key || product.audience === "unissex",
           );
     const catalogBrands =
-      key === "marcas" ? ["Natura", "O Boticário"] : ["Natura"];
+      key === "marcas" ? ["Natura", "O Boticário", "Eudora"] : ["Natura"];
     const brands = [
       ...new Set([
         ...brandScope.map((product) => product.brand),
@@ -1861,13 +1865,17 @@ if (brandGrid) {
   const filter = document.querySelector("#type-filter");
   const empty = document.querySelector("#brand-empty, #empty");
   const count = document.querySelector("#brand-count, #catalog-count");
+  const emptyCatalogControls = count?.closest("[data-hide-when-empty]");
+  const emptyCatalogMessage = emptyCatalogControls
+    ? empty.textContent.trim()
+    : "O catálogo de produtos está sendo preparado.";
   const combined = brandGrid.id === "products";
   const audience = combined ? brandGrid.dataset.category : "";
   const brandName = brandGrid.dataset.brand || "Natura";
   const integrated =
     combined ||
     (["natura-products", "brand-products"].includes(brandGrid.id) &&
-      ["Natura", "O Boticário", "Avon"].includes(brandName));
+      ["Natura", "O Boticário", "Avon", "Eudora"].includes(brandName));
   const brandContext = combined
     ? catalogContexts.combined
     : brandName === "O Boticário"
@@ -2129,10 +2137,11 @@ if (brandGrid) {
       }),
     );
     count.textContent = `${result.length} ${result.length === 1 ? "produto exibido" : "produtos exibidos"}`;
+    if (emptyCatalogControls) emptyCatalogControls.hidden = !available.length;
     empty.hidden = result.length > 0;
     empty.textContent = available.length
       ? "Nenhum produto encontrado para os filtros selecionados."
-      : "O catálogo de produtos está sendo preparado.";
+      : emptyCatalogMessage;
     updateRefinementUi();
   }
   if (sharedFilters)
@@ -2226,7 +2235,15 @@ if (brandGrid) {
               },
             )
           : Promise.resolve([]),
-      ]).then(([others, natura, boticario, avon]) => [
+        !audience && (combined || brandName === "Eudora")
+          ? (window.loadEudoraCatalog?.() || Promise.resolve([])).catch(
+              (error) => {
+                console.error("Catálogo Eudora indisponível.", error);
+                return [];
+              },
+            )
+          : Promise.resolve([]),
+      ]).then(([others, natura, boticario, avon, eudora]) => [
         ...others.map((product) => ({
           ...product,
           presentation: "Produto regular",
@@ -2238,6 +2255,7 @@ if (brandGrid) {
           (product) => !audience || product.audience === audience,
         ),
         ...avon,
+        ...eudora,
       ])
     : loadProducts(otherProducts);
   loading.then((items) => {

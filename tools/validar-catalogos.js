@@ -4,6 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const avon = require("../assets/js/avon.js");
+const eudora = require("../assets/js/eudora.js");
 
 const root = path.resolve(__dirname, "..");
 const dataDir = path.join(root, "data");
@@ -18,6 +19,13 @@ const brands = [
     pattern: /^boticario-lote-(?:piloto|\d+)\.v1\.json$/i,
     sku: /^B\d{5}$/,
   },
+  {
+    name: "Eudora",
+    pattern: /^eudora-lote-\d+\.v1\.json$/,
+    sku: /^\d{5}$/,
+    directory: "eudora",
+    validate: eudora.validate,
+  },
 ];
 
 function validateCatalogs({ candidates = [], report = () => {} } = {}) {
@@ -30,6 +38,7 @@ function validateCatalogs({ candidates = [], report = () => {} } = {}) {
     const inputs = files.map((file) => ({ file }));
     if (brand.name === "O Boticário") inputs.push(...candidates);
     const seen = new Set();
+    const validationSeen = { ids: new Set(), codes: new Set() };
     const skus = new Set();
     const failures = [];
     const fail = (message) => {
@@ -57,13 +66,20 @@ function validateCatalogs({ candidates = [], report = () => {} } = {}) {
         continue;
       }
 
+      try {
+        brand.validate?.(manifest, validationSeen);
+      } catch (error) {
+        fail(`${brand.name}: ${file}: ${error.message}`);
+        continue;
+      }
+
       for (const product of manifest.produtos) {
         const sku = String(product?.sku || "")
           .trim()
           .toUpperCase();
         const image = String(product?.imagemOficial || "").trim();
         const expectedDirectory =
-          brand.name === "Natura" ? "natura" : "boticario";
+          brand.directory || (brand.name === "Natura" ? "natura" : "boticario");
         const imagePath = path.resolve(root, image);
         if (
           !brand.sku.test(sku) ||

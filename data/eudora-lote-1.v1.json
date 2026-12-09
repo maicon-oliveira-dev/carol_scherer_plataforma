@@ -1,0 +1,216 @@
+{
+  "versao": 1,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-97977",
+      "sku": "97977",
+      "nome": "Combo Diva Mirage",
+      "descricao": "Colônia 100 ml + loção corporal 150 ml",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "100 ml + 150 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/97977.webp"
+    },
+    {
+      "id": "produto-97978",
+      "sku": "97978",
+      "nome": "Combo Diva Mirage com Diva Suprema",
+      "descricao": "Colônia Diva Mirage 100 ml + Diva Suprema Hair Mist 60 ml",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "100 ml + 60 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/97978.webp"
+    },
+    {
+      "id": "produto-87532",
+      "sku": "87532",
+      "nome": "Diva Mirage",
+      "descricao": "Desodorante colônia",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "volume": "100 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/87532.webp"
+    },
+    {
+      "id": "produto-91721",
+      "sku": "91721",
+      "nome": "Diva Mirage Loção Hidratante",
+      "descricao": "Loção hidratante desodorante corporal",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "volume": "150 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/91721.webp"
+    },
+    {
+      "id": "produto-95620",
+      "sku": "95620",
+      "nome": "Diva Suprema Spray Hair Mist",
+      "descricao": "Spray Hair Mist",
+      "categoria": "Perfumaria",
+      "tipo": "Hair Mist",
+      "volume": "60 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/95620.webp"
+    },
+    {
+      "id": "produto-94665",
+      "sku": "94665",
+      "nome": "Presente Club 6 Voyage",
+      "descricao": "Colônia 95 ml + antitranspirante aerossol 125 ml (75 g)",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "95 ml + 125 ml (75 g)",
+      "imagemOficial": "assets/images/catalogos/eudora/94665.webp"
+    },
+    {
+      "id": "produto-94660",
+      "sku": "94660",
+      "nome": "Kit Presente Eudora Rosé",
+      "descricao": "Eau de parfum 35 ml + sabonete líquido glow 100 ml + creme desodorante hidratante corporal 100 g",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "35 ml + 100 ml + 100 g",
+      "imagemOficial": "assets/images/catalogos/eudora/94660.webp"
+    },
+    {
+      "id": "produto-94661",
+      "sku": "94661",
+      "nome": "Kit Presente Magnific Rouge Camélia",
+      "descricao": "Colônia 75 ml + loção corporal 200 ml",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "75 ml + 200 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/94661.webp"
+    },
+    {
+      "id": "produto-94666",
+      "sku": "94666",
+      "nome": "Kit Presente Diva Esplêndida",
+      "descricao": "Colônia 30 ml + gloss labial Kiss Me Cherry 5,5 ml + loção corporal 200 ml",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "30 ml + 5,5 ml + 200 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/94666.webp"
+    },
+    {
+      "id": "produto-94662",
+      "sku": "94662",
+      "nome": "Kit Presente Siàge Nutri Rosé",
+      "descricao": "Shampoo 250 ml + condicionador 200 ml + máscara capilar 50 g",
+      "categoria": "Cabelos",
+      "tipo": "Kit",
+      "volume": "250 ml + 200 ml + 50 g",
+      "imagemOficial": "assets/images/catalogos/eudora/94662.webp"
+    },
+    {
+      "id": "produto-94664",
+      "sku": "94664",
+      "nome": "Kit Presente Instance Baunilha Glow",
+      "descricao": "Desodorante colônia spray corporal 200 ml + loção corporal 180 ml",
+      "categoria": "Corpo e banho",
+      "tipo": "Kit",
+      "volume": "200 ml + 180 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/94664.webp"
+    },
+    {
+      "id": "produto-94667",
+      "sku": "94667",
+      "nome": "Kit Presente Kiss Me Cabernet",
+      "descricao": "Colônia 50 ml + loção corporal perfumada 100 ml",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "50 ml + 100 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/94667.webp"
+    },
+    {
+      "id": "produto-96485",
+      "sku": "96485",
+      "nome": "Kit Presente Instance Obsessão por Baunilha",
+      "descricao": "Loção corporal 75 ml + desodorante colônia spray corporal 75 ml",
+      "categoria": "Corpo e banho",
+      "tipo": "Kit",
+      "volume": "75 ml + 75 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/96485.webp"
+    },
+    {
+      "id": "produto-94669",
+      "sku": "94669",
+      "nome": "Kit Presente Eudora Duo Body Sprays",
+      "descricao": "Eudora 100 ml + Eudora Lyra 100 ml",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "100 ml + 100 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/94669.webp"
+    },
+    {
+      "id": "produto-94672",
+      "sku": "94672",
+      "nome": "Kit Presente Instance Morango Irresistível",
+      "descricao": "Desodorante colônia spray corporal 75 ml + loção corporal 75 ml",
+      "categoria": "Corpo e banho",
+      "tipo": "Kit",
+      "volume": "75 ml + 75 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/94672.webp"
+    },
+    {
+      "id": "produto-96484",
+      "sku": "96484",
+      "nome": "Kit Presente Instance Frutas Vermelhas",
+      "descricao": "Desodorante colônia spray corporal 75 ml + loção corporal 75 ml",
+      "categoria": "Corpo e banho",
+      "tipo": "Kit",
+      "volume": "75 ml + 75 ml",
+      "imagemOficial": "assets/images/catalogos/eudora/96484.webp"
+    },
+    {
+      "id": "produto-94670",
+      "sku": "94670",
+      "nome": "Kit Presente Impression",
+      "descricao": "Body spray 100 ml + gel creme pós-barba 75 g",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "100 ml + 75 g",
+      "imagemOficial": "assets/images/catalogos/eudora/94670.webp"
+    },
+    {
+      "id": "produto-97347",
+      "sku": "97347",
+      "nome": "Presente Eudora Golden",
+      "descricao": "Eau de parfum 75 ml + creme corporal 250 g",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "75 ml + 250 g",
+      "imagemOficial": "assets/images/catalogos/eudora/97347.webp"
+    },
+    {
+      "id": "produto-97348",
+      "sku": "97348",
+      "nome": "Presente Diva Fabulosa",
+      "descricao": "Colônia 100 ml + máscara para cílios Turbo 10 g",
+      "categoria": "Perfumaria",
+      "tipo": "Kit",
+      "volume": "100 ml + 10 g",
+      "imagemOficial": "assets/images/catalogos/eudora/97348.webp"
+    },
+    {
+      "id": "produto-98693",
+      "sku": "98693",
+      "nome": "Siàge Cauterização dos Lisos",
+      "descricao": "Shampoo 250 ml + condicionador 200 ml + máscara capilar 250 g",
+      "categoria": "Cabelos",
+      "tipo": "Kit",
+      "volume": "250 ml + 200 ml + 250 g",
+      "imagemOficial": "assets/images/catalogos/eudora/98693.webp"
+    },
+    {
+      "id": "produto-94663",
+      "sku": "94663",
+      "nome": "Kit Presente Niina Secrets Make",
+      "descricao": "Iluminador facial Soft Petals 3 g + pincel multifuncional miniatura (4,5 ? 2,5 ? 13,5 cm) + delineador l?quido Crystal Brilho Ros? Gold 3 g + caixa de presente (28 ? 22 ? 6 cm)",
+      "categoria": "Maquiagem",
+      "tipo": "Kit",
+      "volume": "3 g + 3 g",
+      "imagemOficial": "assets/images/catalogos/eudora/94663.webp"
+    }
+  ]
+}
