@@ -1,0 +1,426 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-86902",
+      "nome": "Eudora Noir Eau de Parfum",
+      "descricao": "Eau de parfum com notas de calda de amora, jasmim noir e âmbar.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        44
+      ],
+      "ordem": 81,
+      "imagemOficial": "assets/images/catalogos/eudora/86902.webp",
+      "sku": "86902",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre ambarado",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-85268",
+      "nome": "Eudora Rosé Eau de Parfum",
+      "descricao": "Eau de parfum da família chypre frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        45
+      ],
+      "ordem": 82,
+      "imagemOficial": "assets/images/catalogos/eudora/85268.webp",
+      "sku": "85268",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre frutal",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-87013",
+      "nome": "Eudora Eau de Parfum",
+      "descricao": "Eau de parfum da família chypre amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        45
+      ],
+      "ordem": 83,
+      "imagemOficial": "assets/images/catalogos/eudora/87013.webp",
+      "sku": "87013",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre amadeirado",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-89642",
+      "nome": "Eudora Absolu Eau de Parfum",
+      "descricao": "Eau de parfum da família chypre oriental.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        45
+      ],
+      "ordem": 84,
+      "imagemOficial": "assets/images/catalogos/eudora/89642.webp",
+      "sku": "89642",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre oriental",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-87017",
+      "nome": "Eudora Golden Eau de Parfum",
+      "descricao": "Eau de parfum da família chypre gourmand.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        45
+      ],
+      "ordem": 85,
+      "imagemOficial": "assets/images/catalogos/eudora/87017.webp",
+      "sku": "87017",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre gourmand",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-87014",
+      "nome": "Eudora Rouge Eau de Parfum",
+      "descricao": "Eau de parfum da família chypre floral.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        45
+      ],
+      "ordem": 86,
+      "imagemOficial": "assets/images/catalogos/eudora/87014.webp",
+      "sku": "87014",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre floral",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-50268",
+      "nome": "Kiss Me Cabernet Desodorante Colônia",
+      "descricao": "Desodorante colônia com notas de uva Cabernet, jasmim e baunilha.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        46
+      ],
+      "ordem": 87,
+      "imagemOficial": "assets/images/catalogos/eudora/50268.webp",
+      "sku": "50268",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental frutal",
+      "volume": "50 ml"
+    },
+    {
+      "id": "produto-56365",
+      "nome": "Kiss Me Delicious Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental gourmand.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 88,
+      "imagemOficial": "assets/images/catalogos/eudora/56365.webp",
+      "sku": "56365",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental gourmand",
+      "volume": "50 ml"
+    },
+    {
+      "id": "produto-50267",
+      "nome": "Kiss Me Rosa Marcante Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental gourmand.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 89,
+      "imagemOficial": "assets/images/catalogos/eudora/50267.webp",
+      "sku": "50267",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental gourmand",
+      "volume": "50 ml"
+    },
+    {
+      "id": "produto-50271",
+      "nome": "Kiss Me Now Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 90,
+      "imagemOficial": "assets/images/catalogos/eudora/50271.webp",
+      "sku": "50271",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental frutal",
+      "volume": "50 ml"
+    },
+    {
+      "id": "produto-59549",
+      "nome": "Kiss Me Please Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 91,
+      "imagemOficial": "assets/images/catalogos/eudora/59549.webp",
+      "sku": "59549",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental frutal",
+      "volume": "50 ml"
+    },
+    {
+      "id": "produto-88748",
+      "nome": "Kiss Me Again Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental gourmand.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 92,
+      "imagemOficial": "assets/images/catalogos/eudora/88748.webp",
+      "sku": "88748",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental gourmand",
+      "volume": "50 ml"
+    },
+    {
+      "id": "produto-89767",
+      "nome": "Velvet Soul Desodorante Colônia",
+      "descricao": "Desodorante colônia com notas de ameixa, baunilha e âmbar.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        48
+      ],
+      "ordem": 93,
+      "imagemOficial": "assets/images/catalogos/eudora/89767.webp",
+      "sku": "89767",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Amadeirado aromático",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-57550",
+      "nome": "Velvet Inspire Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        49
+      ],
+      "ordem": 94,
+      "imagemOficial": "assets/images/catalogos/eudora/57550.webp",
+      "sku": "57550",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental ambarado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-86259",
+      "nome": "Velvet Sensual Intense Desodorante Colônia",
+      "descricao": "Desodorante colônia da família oriental ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        49
+      ],
+      "ordem": 95,
+      "imagemOficial": "assets/images/catalogos/eudora/86259.webp",
+      "sku": "86259",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental ambarado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-94060",
+      "nome": "Velvet Divine Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental especiado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        49
+      ],
+      "ordem": 96,
+      "imagemOficial": "assets/images/catalogos/eudora/94060.webp",
+      "sku": "94060",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental especiado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87518",
+      "nome": "Velvet Sensual Desodorante Colônia",
+      "descricao": "Desodorante colônia da família oriental ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        49
+      ],
+      "ordem": 97,
+      "imagemOficial": "assets/images/catalogos/eudora/87518.webp",
+      "sku": "87518",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental ambarado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87517",
+      "nome": "Velvet Confident Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        49
+      ],
+      "ordem": 98,
+      "imagemOficial": "assets/images/catalogos/eudora/87517.webp",
+      "sku": "87517",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental ambarado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-49543",
+      "nome": "La Victorie Eau de Parfum",
+      "descricao": "Eau de parfum da família oriental amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        50
+      ],
+      "ordem": 99,
+      "imagemOficial": "assets/images/catalogos/eudora/49543.webp",
+      "sku": "49543",
+      "linha": "La Victorie",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental amadeirado",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-93548",
+      "nome": "La Victorie Intense Eau de Parfum",
+      "descricao": "Eau de parfum com notas de pimenta-rosa, tuberosa e patchouli.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        50
+      ],
+      "ordem": 100,
+      "imagemOficial": "assets/images/catalogos/eudora/93548.webp",
+      "sku": "93548",
+      "linha": "La Victorie",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental amadeirado",
+      "volume": "75 ml"
+    }
+  ]
+}

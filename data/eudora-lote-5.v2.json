@@ -1,0 +1,390 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-94163",
+      "nome": "Paleta de Sombras Petals Niina Secrets",
+      "descricao": "Paleta com 15 tons e acabamentos matte e brilho.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta de sombras",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        96
+      ],
+      "ordem": 61,
+      "imagemOficial": "assets/images/catalogos/eudora/94163.webp",
+      "sku": "94163",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "12 g"
+    },
+    {
+      "id": "produto-90108",
+      "nome": "Iluminador Facial Soft Petals Niina Secrets",
+      "descricao": "Iluminador facial Soft Petals com brilho multidimensional.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Iluminador facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        96
+      ],
+      "ordem": 62,
+      "imagemOficial": "assets/images/catalogos/eudora/90108.webp",
+      "sku": "90108",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "3 g"
+    },
+    {
+      "id": "produto-54512",
+      "nome": "Paleta de Sombras Green Niina Secrets",
+      "descricao": "Paleta de sombras em tons de verde e terrosos.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta de sombras",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        96
+      ],
+      "ordem": 63,
+      "imagemOficial": "assets/images/catalogos/eudora/54512.webp",
+      "sku": "54512",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "5,6 g"
+    },
+    {
+      "id": "produto-85399",
+      "nome": "Paleta de Sombras Neutrals Niina Secrets",
+      "descricao": "Paleta de sombras em tons neutros.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta de sombras",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        96
+      ],
+      "ordem": 64,
+      "imagemOficial": "assets/images/catalogos/eudora/85399.webp",
+      "sku": "85399",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "5,6 g"
+    },
+    {
+      "id": "produto-93701",
+      "nome": "Máscara para Cílios Super Up Niina Secrets",
+      "descricao": "Máscara para cílios Super Up para volume e curvatura.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para cílios",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        97
+      ],
+      "ordem": 65,
+      "imagemOficial": "assets/images/catalogos/eudora/93701.webp",
+      "sku": "93701",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "8 g"
+    },
+    {
+      "id": "produto-54516",
+      "nome": "Máscara para Cílios Super Bold Niina Secrets",
+      "descricao": "Máscara para cílios Super Bold para volume.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para cílios",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        97
+      ],
+      "ordem": 66,
+      "imagemOficial": "assets/images/catalogos/eudora/54516.webp",
+      "sku": "54516",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "10 g"
+    },
+    {
+      "id": "produto-54511",
+      "nome": "Delineador Líquido Crystal Brilho Rosé Gold Niina Secrets",
+      "descricao": "Delineador líquido com brilho em Rosé Gold.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Delineador líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        97
+      ],
+      "ordem": 67,
+      "imagemOficial": "assets/images/catalogos/eudora/54511.webp",
+      "sku": "54511",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "cor": "Rosé Gold",
+      "peso": "3 g"
+    },
+    {
+      "id": "produto-59526",
+      "nome": "Niina Celebrate Desodorante Colônia",
+      "descricao": "Desodorante colônia com acorde de rosa negra, pera rosa e baunilha.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        99
+      ],
+      "ordem": 68,
+      "imagemOficial": "assets/images/catalogos/eudora/59526.webp",
+      "sku": "59526",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Floral amadeirado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-52318",
+      "nome": "Niina Bloom Desodorante Colônia",
+      "descricao": "Desodorante colônia com notas de tuberosa, pêssego e sândalo.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        99
+      ],
+      "ordem": 69,
+      "imagemOficial": "assets/images/catalogos/eudora/52318.webp",
+      "sku": "52318",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Floral floral",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-01062",
+      "nome": "Niina Secrets Desodorante Colônia",
+      "descricao": "Desodorante colônia com notas de cereja, flor de jasmim e avelã.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        99
+      ],
+      "ordem": 70,
+      "imagemOficial": "assets/images/catalogos/eudora/01062.webp",
+      "sku": "01062",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Floriental frutal",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-59696",
+      "nome": "Mousse de Limpeza Facial Niina Skin",
+      "descricao": "Mousse para limpeza facial.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Mousse de limpeza facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        101
+      ],
+      "ordem": 71,
+      "imagemOficial": "assets/images/catalogos/eudora/59696.webp",
+      "sku": "59696",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-55438",
+      "nome": "Tônico Renovador Antioxidante Vitamina C Niina Skin",
+      "descricao": "Tônico facial renovador com vitamina C.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Tônico facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        101
+      ],
+      "ordem": 72,
+      "imagemOficial": "assets/images/catalogos/eudora/55438.webp",
+      "sku": "55438",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "110 ml"
+    },
+    {
+      "id": "produto-07379",
+      "nome": "Cleansing Oil Niina Skin",
+      "descricao": "Óleo de limpeza facial para remover maquiagem.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Óleo de limpeza facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        101
+      ],
+      "ordem": 73,
+      "imagemOficial": "assets/images/catalogos/eudora/07379.webp",
+      "sku": "07379",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "110 ml"
+    },
+    {
+      "id": "produto-89800",
+      "nome": "Micelar Milk Facial Niina Skin",
+      "descricao": "Leite micelar para limpeza facial.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Leite de limpeza facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        101
+      ],
+      "ordem": 74,
+      "imagemOficial": "assets/images/catalogos/eudora/89800.webp",
+      "sku": "89800",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-55437",
+      "nome": "Sérum Vitamina C Antioxidante Niina Skin",
+      "descricao": "Sérum facial antioxidante com vitamina C.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        102
+      ],
+      "ordem": 75,
+      "imagemOficial": "assets/images/catalogos/eudora/55437.webp",
+      "sku": "55437",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "30 ml"
+    },
+    {
+      "id": "produto-86804",
+      "nome": "Creme Sorbet Firmador Niina Skin",
+      "descricao": "Creme facial Sorbet Firmador com textura em gel.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        102
+      ],
+      "ordem": 76,
+      "imagemOficial": "assets/images/catalogos/eudora/86804.webp",
+      "sku": "86804",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "peso": "80 g"
+    },
+    {
+      "id": "produto-92859",
+      "nome": "Creme Overnight Renovador Niina Skin",
+      "descricao": "Creme facial renovador de uso noturno.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        102
+      ],
+      "ordem": 77,
+      "imagemOficial": "assets/images/catalogos/eudora/92859.webp",
+      "sku": "92859",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "peso": "50 g"
+    },
+    {
+      "id": "produto-55481",
+      "nome": "Sérum Facial Pró Colágeno Niina Skin",
+      "descricao": "Sérum facial Pró Colágeno.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        102
+      ],
+      "ordem": 78,
+      "imagemOficial": "assets/images/catalogos/eudora/55481.webp",
+      "sku": "55481",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "30 ml"
+    },
+    {
+      "id": "produto-51349",
+      "nome": "Máscara Noturna Lip Repair Niina Skin",
+      "descricao": "Máscara labial de uso noturno.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Máscara labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        102
+      ],
+      "ordem": 79,
+      "imagemOficial": "assets/images/catalogos/eudora/51349.webp",
+      "sku": "51349",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "peso": "9 g"
+    },
+    {
+      "id": "produto-51348",
+      "nome": "Hidratante Matificante Antioleosidade Niina Skin",
+      "descricao": "Hidratante facial com acabamento matificante.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        103
+      ],
+      "ordem": 80,
+      "imagemOficial": "assets/images/catalogos/eudora/51348.webp",
+      "sku": "51348",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "peso": "40 g"
+    }
+  ]
+}

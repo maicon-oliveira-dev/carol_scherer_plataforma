@@ -5,6 +5,9 @@
     "data/eudora-lote-1.v1.json",
     "data/eudora-lote-2.v2.json",
     "data/eudora-lote-3.v2.json",
+    "data/eudora-lote-4.v2.json",
+    "data/eudora-lote-5.v2.json",
+    "data/eudora-lote-6.v2.json",
   ];
   const labels = { cor: "Cor", tom: "Tom", fragrancia: "Fragrância", faixaEtaria: "Faixa etária", fps: "FPS", apresentacao: "Apresentação" };
   const text = value => typeof value === "string" && value.trim() === value && !!value && !/[<>]/.test(value);

@@ -1,0 +1,414 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-52168",
+      "nome": "Gel de Limpeza Facial Neo Dermo Purific Collection",
+      "descricao": "Gel de limpeza facial da linha Purific Collection.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Gel de limpeza facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        104
+      ],
+      "ordem": 41,
+      "imagemOficial": "assets/images/catalogos/eudora/52168.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "150 g",
+      "sku": "52168"
+    },
+    {
+      "id": "produto-52247",
+      "nome": "Mousse de Limpeza Micelar Neo Dermo",
+      "descricao": "Mousse de limpeza facial da linha Hidra Mineral.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Mousse de limpeza facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        104,
+        108
+      ],
+      "ordem": 42,
+      "imagemOficial": "assets/images/catalogos/eudora/52247.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "volume": "150 ml",
+      "sku": "52247"
+    },
+    {
+      "id": "produto-52243",
+      "nome": "Gel Hidratante Facial Neo Dermo Hidra Mineral",
+      "descricao": "Hidratante facial em gel da linha Hidra Mineral.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        104
+      ],
+      "ordem": 43,
+      "imagemOficial": "assets/images/catalogos/eudora/52243.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "30 g",
+      "sku": "52243"
+    },
+    {
+      "id": "produto-56526",
+      "nome": "Protetor Solar Sem Cor FPS 50 Neo Dermo",
+      "descricao": "Protetor solar facial sem cor, FPS 50.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Protetor solar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        105,
+        109
+      ],
+      "ordem": 44,
+      "imagemOficial": "assets/images/catalogos/eudora/56526.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "subcategoria": "Proteção solar",
+      "peso": "40 g",
+      "sku": "56526"
+    },
+    {
+      "id": "produto-57073",
+      "nome": "Sérum Uniformizador Neo Dermo",
+      "descricao": "Sérum facial uniformizador com Melavoid e Uniform Skin.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        105
+      ],
+      "ordem": 45,
+      "imagemOficial": "assets/images/catalogos/eudora/57073.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "volume": "30 ml",
+      "sku": "57073"
+    },
+    {
+      "id": "produto-57072",
+      "nome": "Creme Redutor de Olheiras Neo Dermo",
+      "descricao": "Creme para a área dos olhos da linha Active Pro Collection.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme para área dos olhos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        105
+      ],
+      "ordem": 46,
+      "imagemOficial": "assets/images/catalogos/eudora/57072.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "12 g",
+      "sku": "57072"
+    },
+    {
+      "id": "produto-57074",
+      "nome": "Hidratante Uniformizador Neo Dermo",
+      "descricao": "Creme hidratante facial uniformizador da linha Active Pro Collection.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        105
+      ],
+      "ordem": 47,
+      "imagemOficial": "assets/images/catalogos/eudora/57074.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "50 g",
+      "sku": "57074"
+    },
+    {
+      "id": "produto-59689",
+      "nome": "Sérum Tensor de Rugas Neo Dermo",
+      "descricao": "Sérum facial com tecnologia B-TX Freeze.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        106
+      ],
+      "ordem": 48,
+      "imagemOficial": "assets/images/catalogos/eudora/59689.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "volume": "30 ml",
+      "sku": "59689"
+    },
+    {
+      "id": "produto-53919",
+      "nome": "Sérum Antioxidante Neo Dermo",
+      "descricao": "Sérum facial antioxidante com vitamina C.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        106
+      ],
+      "ordem": 49,
+      "imagemOficial": "assets/images/catalogos/eudora/53919.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "volume": "30 ml",
+      "sku": "53919"
+    },
+    {
+      "id": "produto-52169",
+      "nome": "Esfoliante Facial Neo Dermo Purific Collection",
+      "descricao": "Esfoliante facial da linha Purific Collection.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Esfoliante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        106
+      ],
+      "ordem": 50,
+      "imagemOficial": "assets/images/catalogos/eudora/52169.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "75 g",
+      "sku": "52169"
+    },
+    {
+      "id": "produto-55671",
+      "nome": "Creme Hidratante Facial Neo Dermo Hidra Mineral",
+      "descricao": "Creme hidratante facial da linha Hidra Mineral.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        106
+      ],
+      "ordem": 51,
+      "imagemOficial": "assets/images/catalogos/eudora/55671.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "50 g",
+      "sku": "55671"
+    },
+    {
+      "id": "produto-59706",
+      "nome": "Hidratante Labial Hyaluronic Neo Dermo",
+      "descricao": "Hidratante labial da linha Neo Dermo.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        106
+      ],
+      "ordem": 52,
+      "imagemOficial": "assets/images/catalogos/eudora/59706.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "6 g",
+      "sku": "59706"
+    },
+    {
+      "id": "produto-59682",
+      "nome": "Sérum Bioestimulador de Colágeno Neo Dermo",
+      "descricao": "Sérum bioestimulador de colágeno da linha Neo Dermo.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        107
+      ],
+      "ordem": 53,
+      "imagemOficial": "assets/images/catalogos/eudora/59682.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "volume": "30 ml",
+      "sku": "59682"
+    },
+    {
+      "id": "produto-54073",
+      "nome": "Sérum Ácido Hialurônico Neo Dermo",
+      "descricao": "Sérum facial preenchedor com ácido hialurônico.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        107
+      ],
+      "ordem": 54,
+      "imagemOficial": "assets/images/catalogos/eudora/54073.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "volume": "30 ml",
+      "sku": "54073"
+    },
+    {
+      "id": "produto-59681",
+      "nome": "Creme para Olhos Biocolágeno Neo Dermo",
+      "descricao": "Creme para a área dos olhos com aplicador.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme para área dos olhos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        107
+      ],
+      "ordem": 55,
+      "imagemOficial": "assets/images/catalogos/eudora/59681.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "15 g",
+      "sku": "59681"
+    },
+    {
+      "id": "produto-59683",
+      "nome": "Creme de Contorno Facial Neo Dermo",
+      "descricao": "Creme de contorno facial da linha Active Pro Collection.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        107
+      ],
+      "ordem": 56,
+      "imagemOficial": "assets/images/catalogos/eudora/59683.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "50 g",
+      "sku": "59683"
+    },
+    {
+      "id": "produto-56527",
+      "nome": "Protetor Solar Sem Cor FPS 70 Neo Dermo",
+      "descricao": "Protetor solar facial sem cor, FPS 70.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Protetor solar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        107,
+        109
+      ],
+      "ordem": 57,
+      "imagemOficial": "assets/images/catalogos/eudora/56527.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "subcategoria": "Proteção solar",
+      "peso": "40 g",
+      "sku": "56527"
+    },
+    {
+      "id": "p108-38",
+      "nome": "Neo Dermo Pró Age Creme Facial",
+      "descricao": "Creme facial Pró Age, com versões 30+, 45+ e 60+.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        108
+      ],
+      "ordem": 58,
+      "imagemOficial": "assets/images/catalogos/eudora/52038.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "seletor": "faixaEtaria",
+      "peso": "50 g",
+      "variantes": [
+        {
+          "id": "faixa-30",
+          "nome": "30+",
+          "sku": "52038",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/52038.webp"
+        },
+        {
+          "id": "faixa-45",
+          "nome": "45+",
+          "sku": "52033",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/52033.webp"
+        },
+        {
+          "id": "faixa-60",
+          "nome": "60+",
+          "sku": "52037",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/52037.webp"
+        }
+      ]
+    },
+    {
+      "id": "produto-52036",
+      "nome": "Creme Reparador Pescoço e Colo Neo Dermo",
+      "descricao": "Creme para pescoço e colo da linha Neo Dermo.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Creme para pescoço e colo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        108
+      ],
+      "ordem": 59,
+      "imagemOficial": "assets/images/catalogos/eudora/52036.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "40 g",
+      "sku": "52036"
+    },
+    {
+      "id": "produto-55670",
+      "nome": "Creme Hidratante Facial Multieffect 5 em 1 Neo Dermo",
+      "descricao": "Creme hidratante facial da linha Multieffect.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        108
+      ],
+      "ordem": 60,
+      "imagemOficial": "assets/images/catalogos/eudora/55670.webp",
+      "apresentacao": "Produto regular",
+      "linha": "Neo Dermo",
+      "peso": "50 g",
+      "sku": "55670"
+    }
+  ]
+}
