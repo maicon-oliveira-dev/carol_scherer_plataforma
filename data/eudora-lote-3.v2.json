@@ -1,0 +1,412 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-58056",
+      "nome": "Pulse Power Desodorante Colônia",
+      "descricao": "Desodorante colônia Pulse Power.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        60
+      ],
+      "ordem": 21,
+      "imagemOficial": "assets/images/catalogos/eudora/58056.webp",
+      "sku": "58056",
+      "linha": "Pulse",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado aromático"
+    },
+    {
+      "id": "produto-78620",
+      "nome": "Pulse Desodorante Colônia",
+      "descricao": "Desodorante colônia com notas de cedro, lavanda e âmbar elemi.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        60
+      ],
+      "ordem": 22,
+      "imagemOficial": "assets/images/catalogos/eudora/78620.webp",
+      "sku": "78620",
+      "linha": "Pulse",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado aromático"
+    },
+    {
+      "id": "produto-85899",
+      "nome": "Pulse Intense Desodorante Colônia",
+      "descricao": "Desodorante colônia Pulse Intense.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        60
+      ],
+      "ordem": 23,
+      "imagemOficial": "assets/images/catalogos/eudora/85899.webp",
+      "sku": "85899",
+      "linha": "Pulse",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado ambarado"
+    },
+    {
+      "id": "produto-87338",
+      "nome": "Pulse Action Desodorante Colônia",
+      "descricao": "Desodorante colônia Pulse Action.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        60
+      ],
+      "ordem": 24,
+      "imagemOficial": "assets/images/catalogos/eudora/87338.webp",
+      "sku": "87338",
+      "linha": "Pulse",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado ambarado"
+    },
+    {
+      "id": "produto-87340",
+      "nome": "Pulse Boost Desodorante Colônia",
+      "descricao": "Desodorante colônia Pulse Boost.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        60
+      ],
+      "ordem": 25,
+      "imagemOficial": "assets/images/catalogos/eudora/87340.webp",
+      "sku": "87340",
+      "linha": "Pulse",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado fresco"
+    },
+    {
+      "id": "produto-49579",
+      "nome": "Impression In Black Eau de Parfum",
+      "descricao": "Eau de parfum Impression In Black.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 26,
+      "imagemOficial": "assets/images/catalogos/eudora/49579.webp",
+      "sku": "49579",
+      "linha": "Impression",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirada especiada"
+    },
+    {
+      "id": "produto-49583",
+      "nome": "Espuma de Barbear Impression",
+      "descricao": "Espuma para barbear da linha Impression.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Espuma para barbear",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 27,
+      "imagemOficial": "assets/images/catalogos/eudora/49583.webp",
+      "sku": "49583",
+      "linha": "Impression",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml",
+      "peso": "190 g",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-49584",
+      "nome": "Loção Desodorante Hidratante Corporal Impression In Black",
+      "descricao": "Loção hidratante desodorante corporal da linha Impression In Black.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 28,
+      "imagemOficial": "assets/images/catalogos/eudora/49584.webp",
+      "sku": "49584",
+      "linha": "Impression",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-50012",
+      "nome": "Desodorante Body Spray Volpe",
+      "descricao": "Desodorante corporal em spray da linha Volpe.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 29,
+      "imagemOficial": "assets/images/catalogos/eudora/50012.webp",
+      "sku": "50012",
+      "linha": "Volpe",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-56459",
+      "nome": "Desodorante Body Spray Impression",
+      "descricao": "Desodorante corporal em spray da linha Impression.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 30,
+      "imagemOficial": "assets/images/catalogos/eudora/56459.webp",
+      "sku": "56459",
+      "linha": "Impression",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-87330",
+      "nome": "Volpe Triumph Desodorante Colônia",
+      "descricao": "Desodorante colônia Volpe Triumph.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 31,
+      "imagemOficial": "assets/images/catalogos/eudora/87330.webp",
+      "sku": "87330",
+      "linha": "Volpe",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado amadeirado"
+    },
+    {
+      "id": "produto-87334",
+      "nome": "Volpe Next Desodorante Colônia",
+      "descricao": "Desodorante colônia Volpe Next.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61,
+        113
+      ],
+      "ordem": 32,
+      "imagemOficial": "assets/images/catalogos/eudora/87334.webp",
+      "sku": "87334",
+      "linha": "Volpe",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirada especiada"
+    },
+    {
+      "id": "produto-92219",
+      "nome": "Volpe Desodorante Colônia",
+      "descricao": "Desodorante colônia Volpe.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61
+      ],
+      "ordem": 33,
+      "imagemOficial": "assets/images/catalogos/eudora/92219.webp",
+      "sku": "92219",
+      "linha": "Volpe",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "fragrancia": "Amadeirada ambarada"
+    },
+    {
+      "id": "produto-55799",
+      "nome": "Paleta de Sombras Turbo Soul",
+      "descricao": "Paleta de quatro sombras com tons quentes, incluindo cobre e terracota.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta de sombras",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        82,
+        111
+      ],
+      "ordem": 34,
+      "imagemOficial": "assets/images/catalogos/eudora/55799.webp",
+      "sku": "55799",
+      "linha": "Soul",
+      "apresentacao": "Produto regular",
+      "peso": "8 g"
+    },
+    {
+      "id": "produto-89980",
+      "nome": "Paleta de Sombras Turbo Eudora Make",
+      "descricao": "Paleta de quatro sombras em tons de marrom, champanhe e dourado.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta de sombras",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        82
+      ],
+      "ordem": 35,
+      "imagemOficial": "assets/images/catalogos/eudora/89980.webp",
+      "sku": "89980",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "peso": "8 g"
+    },
+    {
+      "id": "produto-56623",
+      "nome": "Máscara para Cílios Turbo",
+      "descricao": "Máscara para cílios Turbo para volume e definição, na embalagem roxa.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para cílios",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        83
+      ],
+      "ordem": 36,
+      "imagemOficial": "assets/images/catalogos/eudora/56623.webp",
+      "sku": "56623",
+      "linha": "Turbo",
+      "apresentacao": "Produto regular",
+      "peso": "10 g"
+    },
+    {
+      "id": "produto-84946",
+      "nome": "Máscara para Cílios Turbo 7 em 1",
+      "descricao": "Máscara para cílios da versão Turbo 7 em 1.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para cílios",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        83
+      ],
+      "ordem": 37,
+      "imagemOficial": "assets/images/catalogos/eudora/84946.webp",
+      "sku": "84946",
+      "linha": "Turbo",
+      "apresentacao": "Produto regular",
+      "peso": "10 g"
+    },
+    {
+      "id": "produto-89977",
+      "nome": "Máscara para Cílios Turbo Dimension",
+      "descricao": "Máscara para cílios Turbo Dimension para volume e definição.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para cílios",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        83,
+        118
+      ],
+      "ordem": 38,
+      "imagemOficial": "assets/images/catalogos/eudora/89977.webp",
+      "sku": "89977",
+      "linha": "Turbo",
+      "apresentacao": "Produto regular",
+      "peso": "10 g"
+    },
+    {
+      "id": "produto-90112",
+      "nome": "Bruma Facial Nutri Fresh Travel Size Niina Secrets",
+      "descricao": "Bruma facial Nutri Fresh em tamanho de viagem.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Bruma facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        88
+      ],
+      "ordem": 39,
+      "imagemOficial": "assets/images/catalogos/eudora/90112.webp",
+      "sku": "90112",
+      "linha": "Niina Secrets",
+      "apresentacao": "Travel Size",
+      "volume": "30 ml"
+    },
+    {
+      "id": "produto-93700",
+      "nome": "Bruma Facial Niina Secrets",
+      "descricao": "Bruma facial Niina Secrets na apresentação de 110 ml.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Bruma facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        88
+      ],
+      "ordem": 40,
+      "imagemOficial": "assets/images/catalogos/eudora/93700.webp",
+      "sku": "93700",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "volume": "110 ml"
+    }
+  ]
+}
