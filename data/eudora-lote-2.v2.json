@@ -1,0 +1,533 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-86538",
+      "nome": "Máscara para Cílios Turbo Volumaço",
+      "descricao": "Máscara para cílios da linha Turbo Volumaço.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para cílios",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        20,
+        83
+      ],
+      "ordem": 1,
+      "imagemOficial": "assets/images/catalogos/eudora/86538.webp",
+      "linha": "Turbo",
+      "peso": "10 g",
+      "apresentacao": "Produto regular",
+      "sku": "86538"
+    },
+    {
+      "id": "produto-87434",
+      "nome": "Delineador à Prova d’Água Forever Preto",
+      "descricao": "Delineador preto à prova d’água.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Delineador líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        20,
+        83
+      ],
+      "ordem": 2,
+      "imagemOficial": "assets/images/catalogos/eudora/87434.webp",
+      "linha": "Eudora Make",
+      "volume": "3 ml",
+      "cor": "Preto",
+      "apresentacao": "Produto regular",
+      "sku": "87434"
+    },
+    {
+      "id": "produto-55675",
+      "nome": "Refil Máscara Capilar Siàge Nutri Rosé",
+      "descricao": "Refil da máscara capilar Nutri Rosé.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        22
+      ],
+      "ordem": 3,
+      "imagemOficial": "assets/images/catalogos/eudora/55675.webp",
+      "linha": "Siàge Nutri Rosé",
+      "peso": "250 g",
+      "apresentacao": "Refil",
+      "sku": "55675"
+    },
+    {
+      "id": "produto-49568",
+      "nome": "Espuma para Barbear Club 6",
+      "descricao": "Espuma da linha Club 6 para o barbear.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Espuma para barbear",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 4,
+      "imagemOficial": "assets/images/catalogos/eudora/49568.webp",
+      "linha": "Club 6",
+      "volume": "200 ml",
+      "peso": "190 g",
+      "publico": "masculino",
+      "apresentacao": "Produto regular",
+      "sku": "49568"
+    },
+    {
+      "id": "produto-53013",
+      "nome": "Balm Pós-Barba Pulse Action",
+      "descricao": "Balm pós-barba Pulse Action.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Balm pós-barba",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        60
+      ],
+      "ordem": 5,
+      "imagemOficial": "assets/images/catalogos/eudora/53013.webp",
+      "linha": "Pulse",
+      "peso": "75 g",
+      "publico": "masculino",
+      "apresentacao": "Produto regular",
+      "sku": "53013"
+    },
+    {
+      "id": "produto-49570",
+      "nome": "Gel Creme Pós-Barba Impression",
+      "descricao": "Gel creme pós-barba da linha Impression.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Gel creme pós-barba",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61,
+        112
+      ],
+      "ordem": 6,
+      "imagemOficial": "assets/images/catalogos/eudora/49570.webp",
+      "linha": "Impression",
+      "peso": "75 g",
+      "publico": "masculino",
+      "apresentacao": "Produto regular",
+      "sku": "49570"
+    },
+    {
+      "id": "produto-49577",
+      "nome": "Impression Eau de Parfum",
+      "descricao": "Eau de parfum com fragrância amadeirada ambarada.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        61,
+        112
+      ],
+      "ordem": 7,
+      "imagemOficial": "assets/images/catalogos/eudora/49577.webp",
+      "linha": "Impression",
+      "fragrancia": "Amadeirada ambarada",
+      "volume": "100 ml",
+      "publico": "masculino",
+      "apresentacao": "Produto regular",
+      "sku": "49577"
+    },
+    {
+      "id": "produto-85306",
+      "nome": "Sabonete Líquido Íntimo Instance Frutas Vermelhas",
+      "descricao": "Sabonete líquido íntimo da linha Instance.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete líquido íntimo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 8,
+      "imagemOficial": "assets/images/catalogos/eudora/85306.webp",
+      "linha": "Instance",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "180 ml",
+      "apresentacao": "Produto regular",
+      "sku": "85306"
+    },
+    {
+      "id": "produto-86035",
+      "nome": "Antitranspirante Desodorante Aerossol Instance Frutas Vermelhas",
+      "descricao": "Desodorante antitranspirante em aerossol.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante aerossol",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 9,
+      "imagemOficial": "assets/images/catalogos/eudora/86035.webp",
+      "linha": "Instance",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "150 ml",
+      "peso": "90 g",
+      "apresentacao": "Produto regular",
+      "sku": "86035"
+    },
+    {
+      "id": "produto-55800",
+      "nome": "Paleta de Sombras Metals",
+      "descricao": "Paleta com tons inspirados no ouro e na prata.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta de sombras",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        82
+      ],
+      "ordem": 10,
+      "imagemOficial": "assets/images/catalogos/eudora/55800.webp",
+      "peso": "5,85 g",
+      "apresentacao": "Produto regular",
+      "sku": "55800"
+    },
+    {
+      "id": "produto-70883",
+      "nome": "Caneta Delineadora Preta",
+      "descricao": "Delineador em caneta na cor preta.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Caneta delineadora",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        83
+      ],
+      "ordem": 11,
+      "imagemOficial": "assets/images/catalogos/eudora/70883.webp",
+      "volume": "1,2 ml",
+      "cor": "Preto",
+      "apresentacao": "Produto regular",
+      "sku": "70883"
+    },
+    {
+      "id": "produto-84915",
+      "nome": "Delineador Líquido Turbo Essencial Preto",
+      "descricao": "Delineador líquido na cor preta.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Delineador líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        83
+      ],
+      "ordem": 12,
+      "imagemOficial": "assets/images/catalogos/eudora/84915.webp",
+      "volume": "2,5 ml",
+      "cor": "Preto",
+      "apresentacao": "Produto regular",
+      "sku": "84915"
+    },
+    {
+      "id": "produto-54506",
+      "nome": "Primer Hidra Glow Niina Secrets",
+      "descricao": "Primer facial para preparar a pele antes da maquiagem.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Primer facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        90,
+        115
+      ],
+      "ordem": 13,
+      "imagemOficial": "assets/images/catalogos/eudora/54506.webp",
+      "linha": "Niina Secrets",
+      "volume": "15 ml",
+      "apresentacao": "Produto regular",
+      "sku": "54506"
+    },
+    {
+      "id": "p090-24",
+      "nome": "Pó Solto Perfect Match",
+      "descricao": "Pó facial solto em seis cores. A foto da Cor 1 é a capa ilustrativa das demais.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Pó facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        90
+      ],
+      "ordem": 14,
+      "imagemOficial": "assets/images/catalogos/eudora/55731.webp",
+      "peso": "12 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-1",
+          "nome": "Cor 1",
+          "sku": "55731",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/55731.webp"
+        },
+        {
+          "id": "cor-2",
+          "nome": "Cor 2",
+          "sku": "55732",
+          "disponivel": true
+        },
+        {
+          "id": "cor-3",
+          "nome": "Cor 3",
+          "sku": "55733",
+          "disponivel": true
+        },
+        {
+          "id": "cor-4",
+          "nome": "Cor 4",
+          "sku": "55734",
+          "disponivel": true
+        },
+        {
+          "id": "cor-5",
+          "nome": "Cor 5",
+          "sku": "55735",
+          "disponivel": true
+        },
+        {
+          "id": "cor-6",
+          "nome": "Cor 6",
+          "sku": "55736",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p091-25",
+      "nome": "Blush Stick Daily",
+      "descricao": "Blush cremoso em bastão. Capa ilustrativa compartilhada entre os tons.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Blush em bastão",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        88,
+        91
+      ],
+      "ordem": 15,
+      "imagemOficial": "assets/images/catalogos/eudora/P091-25.webp",
+      "peso": "5 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-1",
+          "nome": "Rosa",
+          "sku": "59883",
+          "disponivel": true
+        },
+        {
+          "id": "cor-2",
+          "nome": "Malva",
+          "sku": "59884",
+          "disponivel": true
+        },
+        {
+          "id": "cor-3",
+          "nome": "Coral",
+          "sku": "59885",
+          "disponivel": true
+        },
+        {
+          "id": "cor-4",
+          "nome": "Amora",
+          "sku": "89315",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p091-26",
+      "nome": "Contorno Stick",
+      "descricao": "Contorno cremoso em bastão com efeito semimate. Capa ilustrativa compartilhada entre os tons.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Contorno em bastão",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        91
+      ],
+      "ordem": 16,
+      "imagemOficial": "assets/images/catalogos/eudora/P091-26.webp",
+      "peso": "5 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-1",
+          "nome": "Cor 1",
+          "sku": "87455",
+          "disponivel": true
+        },
+        {
+          "id": "cor-2",
+          "nome": "Cor 2",
+          "sku": "87456",
+          "disponivel": true
+        },
+        {
+          "id": "cor-3",
+          "nome": "Cor 3",
+          "sku": "87457",
+          "disponivel": true
+        },
+        {
+          "id": "cor-4",
+          "nome": "Cor 4",
+          "sku": "86737",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "produto-07394",
+      "nome": "Hidragel Nutritivo Niina Skin",
+      "descricao": "Hidratante facial com textura em gel.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        103
+      ],
+      "ordem": 17,
+      "imagemOficial": "assets/images/catalogos/eudora/07394.webp",
+      "linha": "Niina Skin",
+      "volume": "30 ml",
+      "apresentacao": "Produto regular",
+      "sku": "07394"
+    },
+    {
+      "id": "produto-07395",
+      "nome": "Sérum Multiprotetor FPS 50 12 em 1 Niina Skin",
+      "descricao": "Sérum facial com FPS 50.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        103,
+        115
+      ],
+      "ordem": 18,
+      "imagemOficial": "assets/images/catalogos/eudora/07395.webp",
+      "linha": "Niina Skin",
+      "volume": "30 ml",
+      "subcategoria": "Proteção solar",
+      "apresentacao": "Produto regular",
+      "sku": "07395"
+    },
+    {
+      "id": "produto-59189",
+      "nome": "Refil Hidragel Nutritivo Niina Skin",
+      "descricao": "Refil do hidratante facial Hidragel Nutritivo.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Hidratante facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        103
+      ],
+      "ordem": 19,
+      "imagemOficial": "assets/images/catalogos/eudora/59189.webp",
+      "linha": "Niina Skin",
+      "volume": "30 ml",
+      "apresentacao": "Refil",
+      "sku": "59189"
+    },
+    {
+      "id": "p109-39",
+      "nome": "Protetor Solar com Cor FPS 70",
+      "descricao": "Protetor solar facial com cor. Imagens das cores 1 a 3 com tom aproximado. Capa ilustrativa para a Cor 4.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Protetor solar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        109
+      ],
+      "ordem": 20,
+      "imagemOficial": "assets/images/catalogos/eudora/56462.webp",
+      "peso": "40 g",
+      "linha": "Neo Dermo",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "subcategoria": "Proteção solar",
+      "variantes": [
+        {
+          "id": "cor-1",
+          "nome": "Cor 1",
+          "sku": "56462",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/56462.webp",
+          "procedenciaImagem": "ChatGPT",
+          "recorteAprovado": true,
+          "tomAproximado": true
+        },
+        {
+          "id": "cor-2",
+          "nome": "Cor 2",
+          "sku": "56463",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/56463.webp",
+          "procedenciaImagem": "ChatGPT",
+          "recorteAprovado": true,
+          "tomAproximado": true
+        },
+        {
+          "id": "cor-3",
+          "nome": "Cor 3",
+          "sku": "56464",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/56464.webp",
+          "procedenciaImagem": "ChatGPT",
+          "recorteAprovado": true,
+          "tomAproximado": true
+        },
+        {
+          "id": "cor-4",
+          "nome": "Cor 4",
+          "sku": "56465",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

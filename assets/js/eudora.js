@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const manifestPaths = ["data/eudora-lote-1.v1.json"];
+  const manifestPaths = ["data/eudora-lote-1.v1.json", "data/eudora-lote-2.v2.json"];
   const labels = { cor: "Cor", tom: "Tom", fragrancia: "Fragrância", faixaEtaria: "Faixa etária", fps: "FPS", apresentacao: "Apresentação" };
   const text = value => typeof value === "string" && value.trim() === value && !!value && !/[<>]/.test(value);
   const identifier = value => text(value) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
