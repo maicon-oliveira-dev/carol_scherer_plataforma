@@ -21,7 +21,7 @@ const brands = [
   },
   {
     name: "Eudora",
-    pattern: /^eudora-lote-\d+\.v1\.json$/,
+    pattern: /^eudora-lote-\d+\.v[12]\.json$/,
     sku: /^\d{5}$/,
     directory: "eudora",
     validate: eudora.validate,
@@ -45,6 +45,14 @@ function validateCatalogs({ candidates = [], report = () => {} } = {}) {
       failures.push(message);
       report(message);
     };
+    if (brand.name === "Eudora") {
+      const paths = new Set();
+      for (const ref of eudora.manifestPaths) {
+        if (!files.some(file => ref === "data/" + file) || paths.has(ref))
+          fail("Referência de manifesto Eudora inválida ou duplicada: " + ref);
+        paths.add(ref);
+      }
+    }
     let activeProducts = 0;
 
     for (const { file, candidate } of inputs) {
@@ -54,6 +62,30 @@ function validateCatalogs({ candidates = [], report = () => {} } = {}) {
         manifest = candidate ?? JSON.parse(fs.readFileSync(filePath, "utf8"));
       } catch {
         fail(`${brand.name}: ${file} não contém JSON válido.`);
+        continue;
+      }
+
+      if (brand.name === "Eudora") {
+        try {
+          if (!file.endsWith(".v" + manifest.versao + ".json")) throw new Error("Versão divergente do nome do manifesto.");
+          const next = { ids: new Set(validationSeen.ids), codes: new Set(validationSeen.codes) };
+          const enabled = eudora.validate(manifest, next);
+          const directory = "assets/images/catalogos/eudora";
+          const names = new Set(fs.readdirSync(path.join(root, directory), { withFileTypes: true })
+            .filter(entry => entry.isFile()).map(entry => entry.name));
+          for (const product of manifest.produtos) {
+            for (const item of [product, ...(product.variantes || [])]) {
+              if (item.imagemOficial && !names.has(path.posix.basename(item.imagemOficial)))
+                throw new Error("Imagem ausente ou capitalização divergente: " + item.imagemOficial);
+            }
+          }
+          validationSeen.ids = next.ids;
+          validationSeen.codes = next.codes;
+          for (const code of next.codes) seen.add(code);
+          for (const p of manifest.produtos)
+            for (const item of [p, ...(p.variantes || [])]) if (item.sku) skus.add(item.sku);
+          activeProducts += enabled.length;
+        } catch (error) { fail(brand.name + ": " + file + ": " + error.message); }
         continue;
       }
 

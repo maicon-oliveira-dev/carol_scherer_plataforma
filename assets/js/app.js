@@ -1196,7 +1196,7 @@ const catalogContexts = {
   },
   eudora: {
     primaryFilters: ["search", "category"],
-    refinementFilters: ["category", "line", "volume"],
+    refinementFilters: ["category", "line", "volume", "shade", "fragrance", "presentation"],
   },
   combined: {
     primaryFilters: ["search", "category"],
@@ -1222,8 +1222,11 @@ const normalizeSearch = (text) =>
     .replace(/\p{M}/gu, "")
     .trim()
     .toLocaleLowerCase("pt-BR");
+// Os carregadores entregam novos objetos quando os dados são atualizados.
+const productSearchTexts = new WeakMap();
 function getProductSearchText(product) {
-  return normalizeSearch(
+  if (productSearchTexts.has(product)) return productSearchTexts.get(product);
+  const searchText = normalizeSearch(
     [
       product.name,
       product.shortDescription,
@@ -1238,11 +1241,14 @@ function getProductSearchText(product) {
       ...(product.variations || []).flatMap((variation) => [
         variation.name,
         variation.code,
+        variation.volume,
       ]),
     ]
       .filter(Boolean)
       .join(" "),
   );
+  productSearchTexts.set(product, searchText);
+  return searchText;
 }
 const assetBase = new URL(
   "../../",
@@ -1569,7 +1575,10 @@ if (menuNav && menuButton) {
   });
 }
 
-function productCard(product) {
+const productPickers = new WeakMap();
+const productSelections = new WeakMap();
+
+function productCard(product, query) {
   const card = document.createElement("article");
   card.className = "favorite-card";
   card.dataset.brand = product.brand;
@@ -1578,10 +1587,25 @@ function productCard(product) {
   if (product.brand === "Jequiti" && /_v2\.png(?:$|[?#])/.test(product.image))
     picture.classList.add("jequiti-v2-image");
   const image = document.createElement("img");
-  image.src = new URL(product.image, assetBase).href;
   image.alt = `${product.name} - ${product.brand}`;
   image.loading = "lazy";
   image.decoding = "async";
+  const warning = document.createElement("span");
+  warning.textContent = "Imagem indisponível";
+  warning.hidden = true;
+  picture.append(warning);
+  image.addEventListener("error", () => {
+    const cover = new URL(product.image, assetBase).href;
+    if (image.src !== cover) image.src = cover;
+    else {
+      image.style.display = "none";
+      warning.hidden = false;
+    }
+  });
+  image.addEventListener("load", () => {
+    image.style.display = "";
+    warning.hidden = true;
+  });
   picture.append(image);
   const body = document.createElement("div");
   body.className = "favorite-body";
@@ -1610,6 +1634,13 @@ function productCard(product) {
   link.textContent = "Consultar com a Carol ↗";
   const whatsappHref = (selectedVariation) => {
     const code = selectedVariation?.code || product.code || product.codeRange;
+    if (product.brand === "Eudora") {
+      const lines = ["Olá, Carol! Tenho interesse neste produto.", "", "Marca: Eudora",
+        "Produto: " + product.name, selectedVariation && product.optionLabel + ": " + selectedVariation.name,
+        code && "Código: " + code, product.volume && "Conteúdo: " + product.volume,
+        "", "Poderia me informar o valor e a disponibilidade?"];
+      return "https://wa.me/5547997854773?text=" + encodeURIComponent(lines.filter(line => typeof line === "string").join("\n"));
+    }
     if (product.brand === "Avon") {
       const name = selectedVariation
         ? `${product.name}, tom ${selectedVariation.name}`
@@ -1673,24 +1704,25 @@ function productCard(product) {
     const trigger = document.createElement("button");
     trigger.type = "button";
     trigger.className = "variation-trigger";
-    trigger.textContent = `${product.variations.length} tons disponíveis ▾`;
+    const isEudora = product.brand === "Eudora";
+    trigger.textContent = isEudora ? product.optionLabel + " · " + product.variations.length + " opções ▾" : `${product.variations.length} tons disponíveis ▾`;
     trigger.setAttribute("aria-expanded", "false");
     trigger.setAttribute("aria-haspopup", "listbox");
     const selected = document.createElement("p");
     selected.className = "variation-selection";
     selected.hidden = true;
     const isAvon = product.brand === "Avon";
-    const clear = isAvon ? document.createElement("button") : null;
+    const clear = isAvon || isEudora ? document.createElement("button") : null;
     if (clear) {
       clear.type = "button";
       clear.className = "variation-clear";
-      clear.textContent = "Limpar seleção de tom";
+      clear.textContent = isEudora ? "Limpar seleção" : "Limpar seleção de tom";
       clear.hidden = true;
     }
     const menu = document.createElement("div");
     menu.className = "variation-menu";
     menu.setAttribute("role", "listbox");
-    menu.setAttribute("aria-label", `Tons de ${product.name}`);
+    menu.setAttribute("aria-label", isEudora ? product.optionLabel + " de " + product.name : `Tons de ${product.name}`);
     menu.hidden = true;
     const optionButtons = [];
     let suppressFocusOpen = false;
@@ -1717,9 +1749,16 @@ function productCard(product) {
         button.setAttribute("aria-selected", String(isSelected));
       });
       selected.textContent = variation ? `Tom selecionado: ${variation.name}` : "";
+      if (isEudora && variation) {
+        selected.textContent = product.optionLabel + ": " + variation.name + " · " + variation.code +
+          (!variation.available ? " · Indisponível" : "") +
+          (variation.approximateShade ? " · Tom aproximado" : "") +
+          (!variation.image ? " · Capa ilustrativa" : "");
+      }
       selected.hidden = !variation;
       if (clear) clear.hidden = !variation;
-      image.src = new URL(variation?.image || product.image, assetBase).href;
+      const src = new URL(variation?.image || product.image, assetBase).href;
+      if (image.src !== src) image.src = src;
       link.href = whatsappHref(variation);
       setOpen(false);
       if (restoreFocus) {
@@ -1745,30 +1784,33 @@ function productCard(product) {
       }
       const tone = document.createElement("span");
       tone.className = "variation-name";
-      tone.textContent = variation.name;
+      tone.textContent = variation.name + (isEudora && !variation.available ? " · Indisponível" : "");
       const variationCode = document.createElement("span");
       variationCode.className = "variation-code";
       variationCode.textContent = variation.code;
       option.append(tone, variationCode);
-      option.addEventListener("click", () =>
-        selectVariation(variation, option),
-      );
+      option.addEventListener("click", () => {
+        productSelections.set(product, variation.code);
+        selectVariation(variation, option);
+      });
       optionButtons.push(option);
       menu.append(option);
     });
-    const initialVariation = product.variations.find(
-      (variation) => variation.code === product.defaultVariationCode,
-    );
-    if (initialVariation)
-      selectVariation(
-        initialVariation,
-        optionButtons.find(
-          (option) =>
-            option.querySelector(".variation-code")?.textContent ===
-            initialVariation.code,
-        ),
-        false,
-      );
+    let matchedSku;
+    const updateQuery = (query) => {
+      const match = isEudora
+        ? product.variations.find((variation) => variation.code === query)?.code
+        : undefined;
+      if (match === matchedSku && image.src) return;
+      matchedSku = match;
+      const code = match || (productSelections.has(product)
+        ? productSelections.get(product)
+        : product.defaultVariationCode);
+      const index = product.variations.findIndex((variation) => variation.code === code);
+      selectVariation(product.variations[index], optionButtons[index], false);
+    };
+    productPickers.set(card, { updateQuery, close: () => setOpen(false) });
+    updateQuery(query);
     trigger.addEventListener("pointerdown", () => {
       menuWasOpenOnPointerDown = !menu.hidden;
     });
@@ -1809,10 +1851,7 @@ function productCard(product) {
         if (!picker.contains(document.activeElement)) setOpen(false);
       }),
     );
-    document.addEventListener("pointerdown", (event) => {
-      if (!picker.contains(event.target)) setOpen(false);
-    });
-    if (window.matchMedia?.("(hover: hover)").matches) {
+    if (!isEudora && window.matchMedia?.("(hover: hover)").matches) {
       const cancelHoverClose = () => {
         window.clearTimeout(hoverCloseTimer);
       };
@@ -1835,33 +1874,29 @@ function productCard(product) {
     picker.append(trigger, selected, menu);
     body.append(picker);
     if (clear) {
-      clear.addEventListener("click", () => selectVariation());
+      clear.addEventListener("click", () => {
+        productSelections.set(product, null);
+        selectVariation();
+      });
       body.append(clear);
     }
   }
+  if (!image.src) image.src = new URL(product.image, assetBase).href;
   body.append(link);
   card.append(picture, body);
   return card;
-}
-function loadProducts(items) {
-  return Promise.all(
-    items
-      .filter((p) => p.image)
-      .map(
-        (p) =>
-          new Promise((resolve) => {
-            const image = new Image();
-            image.onload = () => resolve(p);
-            image.onerror = () => resolve(null);
-            image.src = new URL(p.image, assetBase).href;
-          }),
-      ),
-  ).then((results) => results.filter(Boolean));
 }
 const brandGrid = document.querySelector(
   "#brand-products, #natura-products, #products",
 );
 if (brandGrid) {
+  document.addEventListener("pointerdown", (event) => {
+    document.querySelectorAll(".variation-picker.is-open").forEach((picker) => {
+      if (!picker.contains(event.target))
+        productPickers.get(picker.closest(".favorite-card"))?.close();
+    });
+  });
+
   const filter = document.querySelector("#type-filter");
   const empty = document.querySelector("#brand-empty, #empty");
   const count = document.querySelector("#brand-count, #catalog-count");
@@ -1981,11 +2016,37 @@ if (brandGrid) {
     .filter(Boolean);
   if (sharedFilters && filter) controls.unshift(filter);
   const search = document.querySelector("#catalog-search");
+  if (search) search.value = new URL(location.href).searchParams.get("busca") || "";
   const refine = document.querySelector("#catalog-refine-trigger"),
     panel = document.querySelector("#catalog-refine-panel"),
     chips = document.querySelector(".catalog-active-filters");
   let available = [];
-  const cards = new WeakMap();
+  let visibleCards = new Map();
+  let results = [];
+  let page = 1;
+  let searchTimer;
+  let editingSearch = false;
+  let catalogReady = false;
+  let catalogPhase = "loading";
+  const pageSize = 30;
+  const pagination = document.createElement("nav");
+  pagination.className = "catalog-pagination";
+  pagination.setAttribute("aria-label", "Paginação do catálogo");
+  pagination.hidden = true;
+  brandGrid.after(pagination);
+  brandGrid.tabIndex = -1;
+  count.setAttribute("aria-atomic", "true");
+  const number = new Intl.NumberFormat("pt-BR");
+  const filterParams = {
+    marca: "brand",
+    categoria: "category",
+    tipo: "type",
+    linha: "line",
+    apresentacao: "presentation",
+    fragrancia: "fragrance",
+    volume: "volume",
+    tom: "shade",
+  };
   const brandFilter = document.querySelector("#catalog-brand-filter");
   const filterLabels = {
     type: "Todos os tipos",
@@ -2010,6 +2071,12 @@ if (brandGrid) {
     if (id === "type") return [product.productType];
     if (id === "category" && sharedFilters)
       return [categoryName(product.category)];
+    if (product.brand === "Eudora" && product.variations) {
+      const optionFilters = { Cor: "shade", Tom: "shade", "Fragrância": "fragrance", "Apresentação": "presentation" };
+      if (optionFilters[product.optionLabel] === id)
+        return [product[id], ...product.variations.map(v => v.name)];
+      if (id === "shade") return [product.shade];
+    }
     if (id === "shade")
       return [
         product.shade,
@@ -2017,11 +2084,17 @@ if (brandGrid) {
       ];
     return [product[id]];
   };
+  const filterScopes = new Map();
   function populateFilters() {
+    const brand = brandFilter?.value || "";
     const scoped = brandFilter?.value
       ? available.filter((product) => product.brand === brandFilter.value)
       : available;
     for (const [id, select] of filters) {
+      const scope = id === "brand" ? "" : brand;
+      const previousScope = filterScopes.get(id);
+      if (previousScope?.items === available && previousScope.brand === scope) continue;
+      filterScopes.set(id, { items: available, brand: scope });
       const items = id === "brand" ? available : scoped;
       const values = [
         ...new Set(
@@ -2076,6 +2149,9 @@ if (brandGrid) {
         ? `Refinar filtros · ${active.length}`
         : "Refinar filtros";
     if (!chips) return;
+    const signature = JSON.stringify(active.map((control) => [control.id, control.value]));
+    if (signature === chips.dataset.filters) return;
+    chips.dataset.filters = signature;
     chips.replaceChildren();
     chips.hidden = !active.length;
     active.forEach((control) => {
@@ -2093,7 +2169,8 @@ if (brandGrid) {
         control.value = "";
         if (control === brandFilter) populateFilters();
         control.dispatchEvent(new Event("catalog-selection-update"));
-        renderBrand();
+        editingSearch = false;
+        applyCriteria();
       });
       chips.append(chip);
     });
@@ -2104,54 +2181,159 @@ if (brandGrid) {
       clearAll.textContent = "Limpar tudo";
       clearAll.addEventListener("click", () => {
         setPanel(false);
-        controls.forEach((control) => {
-          control.value = "";
-        });
-        populateFilters();
+        clearRefinements();
         if (search) search.value = "";
-        renderBrand();
+        editingSearch = false;
+        applyCriteria();
       });
       chips.append(clearAll);
     }
   };
+  function writeCatalogUrl(mode) {
+    const url = new URL(location.href);
+    for (const [param, id] of Object.entries(filterParams)) {
+      const select = filters.get(id);
+      if (!select) continue;
+      if (select.value) url.searchParams.set(param, select.value);
+      else url.searchParams.delete(param);
+    }
+    if (search?.value.trim()) url.searchParams.set("busca", search.value.trim());
+    else if (search) url.searchParams.delete("busca");
+    if (page > 1) url.searchParams.set("pagina", page);
+    else url.searchParams.delete("pagina");
+    if (url.href !== location.href) history[mode](history.state, "", url);
+  }
+
+  function drawPagination(totalPages) {
+    pagination.hidden = totalPages <= 1;
+    pagination.replaceChildren();
+    if (pagination.hidden) return;
+    const button = (label, target, disabled = false, current = false) => {
+      const control = document.createElement("button");
+      control.type = "button";
+      control.textContent = label;
+      control.dataset.page = target;
+      control.disabled = disabled;
+      if (current) control.setAttribute("aria-current", "page");
+      if (typeof label === "number")
+        control.setAttribute("aria-label", "Página " + label);
+      return control;
+    };
+    pagination.append(button("Anterior", page - 1, page === 1));
+    const pages = [...new Set([1, page - 1, page, page + 1, totalPages])]
+      .filter((value) => value >= 1 && value <= totalPages)
+      .sort((a, b) => a - b);
+    pages.forEach((value, index) => {
+      const gap = value - pages[index - 1];
+      if (gap === 2) pagination.append(button(value - 1, value - 1));
+      if (gap > 2) {
+        const ellipsis = document.createElement("span");
+        ellipsis.textContent = "…";
+        ellipsis.setAttribute("aria-hidden", "true");
+        pagination.append(ellipsis);
+      }
+      pagination.append(button(value, value, false, value === page));
+    });
+    pagination.append(button("Próxima", page + 1, page === totalPages));
+  }
+
   function renderBrand() {
+    const query = normalizeSearch(search?.value || "");
+    const totalPages = Math.ceil(results.length / pageSize);
+    page = Math.min(page, totalPages || 1);
+    const first = (page - 1) * pageSize;
+    const products = results.slice(first, first + pageSize);
+    const nextCards = new Map(products.map((product) => {
+      const card = visibleCards.get(product) || productCard(product, query);
+      productPickers.get(card)?.updateQuery(query);
+      return [product, card];
+    }));
+    const next = [...nextCards.values()];
+    if (next.length !== brandGrid.children.length ||
+        next.some((card, index) => card !== brandGrid.children[index]))
+      brandGrid.replaceChildren(...next);
+    visibleCards = nextCards;
+    const summary = results.length
+      ? `Exibindo ${number.format(first + 1)} a ${number.format(first + products.length)} de ${number.format(results.length)} ${results.length === 1 ? "produto" : "produtos"}`
+      : catalogPhase === "partial" || catalogPhase === "retrying"
+        ? "0 produtos encontrados entre os lotes carregados"
+        : "0 produtos encontrados";
+    if (count.textContent !== summary) count.textContent = summary;
+    drawPagination(totalPages);
+    if (emptyCatalogControls) emptyCatalogControls.hidden = !available.length;
+    const unavailable = catalogPhase === "unavailable" ||
+      (catalogPhase === "retrying" && !available.length);
+    count.hidden = unavailable;
+    empty.hidden = results.length > 0 || unavailable;
+    empty.textContent = catalogPhase === "partial" || catalogPhase === "retrying"
+      ? "Nenhum produto dos lotes carregados corresponde aos filtros selecionados."
+      : available.length
+        ? "Nenhum produto encontrado para os filtros selecionados."
+        : emptyCatalogMessage;
+    updateRefinementUi();
+  }
+
+  function findResults() {
     const query = normalizeSearch(search?.value || "");
     const skuQuery = query.match(/^b?(\d{5})$/)?.[1];
     const selected = [...filters].filter(([, select]) => select.value);
-    const result = available.filter((p) => {
-      if (
-        !selected.every(([id, select]) =>
-          productValues(p, id).includes(select.value),
-        )
-      )
-        return false;
-      if (!query) return true;
-      if (skuQuery && p.brand === "O Boticário")
-        return p.code === `B${skuQuery}`;
-      return getProductSearchText(p).includes(query);
+    results = available.filter((product) => {
+      const matches = !query || (skuQuery && product.brand === "O Boticário"
+        ? product.code === `B${skuQuery}`
+        : getProductSearchText(product).includes(query));
+      return matches && selected.every(([id, select]) =>
+        productValues(product, id).includes(select.value),
+      );
     });
-    brandGrid.replaceChildren(
-      ...result.map((product) => {
-        if (!cards.has(product)) cards.set(product, productCard(product));
-        return cards.get(product);
-      }),
-    );
-    count.textContent = `${result.length} ${result.length === 1 ? "produto exibido" : "produtos exibidos"}`;
-    if (emptyCatalogControls) emptyCatalogControls.hidden = !available.length;
-    empty.hidden = result.length > 0;
-    empty.textContent = available.length
-      ? "Nenhum produto encontrado para os filtros selecionados."
-      : emptyCatalogMessage;
-    updateRefinementUi();
   }
+
+  function applyCriteria(mode = "pushState") {
+    clearTimeout(searchTimer);
+    searchTimer = undefined;
+    if (!catalogReady) return;
+    page = 1;
+    findResults();
+    renderBrand();
+    writeCatalogUrl(mode);
+  }
+
+  pagination.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-page]");
+    if (!button || button.disabled || Number(button.dataset.page) === page) return;
+    setPanel(false);
+    if (searchTimer !== undefined) {
+      applyCriteria(editingSearch ? "replaceState" : "pushState");
+      return;
+    }
+    editingSearch = false;
+    page = Number(button.dataset.page);
+    renderBrand();
+    writeCatalogUrl("pushState");
+    brandGrid.focus();
+    brandGrid.scrollIntoView({ block: "start" });
+  });
+
+  const changePrimaryFilter = (event) => {
+    const value = event.target.value;
+    setPanel(false);
+    event.target.value = value;
+    editingSearch = false;
+    applyCriteria();
+  };
   if (sharedFilters)
     document
       .querySelector("#catalog-category-filter")
-      ?.addEventListener("change", renderBrand);
-  else filter?.addEventListener("change", renderBrand);
+      ?.addEventListener("change", changePrimaryFilter);
+  else filter?.addEventListener("change", changePrimaryFilter);
+  search?.addEventListener("focus", () => { editingSearch = false; });
   search?.addEventListener("input", () => {
     setPanel(false);
-    renderBrand();
+    if (!catalogReady) return;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      applyCriteria(editingSearch ? "replaceState" : "pushState");
+      editingSearch = true;
+    }, 180);
   });
   refine?.addEventListener("click", () => setPanel(panel.hidden));
   document
@@ -2165,17 +2347,20 @@ if (brandGrid) {
     ?.addEventListener("click", () => {
       savedRefinements = undefined;
       setPanel(false);
-      renderBrand();
+      editingSearch = false;
+      applyCriteria();
       refine?.focus();
     });
+  function clearRefinements() {
+    controls.forEach((control) => { control.value = ""; });
+    populateFilters();
+    controls.forEach((control) => {
+      control.dispatchEvent(new Event("catalog-selection-update"));
+    });
+  }
   document
     .querySelector(".catalog-refine-clear")
-    ?.addEventListener("click", () => {
-      controls.forEach((control) => {
-        control.value = "";
-      });
-      populateFilters();
-    });
+    ?.addEventListener("click", clearRefinements);
   const closeRefinementsOutside = (event) => {
     if (
       panel &&
@@ -2199,97 +2384,187 @@ if (brandGrid) {
       refine?.focus();
     }
   });
-  renderBrand();
   const otherProducts = products.filter((product) => {
+    if (!product.image) return false;
     if (!combined) return product.brand === brandName;
-    return (
-      !audience ||
-      product.audience === audience ||
-      product.audience === "unissex"
-    );
+    return !audience || product.audience === audience || product.audience === "unissex";
   });
-  const loading = integrated
-    ? Promise.all([
-        otherProducts.filter((product) => product.image),
-        combined || brandName === "Natura"
-          ? (window.loadNaturaCatalog?.() || Promise.resolve([])).catch(
-              (error) => {
-                console.error("Catálogo Natura indisponível.", error);
-                return [];
-              },
-            )
-          : Promise.resolve([]),
-        combined || brandName === "O Boticário"
-          ? (window.loadBoticarioCatalog?.() || Promise.resolve([])).catch(
-              (error) => {
-                console.error("Catálogo O Boticário indisponível.", error);
-                return [];
-              },
-            )
-          : Promise.resolve([]),
-        !audience && (combined || brandName === "Avon")
-          ? (window.loadAvonCatalog?.() || Promise.resolve([])).catch(
-              (error) => {
-                console.error("Catálogo Avon indisponível.", error);
-                return [];
-              },
-            )
-          : Promise.resolve([]),
-        !audience && (combined || brandName === "Eudora")
-          ? (window.loadEudoraCatalog?.() || Promise.resolve([])).catch(
-              (error) => {
-                console.error("Catálogo Eudora indisponível.", error);
-                return [];
-              },
-            )
-          : Promise.resolve([]),
-      ]).then(([others, natura, boticario, avon, eudora]) => [
-        ...others.map((product) => ({
-          ...product,
-          presentation: "Produto regular",
-        })),
-        ...natura.filter(
-          (product) => !audience || product.audience === audience,
-        ),
-        ...boticario.filter(
-          (product) => !audience || product.audience === audience,
-        ),
-        ...avon,
-        ...eudora,
-      ])
-    : loadProducts(otherProducts);
-  loading.then((items) => {
-    available = items;
-    populateFilters();
-    const params = new URL(window.location.href).searchParams;
-    const filterParams = {
-      marca: "brand",
-      categoria: "category",
-      tipo: "type",
-      linha: "line",
-      apresentacao: "presentation",
-      fragrancia: "fragrance",
-      volume: "volume",
-      tom: "shade",
+  const legacyProducts = integrated
+    ? otherProducts.map((product) => ({ ...product, presentation: "Produto regular" }))
+    : otherProducts;
+  const sources = [
+    { brand: "Natura", loader: "loadNaturaCatalog", file: "natura.js" },
+    { brand: "O Boticário", loader: "loadBoticarioCatalog", file: "boticario.js" },
+    { brand: "Avon", loader: "loadAvonCatalog", file: "avon.js" },
+    { brand: "Eudora", loader: "loadEudoraCatalog", file: "eudora.js" },
+  ].filter(({ brand }) => {
+    if (!combined) return brandName === brand;
+    // As vitrines de público usam os dados Natura, Eudora e os produtos legados.
+    return !audience || brand === "Natura" || brand === "Eudora";
+  });
+
+  const feedback = document.createElement("div");
+  feedback.className = "catalog-feedback";
+  const status = document.createElement("p");
+  status.setAttribute("role", "status");
+  status.setAttribute("aria-atomic", "true");
+  const retry = document.createElement("button");
+  retry.type = "button";
+  retry.textContent = "Tentar novamente";
+  feedback.append(status, retry);
+  brandGrid.before(feedback);
+
+  function setCatalogPhase(phase) {
+    catalogPhase = phase;
+    const busy = phase === "loading" || phase === "retrying";
+    brandGrid.setAttribute("aria-busy", String(busy));
+    brandGrid.dataset.catalogState = phase;
+    feedback.hidden = phase === "ready";
+    retry.hidden = phase === "loading" || phase === "ready";
+    retry.disabled = phase === "retrying";
+    const messages = {
+      loading: "Carregando catálogo…",
+      retrying: "Tentando recuperar os produtos…",
+      partial: "Alguns produtos não puderam ser carregados. Você pode continuar navegando ou tentar novamente.",
+      unavailable: "O catálogo está temporariamente indisponível. Tente novamente.",
+      ready: "",
     };
+    status.textContent = messages[phase];
+  }
+
+  function recoverScript(file) {
+    return new Promise((resolve) => {
+      const script = document.createElement("script");
+      const finish = () => {
+        clearTimeout(timer);
+        script.remove();
+        resolve();
+      };
+      const timer = setTimeout(finish, 10000);
+      script.onload = finish;
+      script.onerror = finish;
+      script.src = new URL("assets/js/" + file, assetBase).href;
+      document.head.append(script);
+    });
+  }
+
+  async function loadSource(source, recovering) {
+    try {
+      if (recovering && !window[source.loader]?.createSession)
+        await recoverScript(source.file);
+      if (!window.catalogManifestLoader || !window[source.loader]?.createSession) {
+        const path = window.catalogManifestLoader ? source.file : "catalog-loader.js";
+        console.warn("Catálogo: dependência indisponível", {
+          brand: source.brand, path: "assets/js/" + path, type: "dependencia",
+          attempts: (source.dependencyAttempts = (source.dependencyAttempts || 0) + 1),
+        });
+        source.incomplete = true;
+        return { products: source.products || [], incomplete: true };
+      }
+      source.session ||= window[source.loader].createSession();
+      const { products, failures } = await source.session.load();
+      source.products = products;
+      if (source.incomplete && !failures.length) {
+        console.info("Catálogo: marca recuperada", { brand: source.brand });
+      }
+      source.incomplete = failures.length > 0;
+      return { products, incomplete: source.incomplete };
+    } catch (error) {
+      console.error("Catálogo: falha inesperada no carregador", {
+        brand: source.brand, path: "assets/js/" + source.file, type: "carregador",
+        reason: error.message,
+      });
+      source.incomplete = true;
+      return { products: source.products || [], incomplete: true };
+    }
+  }
+
+  function restoreCatalogUrl(pendingSearch) {
+    clearTimeout(searchTimer);
+    searchTimer = undefined;
+    editingSearch = false;
+    setPanel(false);
+    const params = new URL(location.href).searchParams;
+    if (search) search.value = pendingSearch ?? params.get("busca") ?? "";
+    const requestedBrand = params.get("marca")?.trim();
+    if (brandFilter) {
+      brandFilter.value = [...brandFilter.options].find(({ value }) =>
+        normalizeSearch(value) === normalizeSearch(requestedBrand || ""),
+      )?.value || "";
+    }
+    populateFilters();
     for (const [param, id] of Object.entries(filterParams)) {
       const select = filters.get(id);
-      const requested = params.get(param)?.trim();
-      if (!select || !requested) continue;
-      const option = [...select.options].find(
-        ({ value }) =>
-          normalizeSearch(value) ===
-          normalizeSearch(
-            id === "category" ? categoryName(requested) : requested,
-          ),
-      );
-      if (!option) continue;
-      select.value = option.value;
-      if (id === "brand") populateFilters();
+      if (!select || select === brandFilter) continue;
+      const requested = params.get(param)?.trim() || "";
+      const value = id === "category" && requested ? categoryName(requested) : requested;
+      select.value = [...select.options].find((option) =>
+        normalizeSearch(option.value) === normalizeSearch(value),
+      )?.value || "";
     }
-    if (search) search.value = params.get("busca") || search.value;
+    for (const select of filters.values())
+      select.dispatchEvent(new Event("catalog-selection-update"));
+    const requestedPage = params.get("pagina") || "";
+    page = /^\d+$/.test(requestedPage) && Number.isSafeInteger(Number(requestedPage))
+      ? Math.max(1, Number(requestedPage))
+      : 1;
+    findResults();
     renderBrand();
+    if (catalogPhase === "ready" && params.has("pagina") && requestedPage !== String(page)) {
+      const url = new URL(location.href);
+      if (page > 1) url.searchParams.set("pagina", page);
+      else url.searchParams.delete("pagina");
+      history.replaceState(history.state, "", url);
+    }
+  }
+
+  window.addEventListener("popstate", () => {
+    if (catalogReady) restoreCatalogUrl();
   });
+  async function refreshCatalog(recovering = false) {
+    if (refreshing) return;
+    refreshing = true;
+    const returnFocus = document.activeElement === retry;
+    setCatalogPhase(recovering ? "retrying" : "loading");
+    try {
+      if (recovering && sources.length && !window.catalogManifestLoader)
+        await recoverScript("catalog-loader.js");
+      const loaded = await Promise.all(sources.map((source) => loadSource(source, recovering)));
+      const items = [
+        ...legacyProducts,
+        ...loaded.flatMap(({ products }) => products.filter((product) =>
+          !audience || product.audience === audience ||
+          (product.brand === "Eudora" && product.audience === "unissex"),
+        )),
+      ];
+      const incomplete = loaded.some((result) => result.incomplete);
+      const initialSearch = new URL(location.href).searchParams.get("busca") || "";
+      const pendingSearch = search && search.value !== initialSearch ? search.value : undefined;
+      setPanel(false);
+      if (items.length !== available.length ||
+          items.some((product, index) => product !== available[index])) {
+        available = items;
+        populateFilters();
+      }
+      catalogReady = true;
+      setCatalogPhase(incomplete ? (available.length ? "partial" : "unavailable") : "ready");
+      restoreCatalogUrl(pendingSearch);
+      if (pendingSearch !== undefined) applyCriteria();
+    } catch (error) {
+      console.error("Catálogo: falha ao atualizar a vitrine", { reason: error.message });
+      setCatalogPhase(available.length ? "partial" : "unavailable");
+    } finally {
+      refreshing = false;
+      if (returnFocus && document.activeElement === document.body)
+        (retry.hidden ? brandGrid : retry).focus({ preventScroll: true });
+    }
+  }
+
+  let refreshing = false;
+  retry.addEventListener("click", () => refreshCatalog(true));
+  count.hidden = true;
+  empty.hidden = true;
+  refreshCatalog();
 }
 
 function upgradeSelects() {

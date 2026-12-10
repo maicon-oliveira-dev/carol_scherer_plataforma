@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Natura | Carol Scherer Cosméticos</title>
     <link rel="stylesheet" href="../../assets/css/style.css" />
+    <script defer src="../../assets/js/catalog-loader.js"></script>
     <script defer src="../../assets/js/natura.js"></script>
     <script defer src="../../assets/js/app.js"></script>
   </head>
@@ -54,9 +55,9 @@
               <h2>Produtos Natura</h2>
             </div>
           </div>
-          <p id="brand-count" aria-live="polite">0 produtos exibidos</p>
+          <p id="brand-count" hidden aria-live="polite">0 produtos exibidos</p>
           <div id="natura-products" class="grid catalog-grid"></div>
-          <div id="brand-empty" class="notice" role="status">
+          <div id="brand-empty" hidden class="notice" role="status">
             O catálogo de produtos está sendo preparado.
           </div>
         </div>

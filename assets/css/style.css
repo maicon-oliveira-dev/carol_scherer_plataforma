@@ -4353,3 +4353,101 @@ html:not([data-theme="light"])
     grid-column: 2;
   }
 }
+
+.catalog-grid[tabindex="-1"] {
+  scroll-margin-top: 112px;
+}
+
+.catalog-pagination:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .375rem;
+  margin-block: 1.5rem 0;
+  color: var(--color-text-muted);
+}
+
+.catalog-pagination button {
+  min-width: 2.5rem;
+  min-height: 2.75rem;
+  padding: .375rem .625rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: .5rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.catalog-pagination button:hover:not(:disabled),
+.catalog-pagination button[aria-current="page"] {
+  border-color: var(--color-accent-soft);
+  background: var(--color-surface-raised);
+  color: var(--color-accent-soft);
+}
+
+.catalog-pagination button[aria-current="page"] {
+  font-weight: 700;
+}
+
+.catalog-pagination button:focus-visible,
+.catalog-grid[tabindex="-1"]:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.catalog-pagination button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+@media (max-width: 480px) {
+  .catalog-pagination:not([hidden]) {
+    gap: .25rem;
+  }
+
+  .catalog-pagination button {
+    min-width: 2rem;
+    padding-inline: .375rem;
+  }
+}
+
+.catalog-feedback:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+  margin-block: .75rem 1rem;
+  padding: .75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: .75rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.catalog-feedback p {
+  margin: 0;
+  flex: 1 1 18rem;
+}
+
+.catalog-feedback button {
+  min-height: 2.75rem;
+  padding: .375rem .75rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: .5rem;
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.catalog-feedback button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.catalog-feedback button:disabled {
+  color: var(--color-text-muted);
+  cursor: default;
+}

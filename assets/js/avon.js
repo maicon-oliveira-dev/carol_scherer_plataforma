@@ -101,23 +101,18 @@
   }
 
   const root = new URL("../../", document.currentScript.src);
-  window.loadAvonCatalog = async () => {
-    const manifests = await Promise.all(
-      manifestPaths.map(async (path) => {
-        const response = await fetch(new URL(path, root), {
-          cache: "no-cache",
-        });
-        if (!response.ok)
-          throw new Error(
-            `Manifesto Avon indisponível: ${path} (HTTP ${response.status}).`,
-          );
-        return response.json();
-      }),
-    );
-    const seen = { ids: new Set(), codes: new Set() };
-    return manifests
-      .flatMap((manifest) => validate(manifest, seen))
-      .map((product) => ({
+  window.loadAvonCatalog = (...args) => loader()(...args);
+  window.loadAvonCatalog.createSession = () => loader().createSession();
+
+  function loader() {
+    return window.catalogManifestLoader.brand({
+      brand: "Avon",
+      paths: manifestPaths,
+      root,
+      initialRegistry: () => ({ ids: new Set(), codes: new Set() }),
+      cloneRegistry: (seen) => ({ ids: new Set(seen.ids), codes: new Set(seen.codes) }),
+      validate,
+      adapt: (product) => ({
         id: `avon-${product.id}`,
         brand: "Avon",
         code: product.sku,
@@ -132,6 +127,7 @@
           code: tone.sku,
           image: tone.imagemOficial,
         })),
-      }));
-  };
+      }),
+    });
+  }
 })();

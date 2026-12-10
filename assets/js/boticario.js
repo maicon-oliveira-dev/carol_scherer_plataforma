@@ -125,51 +125,33 @@
     "data/boticario-lote-38.v1.json",
   ];
 
-  async function load() {
-    const results = await Promise.allSettled(
-      manifests.map(async (path) => {
-        const response = await fetch(new URL(path, root), {
-          cache: "no-cache",
-        });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
-      }),
-    );
-    const products = [];
-    let seen = new Set();
-    results.forEach((result, index) => {
-      try {
-        if (result.status === "rejected") throw result.reason;
-        const batchSeen = new Set(seen);
-        const batch = validate(result.value, batchSeen);
-        if (batch.length) {
-          products.push(...batch);
-          seen = batchSeen;
-        }
-      } catch (error) {
-        console.error(
-          `Catálogo O Boticário: falha no manifesto ${manifests[index]}.`,
-          error,
-        );
-      }
-    });
-    return products.map((product) => ({
-      brand: "O Boticário",
-      code: product.sku,
-      name: product.nome,
-      category: product.categoria,
-      presentation: product.apresentacao,
-      line: product.linha,
-      productType: product.tipo,
-      volume: product.volume,
-      shade:
-        product.nome.match(/\bTom (\d+[A-Z])\b/u)?.[1] ||
-        namedShades[product.sku] ||
-        "",
-      shortDescription: product.descricao,
-      image: product.imagemOficial,
-    }));
-  }
+  window.loadBoticarioCatalog = (...args) => loader()(...args);
+  window.loadBoticarioCatalog.createSession = () => loader().createSession();
 
-  window.loadBoticarioCatalog = load;
+  function loader() {
+    return window.catalogManifestLoader.brand({
+      brand: "O Boticário",
+      paths: manifests,
+      root,
+      initialRegistry: () => new Set(),
+      cloneRegistry: (seen) => new Set(seen),
+      validate,
+      adapt: (product) => ({
+        brand: "O Boticário",
+        code: product.sku,
+        name: product.nome,
+        category: product.categoria,
+        presentation: product.apresentacao,
+        line: product.linha,
+        productType: product.tipo,
+        volume: product.volume,
+        shade:
+          product.nome.match(/\bTom (\d+[A-Z])\b/u)?.[1] ||
+          namedShades[product.sku] ||
+          "",
+        shortDescription: product.descricao,
+        image: product.imagemOficial,
+      }),
+    });
+  }
 })();

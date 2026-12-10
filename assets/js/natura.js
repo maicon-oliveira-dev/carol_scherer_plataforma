@@ -229,50 +229,27 @@
     ),
   );
 
-  async function fetchManifest(path) {
-    const response = await fetch(new URL(path, root), { cache: "no-cache" });
-    if (!response.ok)
-      throw new Error(
-        `Manifesto Natura indisponivel (HTTP ${response.status}).`,
-      );
-    return response.json();
-  }
+  window.loadNaturaCatalog = (...args) => loader()(...args);
+  window.loadNaturaCatalog.createSession = () => loader().createSession();
 
-  async function load() {
-    const manifests = await Promise.allSettled(
-      manifestPaths.map(fetchManifest),
-    );
-    const products = [];
-    let seen = new Set();
-
-    manifests.forEach((result, index) => {
-      const path = manifestPaths[index];
-      try {
-        if (result.status === "rejected") throw result.reason;
-        const batchSeen = new Set(seen);
-        const batch = validate(result.value, batchSeen);
-        if (!batch.length) return;
-        const presentation =
-          path === "data/natura-refis.v1.json" ? "Refil" : "Produto regular";
-        products.push(
-          ...batch.map((product) => ({
-            brand: "Natura",
-            code: product.sku,
-            audience: audienceBySku.get(product.sku),
-            name: product.nome,
-            category: product.categoria,
-            shortDescription: product.descricao,
-            image: product.imagemOficial,
-            presentation,
-          })),
-        );
-        seen = batchSeen;
-      } catch (error) {
-        console.error(`Catalogo Natura: falha no manifesto ${path}`, error);
-      }
+  function loader() {
+    return window.catalogManifestLoader.brand({
+      brand: "Natura",
+      paths: manifestPaths,
+      root,
+      initialRegistry: () => new Set(),
+      cloneRegistry: (seen) => new Set(seen),
+      validate,
+      adapt: (product, path) => ({
+        brand: "Natura",
+        code: product.sku,
+        audience: audienceBySku.get(product.sku),
+        name: product.nome,
+        category: product.categoria,
+        shortDescription: product.descricao,
+        image: product.imagemOficial,
+        presentation: path === "data/natura-refis.v1.json" ? "Refil" : "Produto regular",
+      }),
     });
-    return products;
   }
-
-  window.loadNaturaCatalog = load;
 })();

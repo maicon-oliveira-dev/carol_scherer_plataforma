@@ -9,6 +9,7 @@
       content="Carol Scherer, consultora de beleza e bem-estar em São Bento do Sul. Conheça marcas e converse sobre produtos disponíveis."
     />
     <link rel="stylesheet" href="../assets/css/style.css" />
+    <script defer src="../assets/js/catalog-loader.js"></script>
     <script defer src="../assets/js/natura.js"></script>
     <script defer src="../assets/js/boticario.js"></script>
     <script defer src="../assets/js/avon.js"></script>
@@ -63,13 +64,13 @@
               </select></label
             >
           </div>
-          <p id="catalog-count" aria-live="polite">0 produtos exibidos</p>
+          <p id="catalog-count" hidden aria-live="polite">0 produtos exibidos</p>
           <div
             id="products"
             class="grid catalog-grid"
             data-catalog="combined"
           ></div>
-          <div id="empty" class="notice" role="status">
+          <div id="empty" hidden class="notice" role="status">
             O catálogo de produtos está sendo preparado.
           </div>
         </div>
