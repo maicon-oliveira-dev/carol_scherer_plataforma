@@ -1,0 +1,402 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-87293",
+      "nome": "Club 6 Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 121,
+      "imagemOficial": "assets/images/catalogos/eudora/87293.webp",
+      "sku": "87293",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère amadeirado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87325",
+      "nome": "Club 6 Cassino Desodorante Colônia",
+      "descricao": "Desodorante colônia da família oriental especiado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 122,
+      "imagemOficial": "assets/images/catalogos/eudora/87325.webp",
+      "sku": "87325",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental especiado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87292",
+      "nome": "Club 6 Voyage Desodorante Colônia",
+      "descricao": "Desodorante colônia da família oriental especiado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 123,
+      "imagemOficial": "assets/images/catalogos/eudora/87292.webp",
+      "sku": "87292",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental especiado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87300",
+      "nome": "Club 6 Fever Desodorante Colônia",
+      "descricao": "Desodorante colônia da família oriental ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 124,
+      "imagemOficial": "assets/images/catalogos/eudora/87300.webp",
+      "sku": "87300",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental ambarado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87328",
+      "nome": "Club 6 Exclusive Desodorante Colônia",
+      "descricao": "Desodorante colônia da família oriental amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 125,
+      "imagemOficial": "assets/images/catalogos/eudora/87328.webp",
+      "sku": "87328",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental amadeirado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-50014",
+      "nome": "Desodorante Body Spray Club 6",
+      "descricao": "Body spray desodorante para perfumar o corpo.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 126,
+      "imagemOficial": "assets/images/catalogos/eudora/50014.webp",
+      "sku": "50014",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-49562",
+      "nome": "Balm Pós-Barba Club 6",
+      "descricao": "Balm para o cuidado da pele após o barbear.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Balm pós-barba",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        57
+      ],
+      "ordem": 127,
+      "imagemOficial": "assets/images/catalogos/eudora/49562.webp",
+      "sku": "49562",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "peso": "75 g"
+    },
+    {
+      "id": "produto-94051",
+      "nome": "Eudora H Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère aromático.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 128,
+      "imagemOficial": "assets/images/catalogos/eudora/94051.webp",
+      "sku": "94051",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère aromático",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-50112",
+      "nome": "Eudora H Refresh Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère aromático.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 129,
+      "imagemOficial": "assets/images/catalogos/eudora/50112.webp",
+      "sku": "50112",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère aromático",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-53452",
+      "nome": "Eudora H Flow Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère fresco.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 130,
+      "imagemOficial": "assets/images/catalogos/eudora/53452.webp",
+      "sku": "53452",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère fresco",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-94054",
+      "nome": "Eudora H Acqua Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère aquoso.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 131,
+      "imagemOficial": "assets/images/catalogos/eudora/94054.webp",
+      "sku": "94054",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère aquoso",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-94052",
+      "nome": "Eudora H Energy Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère fresco.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 132,
+      "imagemOficial": "assets/images/catalogos/eudora/94052.webp",
+      "sku": "94052",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère fresco",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-94053",
+      "nome": "Eudora H Ready Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 133,
+      "imagemOficial": "assets/images/catalogos/eudora/94053.webp",
+      "sku": "94053",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère amadeirado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-57597",
+      "nome": "Eudora H Marine Desodorante Colônia",
+      "descricao": "Colônia fresca com notas aquosas e melão.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        58
+      ],
+      "ordem": 134,
+      "imagemOficial": "assets/images/catalogos/eudora/57597.webp",
+      "sku": "57597",
+      "linha": "Eudora H",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère aquoso",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87290",
+      "nome": "Close Intention Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère oriental.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        59
+      ],
+      "ordem": 135,
+      "imagemOficial": "assets/images/catalogos/eudora/87290.webp",
+      "sku": "87290",
+      "linha": "Intention",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère oriental",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-49063",
+      "nome": "Strong Intention Desodorante Colônia",
+      "descricao": "Desodorante colônia da família fougère ambarada.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        59
+      ],
+      "ordem": 136,
+      "imagemOficial": "assets/images/catalogos/eudora/49063.webp",
+      "sku": "49063",
+      "linha": "Intention",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Fougère ambarada",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-51432",
+      "nome": "Intention For Man Bad Desodorante Colônia",
+      "descricao": "Colônia que combina frescor frutal e âmbar.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        59
+      ],
+      "ordem": 137,
+      "imagemOficial": "assets/images/catalogos/eudora/51432.webp",
+      "sku": "51432",
+      "linha": "Intention",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado aromático",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-58933",
+      "nome": "Bold Intention Desodorante Colônia",
+      "descricao": "Desodorante colônia da família amadeirado aromático.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        59
+      ],
+      "ordem": 138,
+      "imagemOficial": "assets/images/catalogos/eudora/58933.webp",
+      "sku": "58933",
+      "linha": "Intention",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Amadeirado aromático",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-50010",
+      "nome": "Desodorante Body Spray Intention",
+      "descricao": "Body spray desodorante para perfumar o corpo.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        59
+      ],
+      "ordem": 139,
+      "imagemOficial": "assets/images/catalogos/eudora/50010.webp",
+      "sku": "50010",
+      "linha": "Intention",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "volume": "100 ml"
+    }
+  ]
+}

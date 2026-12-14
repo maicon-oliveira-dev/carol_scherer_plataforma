@@ -1,0 +1,386 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-87557",
+      "nome": "Shampoo Siàge Volume Imediato",
+      "descricao": "Shampoo para cabelos finos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        31
+      ],
+      "ordem": 200,
+      "imagemOficial": "assets/images/catalogos/eudora/87557.webp",
+      "sku": "87557",
+      "linha": "Siàge Volume Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-87558",
+      "nome": "Condicionador Siàge Volume Imediato",
+      "descricao": "Condicionador para cabelos finos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        31
+      ],
+      "ordem": 201,
+      "imagemOficial": "assets/images/catalogos/eudora/87558.webp",
+      "sku": "87558",
+      "linha": "Siàge Volume Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-87559",
+      "nome": "Máscara Capilar Siàge Volume Imediato",
+      "descricao": "Máscara capilar para cabelos finos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        31
+      ],
+      "ordem": 202,
+      "imagemOficial": "assets/images/catalogos/eudora/87559.webp",
+      "sku": "87559",
+      "linha": "Siàge Volume Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-87950",
+      "nome": "Sérum Pro-Volume Siàge Volume Imediato",
+      "descricao": "Sérum Pro-Volume para cabelos finos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Sérum capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        31
+      ],
+      "ordem": 203,
+      "imagemOficial": "assets/images/catalogos/eudora/87950.webp",
+      "sku": "87950",
+      "linha": "Siàge Volume Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87560",
+      "nome": "Mousse Capilar Volumizador Siàge Volume Imediato",
+      "descricao": "Mousse capilar volumizador para cabelos finos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Mousse capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        31
+      ],
+      "ordem": 204,
+      "imagemOficial": "assets/images/catalogos/eudora/87560.webp",
+      "sku": "87560",
+      "linha": "Siàge Volume Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-01641",
+      "nome": "Shampoo Siàge Hair-Plastia",
+      "descricao": "Shampoo para cabelos ásperos e porosos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        33
+      ],
+      "ordem": 205,
+      "imagemOficial": "assets/images/catalogos/eudora/01641.webp",
+      "sku": "01641",
+      "linha": "Siàge Hair-Plastia",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-93047",
+      "nome": "Condicionador Siàge Hair-Plastia",
+      "descricao": "Condicionador para cabelos ásperos e porosos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        33
+      ],
+      "ordem": 206,
+      "imagemOficial": "assets/images/catalogos/eudora/93047.webp",
+      "sku": "93047",
+      "linha": "Siàge Hair-Plastia",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-01644",
+      "nome": "Máscara Capilar Hialurônica Siàge Hair-Plastia",
+      "descricao": "Máscara capilar hialurônica para cabelos ásperos e porosos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        33
+      ],
+      "ordem": 207,
+      "imagemOficial": "assets/images/catalogos/eudora/01644.webp",
+      "sku": "01644",
+      "linha": "Siàge Hair-Plastia",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-55674",
+      "nome": "Refil Máscara Capilar Siàge Hair-Plastia",
+      "descricao": "Refil de máscara capilar para cabelos ásperos e porosos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        33
+      ],
+      "ordem": 208,
+      "imagemOficial": "assets/images/catalogos/eudora/55674.webp",
+      "sku": "55674",
+      "linha": "Siàge Hair-Plastia",
+      "apresentacao": "Refil",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-54095",
+      "nome": "Booster Pro-Aging Siàge Hair-Plastia",
+      "descricao": "Booster Pro-Aging para cabelos ásperos e porosos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Booster",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        33
+      ],
+      "ordem": 209,
+      "imagemOficial": "assets/images/catalogos/eudora/54095.webp",
+      "sku": "54095",
+      "linha": "Siàge Hair-Plastia",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-55472",
+      "nome": "Shampoo Siàge DermoHair Scalp Rebalance",
+      "descricao": "Shampoo para o cuidado do couro cabeludo.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 210,
+      "imagemOficial": "assets/images/catalogos/eudora/55472.webp",
+      "sku": "55472",
+      "linha": "Siàge DermoHair Scalp Rebalance",
+      "apresentacao": "Produto regular",
+      "volume": "300 ml"
+    },
+    {
+      "id": "produto-55473",
+      "nome": "Condicionador Siàge DermoHair Scalp Rebalance",
+      "descricao": "Condicionador para o cuidado do couro cabeludo.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 211,
+      "imagemOficial": "assets/images/catalogos/eudora/55473.webp",
+      "sku": "55473",
+      "linha": "Siàge DermoHair Scalp Rebalance",
+      "apresentacao": "Produto regular",
+      "volume": "280 ml"
+    },
+    {
+      "id": "produto-55475",
+      "nome": "Sérum Capilar Siàge DermoHair Scalp Rebalance",
+      "descricao": "Sérum capilar para o cuidado do couro cabeludo.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Sérum capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 212,
+      "imagemOficial": "assets/images/catalogos/eudora/55475.webp",
+      "sku": "55475",
+      "linha": "Siàge DermoHair Scalp Rebalance",
+      "apresentacao": "Produto regular",
+      "volume": "48 ml"
+    },
+    {
+      "id": "produto-55476",
+      "nome": "Shampoo Siàge DermoHair Resistência Antiqueda",
+      "descricao": "Shampoo para cabelos com quebra.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 213,
+      "imagemOficial": "assets/images/catalogos/eudora/55476.webp",
+      "sku": "55476",
+      "linha": "Siàge DermoHair Resistência Antiqueda",
+      "apresentacao": "Produto regular",
+      "volume": "300 ml"
+    },
+    {
+      "id": "produto-55474",
+      "nome": "Condicionador Siàge DermoHair Resistência Antiqueda",
+      "descricao": "Condicionador para cabelos com quebra.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 214,
+      "imagemOficial": "assets/images/catalogos/eudora/55474.webp",
+      "sku": "55474",
+      "linha": "Siàge DermoHair Resistência Antiqueda",
+      "apresentacao": "Produto regular",
+      "volume": "280 ml"
+    },
+    {
+      "id": "produto-55444",
+      "nome": "Tônico Capilar Siàge DermoHair Resistência Antiqueda",
+      "descricao": "Tônico capilar para cabelos com quebra.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Tônico capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 215,
+      "imagemOficial": "assets/images/catalogos/eudora/55444.webp",
+      "sku": "55444",
+      "linha": "Siàge DermoHair Resistência Antiqueda",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-58307",
+      "nome": "Shampoo Siàge Pro Cronology Curvas",
+      "descricao": "Shampoo para cabelos cacheados e crespos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        38
+      ],
+      "ordem": 216,
+      "imagemOficial": "assets/images/catalogos/eudora/58307.webp",
+      "sku": "58307",
+      "linha": "Siàge Pro Cronology Curvas",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-58308",
+      "nome": "Condicionador Siàge Pro Cronology Curvas",
+      "descricao": "Condicionador para cabelos cacheados e crespos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        38
+      ],
+      "ordem": 217,
+      "imagemOficial": "assets/images/catalogos/eudora/58308.webp",
+      "sku": "58308",
+      "linha": "Siàge Pro Cronology Curvas",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-58310",
+      "nome": "Creme para Pentear Definição Siàge Pro Cronology Curvas",
+      "descricao": "Creme para pentear definição para cabelos cacheados e crespos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Creme para pentear",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        38
+      ],
+      "ordem": 218,
+      "imagemOficial": "assets/images/catalogos/eudora/58310.webp",
+      "sku": "58310",
+      "linha": "Siàge Pro Cronology Curvas",
+      "apresentacao": "Produto regular",
+      "volume": "300 ml"
+    },
+    {
+      "id": "produto-58311",
+      "nome": "Creme para Pentear Volume Siàge Pro Cronology Curvas",
+      "descricao": "Creme para pentear volume para cabelos cacheados e crespos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Creme para pentear",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        38
+      ],
+      "ordem": 219,
+      "imagemOficial": "assets/images/catalogos/eudora/58311.webp",
+      "sku": "58311",
+      "linha": "Siàge Pro Cronology Curvas",
+      "apresentacao": "Produto regular",
+      "volume": "300 ml"
+    }
+  ]
+}

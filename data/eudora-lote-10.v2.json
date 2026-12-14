@@ -1,0 +1,409 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-86031",
+      "nome": "Antitranspirante Roll-on Instance Frutas Vermelhas",
+      "descricao": "Desodorante antitranspirante em roll-on.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante roll-on",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 160,
+      "imagemOficial": "assets/images/catalogos/eudora/86031.webp",
+      "sku": "86031",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "55 ml"
+    },
+    {
+      "id": "produto-47815",
+      "nome": "Antitranspirante Desodorante Aerossol Instance Chá Verde e Romã",
+      "descricao": "Desodorante antitranspirante em aerossol.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante aerossol",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 161,
+      "imagemOficial": "assets/images/catalogos/eudora/47815.webp",
+      "sku": "47815",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Chá Verde e Romã",
+      "volume": "150 ml",
+      "peso": "90 g"
+    },
+    {
+      "id": "produto-47818",
+      "nome": "Antitranspirante Desodorante Aerossol Instance Sem Perfume",
+      "descricao": "Desodorante antitranspirante em aerossol.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante aerossol",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 162,
+      "imagemOficial": "assets/images/catalogos/eudora/47818.webp",
+      "sku": "47818",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Sem Perfume",
+      "volume": "150 ml",
+      "peso": "90 g"
+    },
+    {
+      "id": "produto-86032",
+      "nome": "Antitranspirante Desodorante Aerossol Instance Algodão e Jasmim",
+      "descricao": "Desodorante antitranspirante em aerossol.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante aerossol",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 163,
+      "imagemOficial": "assets/images/catalogos/eudora/86032.webp",
+      "sku": "86032",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Algodão e Jasmim",
+      "volume": "150 ml",
+      "peso": "90 g"
+    },
+    {
+      "id": "produto-86038",
+      "nome": "Antitranspirante em Creme Instance Chá Verde e Romã",
+      "descricao": "Desodorante antitranspirante em creme.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante em creme",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 164,
+      "imagemOficial": "assets/images/catalogos/eudora/86038.webp",
+      "sku": "86038",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Chá Verde e Romã",
+      "peso": "80 g"
+    },
+    {
+      "id": "produto-86041",
+      "nome": "Antitranspirante Roll-on Instance Chá Verde e Romã",
+      "descricao": "Desodorante antitranspirante em roll-on.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante roll-on",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 165,
+      "imagemOficial": "assets/images/catalogos/eudora/86041.webp",
+      "sku": "86041",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Chá Verde e Romã",
+      "volume": "55 ml"
+    },
+    {
+      "id": "produto-86042",
+      "nome": "Antitranspirante em Creme Instance Karité",
+      "descricao": "Desodorante antitranspirante em creme.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante em creme",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 166,
+      "imagemOficial": "assets/images/catalogos/eudora/86042.webp",
+      "sku": "86042",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Karité",
+      "peso": "80 g"
+    },
+    {
+      "id": "produto-94815",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Tâmara Negra",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        68
+      ],
+      "ordem": 167,
+      "imagemOficial": "assets/images/catalogos/eudora/94815.webp",
+      "sku": "94815",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Tâmara Negra",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-94816",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Âmbar Precioso",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        68
+      ],
+      "ordem": 168,
+      "imagemOficial": "assets/images/catalogos/eudora/94816.webp",
+      "sku": "94816",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Âmbar Precioso",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-94820",
+      "nome": "Sabonete Líquido em Calda Instance Tâmara Negra",
+      "descricao": "Sabonete líquido em calda para o banho.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em calda",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        68
+      ],
+      "ordem": 169,
+      "imagemOficial": "assets/images/catalogos/eudora/94820.webp",
+      "sku": "94820",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Tâmara Negra",
+      "volume": "180 ml"
+    },
+    {
+      "id": "produto-87131",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Karité",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 170,
+      "imagemOficial": "assets/images/catalogos/eudora/87131.webp",
+      "sku": "87131",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Karité",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87132",
+      "nome": "Refil Creme Hidratante Desodorante Corporal Instance Karité",
+      "descricao": "Refil do creme hidratante corporal.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 171,
+      "imagemOficial": "assets/images/catalogos/eudora/87132.webp",
+      "sku": "87132",
+      "linha": "Instance",
+      "apresentacao": "Refil",
+      "fragrancia": "Karité",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-85308",
+      "nome": "Sabonete em Barra Instance Karité",
+      "descricao": "Quatro sabonetes em barra de 80 g cada.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em barra",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 172,
+      "imagemOficial": "assets/images/catalogos/eudora/85308.webp",
+      "sku": "85308",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Karité",
+      "peso": "4 unidades de 80 g"
+    },
+    {
+      "id": "produto-87152",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Maracujá",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        70
+      ],
+      "ordem": 173,
+      "imagemOficial": "assets/images/catalogos/eudora/87152.webp",
+      "sku": "87152",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Maracujá",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87153",
+      "nome": "Refil Creme Hidratante Desodorante Corporal Instance Maracujá",
+      "descricao": "Refil do creme hidratante corporal.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        70
+      ],
+      "ordem": 174,
+      "imagemOficial": "assets/images/catalogos/eudora/87153.webp",
+      "sku": "87153",
+      "linha": "Instance",
+      "apresentacao": "Refil",
+      "fragrancia": "Maracujá",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-87761",
+      "nome": "Body Splash Desodorante Colônia Instance Maracujá",
+      "descricao": "Body splash para perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        70
+      ],
+      "ordem": 175,
+      "imagemOficial": "assets/images/catalogos/eudora/87761.webp",
+      "sku": "87761",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Maracujá",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-87157",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Rosa Absoluta",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        71
+      ],
+      "ordem": 176,
+      "imagemOficial": "assets/images/catalogos/eudora/87157.webp",
+      "sku": "87157",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Rosa Absoluta",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-85315",
+      "nome": "Creme para Mãos Instance Rosa Absoluta",
+      "descricao": "Creme para hidratar e perfumar as mãos.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme para mãos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        71
+      ],
+      "ordem": 177,
+      "imagemOficial": "assets/images/catalogos/eudora/85315.webp",
+      "sku": "85315",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Rosa Absoluta",
+      "peso": "30 g"
+    },
+    {
+      "id": "produto-85353",
+      "nome": "Sabonete em Barra Instance Rosa Absoluta",
+      "descricao": "Quatro sabonetes em barra de 80 g cada.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em barra",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        71
+      ],
+      "ordem": 178,
+      "imagemOficial": "assets/images/catalogos/eudora/85353.webp",
+      "sku": "85353",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Rosa Absoluta",
+      "peso": "4 unidades de 80 g"
+    },
+    {
+      "id": "produto-86501",
+      "nome": "Body Splash Desodorante Colônia Instance Rosa Absoluta",
+      "descricao": "Body splash para perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        71
+      ],
+      "ordem": 179,
+      "imagemOficial": "assets/images/catalogos/eudora/86501.webp",
+      "sku": "86501",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Rosa Absoluta",
+      "volume": "200 ml"
+    }
+  ]
+}

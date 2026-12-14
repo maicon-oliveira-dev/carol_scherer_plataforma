@@ -1,0 +1,426 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-53979",
+      "nome": "Diva Absoluta Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        43
+      ],
+      "ordem": 101,
+      "imagemOficial": "assets/images/catalogos/eudora/53979.webp",
+      "sku": "53979",
+      "linha": "Diva",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental frutal",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-93541",
+      "nome": "Diva Esplêndida Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        43
+      ],
+      "ordem": 102,
+      "imagemOficial": "assets/images/catalogos/eudora/93541.webp",
+      "sku": "93541",
+      "linha": "Diva",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental amadeirado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-59012",
+      "nome": "Diva Suprema Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental floral.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        43
+      ],
+      "ordem": 103,
+      "imagemOficial": "assets/images/catalogos/eudora/59012.webp",
+      "sku": "59012",
+      "linha": "Diva",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental floral",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-52107",
+      "nome": "Diva Fabulosa Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        43
+      ],
+      "ordem": 104,
+      "imagemOficial": "assets/images/catalogos/eudora/52107.webp",
+      "sku": "52107",
+      "linha": "Diva",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental frutal",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-93220",
+      "nome": "Magnific Eau de Parfum",
+      "descricao": "Eau de parfum da família floral chypre.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        51
+      ],
+      "ordem": 105,
+      "imagemOficial": "assets/images/catalogos/eudora/93220.webp",
+      "sku": "93220",
+      "linha": "Magnific",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral chypre",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-52542",
+      "nome": "Magnific Audaz Eau de Parfum",
+      "descricao": "Eau de parfum da família floral especiado amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        51
+      ],
+      "ordem": 106,
+      "imagemOficial": "assets/images/catalogos/eudora/52542.webp",
+      "sku": "52542",
+      "linha": "Magnific",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral especiado amadeirado",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-52943",
+      "nome": "Magnific Rouge Camélia Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floral amadeirado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        51
+      ],
+      "ordem": 107,
+      "imagemOficial": "assets/images/catalogos/eudora/52943.webp",
+      "sku": "52943",
+      "linha": "Magnific",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral amadeirado",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-71286",
+      "nome": "Magnific Violet Dahlia Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floral ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        51
+      ],
+      "ordem": 108,
+      "imagemOficial": "assets/images/catalogos/eudora/71286.webp",
+      "sku": "71286",
+      "linha": "Magnific",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral ambarado",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-88716",
+      "nome": "Magnific Pink Peônia Desodorante Colônia",
+      "descricao": "Floral gourmand com peônia e amêndoas caramelizadas.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        51
+      ],
+      "ordem": 109,
+      "imagemOficial": "assets/images/catalogos/eudora/88716.webp",
+      "sku": "88716",
+      "linha": "Magnific",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral gourmand",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-53144",
+      "nome": "Imensi Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floriental ambarado.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        52
+      ],
+      "ordem": 110,
+      "imagemOficial": "assets/images/catalogos/eudora/53144.webp",
+      "sku": "53144",
+      "linha": "Imensi",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental ambarado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-53142",
+      "nome": "Imensi Alive Desodorante Colônia",
+      "descricao": "Colônia com notas de framboesa, orquídea tailandesa e patchouli.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        52
+      ],
+      "ordem": 111,
+      "imagemOficial": "assets/images/catalogos/eudora/53142.webp",
+      "sku": "53142",
+      "linha": "Imensi",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floriental floral",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87453",
+      "nome": "Lyra Desodorante Colônia",
+      "descricao": "Colônia com notas de morango, jasmim e cedro.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 112,
+      "imagemOficial": "assets/images/catalogos/eudora/87453.webp",
+      "sku": "87453",
+      "linha": "Lyra",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental frutal",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-87380",
+      "nome": "Lyra Happy Desodorante Colônia",
+      "descricao": "Desodorante colônia da família chypre frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 113,
+      "imagemOficial": "assets/images/catalogos/eudora/87380.webp",
+      "sku": "87380",
+      "linha": "Lyra",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre frutal",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-51730",
+      "nome": "Lyra Joy Desodorante Colônia",
+      "descricao": "Desodorante colônia da família chypre frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 114,
+      "imagemOficial": "assets/images/catalogos/eudora/51730.webp",
+      "sku": "51730",
+      "linha": "Lyra",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Chypre frutal",
+      "volume": "75 ml"
+    },
+    {
+      "id": "produto-49803",
+      "nome": "Chic Retrô Desodorante Colônia",
+      "descricao": "Colônia com notas de lichia, lírio-do-vale e sândalo.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 115,
+      "imagemOficial": "assets/images/catalogos/eudora/49803.webp",
+      "sku": "49803",
+      "linha": "Chic",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral frutal",
+      "volume": "95 ml"
+    },
+    {
+      "id": "produto-93024",
+      "nome": "Chic Chérie Desodorante Colônia",
+      "descricao": "Desodorante colônia da família floral floral.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 116,
+      "imagemOficial": "assets/images/catalogos/eudora/93024.webp",
+      "sku": "93024",
+      "linha": "Chic",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Floral floral",
+      "volume": "95 ml"
+    },
+    {
+      "id": "produto-55295",
+      "nome": "Eudora Royal Feminino Desodorante Colônia",
+      "descricao": "Colônia com notas de baunilha, sândalo e jasmim.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        54
+      ],
+      "ordem": 117,
+      "imagemOficial": "assets/images/catalogos/eudora/55295.webp",
+      "sku": "55295",
+      "linha": "Royal",
+      "apresentacao": "Produto regular",
+      "publico": "feminino",
+      "fragrancia": "Oriental floral",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-55296",
+      "nome": "Eudora Royal Masculino Desodorante Colônia",
+      "descricao": "Colônia com notas de âmbar, lavanda e íris roxa.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        55
+      ],
+      "ordem": 118,
+      "imagemOficial": "assets/images/catalogos/eudora/55296.webp",
+      "sku": "55296",
+      "linha": "Royal",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental amadeirado",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-87938",
+      "nome": "Club 6 Prestige Eau de Parfum",
+      "descricao": "Eau de parfum com notas de pimenta-preta, sálvia e guaico.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Eau de parfum",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        56
+      ],
+      "ordem": 119,
+      "imagemOficial": "assets/images/catalogos/eudora/87938.webp",
+      "sku": "87938",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental amadeirado",
+      "volume": "95 ml"
+    },
+    {
+      "id": "produto-58845",
+      "nome": "Club 6 Spotlight Desodorante Colônia",
+      "descricao": "Colônia com notas de baunilha, sândalo e acorde Gold Oud.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        56
+      ],
+      "ordem": 120,
+      "imagemOficial": "assets/images/catalogos/eudora/58845.webp",
+      "sku": "58845",
+      "linha": "Club 6",
+      "apresentacao": "Produto regular",
+      "publico": "masculino",
+      "fragrancia": "Oriental amadeirado",
+      "volume": "95 ml"
+    }
+  ]
+}

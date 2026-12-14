@@ -1,0 +1,406 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-90984",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Pink Pitaya",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        62
+      ],
+      "ordem": 140,
+      "imagemOficial": "assets/images/catalogos/eudora/90984.webp",
+      "sku": "90984",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Pink Pitaya",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-90985",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Pink Pitaya",
+      "descricao": "Creme hidratante corporal com brilho imediato.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        62
+      ],
+      "ordem": 141,
+      "imagemOficial": "assets/images/catalogos/eudora/90985.webp",
+      "sku": "90985",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Pink Pitaya",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-95675",
+      "nome": "Body Splash Desodorante Colônia Instance Pink Pitaya",
+      "descricao": "Body splash para perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        62
+      ],
+      "ordem": 142,
+      "imagemOficial": "assets/images/catalogos/eudora/95675.webp",
+      "sku": "95675",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Pink Pitaya",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-90987",
+      "nome": "Sabonete em Barra Instance Pink Pitaya",
+      "descricao": "Quatro sabonetes em barra de 80 g cada.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em barra",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        62
+      ],
+      "ordem": 143,
+      "imagemOficial": "assets/images/catalogos/eudora/90987.webp",
+      "sku": "90987",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Pink Pitaya",
+      "peso": "4 unidades de 80 g"
+    },
+    {
+      "id": "produto-87155",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Ameixa e Praliné",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        63
+      ],
+      "ordem": 144,
+      "imagemOficial": "assets/images/catalogos/eudora/87155.webp",
+      "sku": "87155",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Ameixa e Praliné",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87175",
+      "nome": "Refil Creme Hidratante Desodorante Corporal Instance Ameixa e Praliné",
+      "descricao": "Refil do creme hidratante corporal.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        63
+      ],
+      "ordem": 145,
+      "imagemOficial": "assets/images/catalogos/eudora/87175.webp",
+      "sku": "87175",
+      "linha": "Instance",
+      "apresentacao": "Refil",
+      "fragrancia": "Ameixa e Praliné",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-87766",
+      "nome": "Body Splash Desodorante Colônia Instance Ameixa e Praliné",
+      "descricao": "Body splash para perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        63
+      ],
+      "ordem": 146,
+      "imagemOficial": "assets/images/catalogos/eudora/87766.webp",
+      "sku": "87766",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Ameixa e Praliné",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-85396",
+      "nome": "Creme para Mãos Instance Ameixa e Praliné",
+      "descricao": "Creme para hidratar e perfumar as mãos.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme para mãos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        63
+      ],
+      "ordem": 147,
+      "imagemOficial": "assets/images/catalogos/eudora/85396.webp",
+      "sku": "85396",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Ameixa e Praliné",
+      "peso": "30 g"
+    },
+    {
+      "id": "produto-85955",
+      "nome": "Sabonete em Calda Instance Ameixa e Praliné",
+      "descricao": "Sabonete em calda para o banho.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em calda",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        63
+      ],
+      "ordem": 148,
+      "imagemOficial": "assets/images/catalogos/eudora/85955.webp",
+      "sku": "85955",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Ameixa e Praliné",
+      "volume": "180 ml"
+    },
+    {
+      "id": "produto-85395",
+      "nome": "Sabonete em Barra Instance Ameixa e Praliné",
+      "descricao": "Quatro sabonetes em barra de 80 g cada.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em barra",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        63
+      ],
+      "ordem": 149,
+      "imagemOficial": "assets/images/catalogos/eudora/85395.webp",
+      "sku": "85395",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Ameixa e Praliné",
+      "peso": "4 unidades de 80 g"
+    },
+    {
+      "id": "produto-87126",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Frutas Vermelhas",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 150,
+      "imagemOficial": "assets/images/catalogos/eudora/87126.webp",
+      "sku": "87126",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87128",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Frutas Vermelhas",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 151,
+      "imagemOficial": "assets/images/catalogos/eudora/87128.webp",
+      "sku": "87128",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "180 ml"
+    },
+    {
+      "id": "produto-87127",
+      "nome": "Refil Creme Hidratante Desodorante Corporal Instance Frutas Vermelhas",
+      "descricao": "Refil do creme hidratante corporal.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        65
+      ],
+      "ordem": 152,
+      "imagemOficial": "assets/images/catalogos/eudora/87127.webp",
+      "sku": "87127",
+      "linha": "Instance",
+      "apresentacao": "Refil",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-87767",
+      "nome": "Body Splash Desodorante Colônia Instance Frutas Vermelhas",
+      "descricao": "Body splash para perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 153,
+      "imagemOficial": "assets/images/catalogos/eudora/87767.webp",
+      "sku": "87767",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-87257",
+      "nome": "Sabonete Líquido Perfumado Instance Frutas Vermelhas",
+      "descricao": "Sabonete líquido para limpar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 154,
+      "imagemOficial": "assets/images/catalogos/eudora/87257.webp",
+      "sku": "87257",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-85316",
+      "nome": "Creme para Mãos Instance Frutas Vermelhas",
+      "descricao": "Creme para hidratar e perfumar as mãos.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme para mãos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 155,
+      "imagemOficial": "assets/images/catalogos/eudora/85316.webp",
+      "sku": "85316",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "peso": "30 g"
+    },
+    {
+      "id": "produto-85285",
+      "nome": "Esfoliante Corporal Perfumado Instance Frutas Vermelhas",
+      "descricao": "Esfoliante corporal com sementes naturais.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Esfoliante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        64
+      ],
+      "ordem": 156,
+      "imagemOficial": "assets/images/catalogos/eudora/85285.webp",
+      "sku": "85285",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Frutas Vermelhas",
+      "peso": "180 g"
+    },
+    {
+      "id": "produto-86225",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Baunilha Intensa",
+      "descricao": "Creme para hidratar e perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        67
+      ],
+      "ordem": 157,
+      "imagemOficial": "assets/images/catalogos/eudora/86225.webp",
+      "sku": "86225",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Baunilha Intensa",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87779",
+      "nome": "Refil Creme Hidratante Desodorante Corporal Instance Baunilha Intensa",
+      "descricao": "Refil do creme hidratante corporal.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        67
+      ],
+      "ordem": 158,
+      "imagemOficial": "assets/images/catalogos/eudora/87779.webp",
+      "sku": "87779",
+      "linha": "Instance",
+      "apresentacao": "Refil",
+      "fragrancia": "Baunilha Intensa",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-89701",
+      "nome": "Body Splash Desodorante Colônia Instance Baunilha Intensa",
+      "descricao": "Body splash para perfumar a pele.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        67
+      ],
+      "ordem": 159,
+      "imagemOficial": "assets/images/catalogos/eudora/89701.webp",
+      "sku": "89701",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Baunilha Intensa",
+      "volume": "200 ml"
+    }
+  ]
+}

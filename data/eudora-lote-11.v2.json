@@ -1,0 +1,386 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-47175",
+      "nome": "Shampoo Siàge Glow Expert",
+      "descricao": "Shampoo para cabelos sem brilho e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        29
+      ],
+      "ordem": 180,
+      "imagemOficial": "assets/images/catalogos/eudora/47175.webp",
+      "sku": "47175",
+      "linha": "Siàge Glow Expert",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-47176",
+      "nome": "Condicionador Siàge Glow Expert",
+      "descricao": "Condicionador para cabelos sem brilho e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        29
+      ],
+      "ordem": 181,
+      "imagemOficial": "assets/images/catalogos/eudora/47176.webp",
+      "sku": "47176",
+      "linha": "Siàge Glow Expert",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-47177",
+      "nome": "Máscara Ultra-Brilho Siàge Glow Expert",
+      "descricao": "Máscara capilar para cabelos sem brilho e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        29
+      ],
+      "ordem": 182,
+      "imagemOficial": "assets/images/catalogos/eudora/47177.webp",
+      "sku": "47177",
+      "linha": "Siàge Glow Expert",
+      "apresentacao": "Produto regular",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-47178",
+      "nome": "Leave-in Balm Disciplinante Siàge Glow Expert",
+      "descricao": "Leave-in para cabelos sem brilho e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        29
+      ],
+      "ordem": 183,
+      "imagemOficial": "assets/images/catalogos/eudora/47178.webp",
+      "sku": "47178",
+      "linha": "Siàge Glow Expert",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-53519",
+      "nome": "Shampoo Siàge Reconstrói os Fios",
+      "descricao": "Shampoo para cabelos frágeis e quebradiços.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        30
+      ],
+      "ordem": 184,
+      "imagemOficial": "assets/images/catalogos/eudora/53519.webp",
+      "sku": "53519",
+      "linha": "Siàge Reconstrói os Fios",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53520",
+      "nome": "Condicionador Siàge Reconstrói os Fios",
+      "descricao": "Condicionador para cabelos frágeis e quebradiços.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        30
+      ],
+      "ordem": 185,
+      "imagemOficial": "assets/images/catalogos/eudora/53520.webp",
+      "sku": "53520",
+      "linha": "Siàge Reconstrói os Fios",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-53521",
+      "nome": "Máscara Capilar Siàge Reconstrói os Fios",
+      "descricao": "Máscara capilar para cabelos frágeis e quebradiços.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        30
+      ],
+      "ordem": 186,
+      "imagemOficial": "assets/images/catalogos/eudora/53521.webp",
+      "sku": "53521",
+      "linha": "Siàge Reconstrói os Fios",
+      "apresentacao": "Produto regular",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-85995",
+      "nome": "Óleo Capilar Siàge Reconstrói os Fios",
+      "descricao": "Óleo capilar para cabelos frágeis e quebradiços.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Óleo capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        30
+      ],
+      "ordem": 187,
+      "imagemOficial": "assets/images/catalogos/eudora/85995.webp",
+      "sku": "85995",
+      "linha": "Siàge Reconstrói os Fios",
+      "apresentacao": "Produto regular",
+      "volume": "60 ml"
+    },
+    {
+      "id": "produto-19816",
+      "nome": "Shampoo Siàge Cica Therapy",
+      "descricao": "Shampoo para cabelos ressecados e fragilizados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        32
+      ],
+      "ordem": 188,
+      "imagemOficial": "assets/images/catalogos/eudora/19816.webp",
+      "sku": "19816",
+      "linha": "Siàge Cica Therapy",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-47364",
+      "nome": "Máscara Capilar Siàge Cica Therapy",
+      "descricao": "Máscara capilar para cabelos ressecados e fragilizados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        32
+      ],
+      "ordem": 189,
+      "imagemOficial": "assets/images/catalogos/eudora/47364.webp",
+      "sku": "47364",
+      "linha": "Siàge Cica Therapy",
+      "apresentacao": "Produto regular",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-55676",
+      "nome": "Refil Máscara Capilar Siàge Cica Therapy",
+      "descricao": "Refil da máscara capilar para cabelos ressecados e fragilizados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        32
+      ],
+      "ordem": 190,
+      "imagemOficial": "assets/images/catalogos/eudora/55676.webp",
+      "sku": "55676",
+      "linha": "Siàge Cica Therapy",
+      "apresentacao": "Refil",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-07234",
+      "nome": "Leave-in Concentrado Siàge Cica Therapy",
+      "descricao": "Leave-in para cabelos ressecados e fragilizados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        32
+      ],
+      "ordem": 191,
+      "imagemOficial": "assets/images/catalogos/eudora/07234.webp",
+      "sku": "07234",
+      "linha": "Siàge Cica Therapy",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-53504",
+      "nome": "Shampoo Siàge Liso Intenso",
+      "descricao": "Shampoo para cabelos lisos naturais ou alisados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        34
+      ],
+      "ordem": 192,
+      "imagemOficial": "assets/images/catalogos/eudora/53504.webp",
+      "sku": "53504",
+      "linha": "Siàge Liso Intenso",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53505",
+      "nome": "Condicionador Siàge Liso Intenso",
+      "descricao": "Condicionador para cabelos lisos naturais ou alisados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        34
+      ],
+      "ordem": 193,
+      "imagemOficial": "assets/images/catalogos/eudora/53505.webp",
+      "sku": "53505",
+      "linha": "Siàge Liso Intenso",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-53500",
+      "nome": "Máscara Capilar Siàge Liso Intenso",
+      "descricao": "Máscara capilar para cabelos lisos naturais ou alisados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        34
+      ],
+      "ordem": 194,
+      "imagemOficial": "assets/images/catalogos/eudora/53500.webp",
+      "sku": "53500",
+      "linha": "Siàge Liso Intenso",
+      "apresentacao": "Produto regular",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-55677",
+      "nome": "Refil Máscara Capilar Siàge Liso Intenso",
+      "descricao": "Refil da máscara capilar para cabelos lisos naturais ou alisados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        34
+      ],
+      "ordem": 195,
+      "imagemOficial": "assets/images/catalogos/eudora/55677.webp",
+      "sku": "55677",
+      "linha": "Siàge Liso Intenso",
+      "apresentacao": "Refil",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-53503",
+      "nome": "Leave-in Selante Finalizador Siàge Liso Intenso",
+      "descricao": "Leave-in para cabelos lisos naturais ou alisados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        34
+      ],
+      "ordem": 196,
+      "imagemOficial": "assets/images/catalogos/eudora/53503.webp",
+      "sku": "53503",
+      "linha": "Siàge Liso Intenso",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-51745",
+      "nome": "Condicionador Siàge Cauterização dos Lisos",
+      "descricao": "Condicionador para cabelos danificados por alisamento ou calor.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        35
+      ],
+      "ordem": 197,
+      "imagemOficial": "assets/images/catalogos/eudora/51745.webp",
+      "sku": "51745",
+      "linha": "Siàge Cauterização dos Lisos",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-51749",
+      "nome": "Máscara Capilar Siàge Cauterização dos Lisos",
+      "descricao": "Máscara capilar para cabelos danificados por alisamento ou calor.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        35
+      ],
+      "ordem": 198,
+      "imagemOficial": "assets/images/catalogos/eudora/51749.webp",
+      "sku": "51749",
+      "linha": "Siàge Cauterização dos Lisos",
+      "apresentacao": "Produto regular",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-51750",
+      "nome": "Leave-in Capilar Siàge Cauterização dos Lisos",
+      "descricao": "Leave-in para cabelos danificados por alisamento ou calor.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        35
+      ],
+      "ordem": 199,
+      "imagemOficial": "assets/images/catalogos/eudora/51750.webp",
+      "sku": "51750",
+      "linha": "Siàge Cauterização dos Lisos",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    }
+  ]
+}
