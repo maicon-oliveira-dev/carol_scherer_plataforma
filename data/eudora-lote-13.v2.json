@@ -1,0 +1,386 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-90297",
+      "nome": "Máscara Capilar Siàge Nutri Rosé",
+      "descricao": "Máscara capilar em pote para cabelos com pontas danificadas.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        22
+      ],
+      "ordem": 220,
+      "imagemOficial": "assets/images/catalogos/eudora/90297.webp",
+      "sku": "90297",
+      "linha": "Siàge Nutri Rosé",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-53438",
+      "nome": "Leave-in Siàge Nutri Rosé",
+      "descricao": "Leave-in para cabelos com pontas danificadas.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        22
+      ],
+      "ordem": 221,
+      "imagemOficial": "assets/images/catalogos/eudora/53438.webp",
+      "sku": "53438",
+      "linha": "Siàge Nutri Rosé",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-48318",
+      "nome": "Refil Shampoo Siàge Nutri Rosé",
+      "descricao": "Refil de shampoo para cabelos com pontas danificadas.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        23
+      ],
+      "ordem": 222,
+      "imagemOficial": "assets/images/catalogos/eudora/48318.webp",
+      "sku": "48318",
+      "linha": "Siàge Nutri Rosé",
+      "apresentacao": "Refil",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-86875",
+      "nome": "Óleo Capilar Nutritivo Siàge Nutri Rosé",
+      "descricao": "Óleo capilar nutritivo para cabelos com pontas danificadas.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Óleo capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        23
+      ],
+      "ordem": 223,
+      "imagemOficial": "assets/images/catalogos/eudora/86875.webp",
+      "sku": "86875",
+      "linha": "Siàge Nutri Rosé",
+      "apresentacao": "Produto regular",
+      "volume": "60 ml"
+    },
+    {
+      "id": "produto-53502",
+      "nome": "Shampoo Siàge Acelera o Crescimento",
+      "descricao": "Shampoo para cabelos com queda e dificuldade de crescimento.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        24
+      ],
+      "ordem": 224,
+      "imagemOficial": "assets/images/catalogos/eudora/53502.webp",
+      "sku": "53502",
+      "linha": "Siàge Acelera o Crescimento",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53506",
+      "nome": "Máscara Antiquebra Siàge Acelera o Crescimento",
+      "descricao": "Máscara antiquebra para cabelos com queda e dificuldade de crescimento.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        24
+      ],
+      "ordem": 225,
+      "imagemOficial": "assets/images/catalogos/eudora/53506.webp",
+      "sku": "53506",
+      "linha": "Siàge Acelera o Crescimento",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-53517",
+      "nome": "Tônico Capilar Estimulante Siàge Acelera o Crescimento",
+      "descricao": "Tônico capilar estimulante para cabelos com queda e dificuldade de crescimento.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Tônico capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        24
+      ],
+      "ordem": 226,
+      "imagemOficial": "assets/images/catalogos/eudora/53517.webp",
+      "sku": "53517",
+      "linha": "Siàge Acelera o Crescimento",
+      "apresentacao": "Produto regular",
+      "volume": "65 ml"
+    },
+    {
+      "id": "produto-58121",
+      "nome": "Máscara Concentrada Siàge Nutri Acid.Complex",
+      "descricao": "Máscara concentrada para cabelos ressecados e elásticos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        25
+      ],
+      "ordem": 227,
+      "imagemOficial": "assets/images/catalogos/eudora/58121.webp",
+      "sku": "58121",
+      "linha": "Siàge Nutri Acid.Complex",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-58122",
+      "nome": "Óleo em Creme Siàge Nutri Acid.Complex",
+      "descricao": "Óleo em creme para cabelos ressecados e elásticos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Óleo em creme",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        25
+      ],
+      "ordem": 228,
+      "imagemOficial": "assets/images/catalogos/eudora/58122.webp",
+      "sku": "58122",
+      "linha": "Siàge Nutri Acid.Complex",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-95383",
+      "nome": "Hair Mist Siàge Nutri Acid.Complex",
+      "descricao": "Hair mist para cabelos ressecados e elásticos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Hair mist",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        25
+      ],
+      "ordem": 229,
+      "imagemOficial": "assets/images/catalogos/eudora/95383.webp",
+      "sku": "95383",
+      "linha": "Siàge Nutri Acid.Complex",
+      "apresentacao": "Produto regular",
+      "volume": "60 ml"
+    },
+    {
+      "id": "produto-55802",
+      "nome": "Shampoo Siàge Resgate Imediato",
+      "descricao": "Shampoo para cabelos com danos profundos e persistentes.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        26
+      ],
+      "ordem": 230,
+      "imagemOficial": "assets/images/catalogos/eudora/55802.webp",
+      "sku": "55802",
+      "linha": "Siàge Resgate Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-55804",
+      "nome": "Máscara Capilar Siàge Resgate Imediato",
+      "descricao": "Máscara capilar para cabelos com danos profundos e persistentes.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        26
+      ],
+      "ordem": 231,
+      "imagemOficial": "assets/images/catalogos/eudora/55804.webp",
+      "sku": "55804",
+      "linha": "Siàge Resgate Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-89678",
+      "nome": "Shampoo Siàge Ultra Bond Reset",
+      "descricao": "Shampoo para cabelos extremamente danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        27
+      ],
+      "ordem": 232,
+      "imagemOficial": "assets/images/catalogos/eudora/89678.webp",
+      "sku": "89678",
+      "linha": "Siàge Ultra Bond Reset",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-89679",
+      "nome": "Condicionador Siàge Ultra Bond Reset",
+      "descricao": "Condicionador para cabelos extremamente danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        27
+      ],
+      "ordem": 233,
+      "imagemOficial": "assets/images/catalogos/eudora/89679.webp",
+      "sku": "89679",
+      "linha": "Siàge Ultra Bond Reset",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-96617",
+      "nome": "Óleo Capilar Siàge Ultra Bond Reset",
+      "descricao": "Óleo capilar para cabelos extremamente danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Óleo capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        27
+      ],
+      "ordem": 234,
+      "imagemOficial": "assets/images/catalogos/eudora/96617.webp",
+      "sku": "96617",
+      "linha": "Siàge Ultra Bond Reset",
+      "apresentacao": "Produto regular",
+      "volume": "60 ml"
+    },
+    {
+      "id": "produto-88917",
+      "nome": "Máscara Capilar Siàge Nutri Diamond",
+      "descricao": "Máscara capilar para cabelos secos e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        28
+      ],
+      "ordem": 235,
+      "imagemOficial": "assets/images/catalogos/eudora/88917.webp",
+      "sku": "88917",
+      "linha": "Siàge Nutri Diamond",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-88918",
+      "nome": "Bruma Impermeabilizante Siàge Nutri Diamond",
+      "descricao": "Bruma impermeabilizante para cabelos secos e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Bruma impermeabilizante",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        28
+      ],
+      "ordem": 236,
+      "imagemOficial": "assets/images/catalogos/eudora/88918.webp",
+      "sku": "88918",
+      "linha": "Siàge Nutri Diamond",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-94401",
+      "nome": "Luxury Oil Siàge Nutri Diamond",
+      "descricao": "Óleo capilar nutritivo para cabelos secos e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Óleo capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        28
+      ],
+      "ordem": 237,
+      "imagemOficial": "assets/images/catalogos/eudora/94401.webp",
+      "sku": "94401",
+      "linha": "Siàge Nutri Diamond",
+      "apresentacao": "Produto regular",
+      "volume": "60 ml"
+    },
+    {
+      "id": "produto-85755",
+      "nome": "Ampola Capilar Nutrição Siàge Pro Cronology",
+      "descricao": "Ampola capilar de nutrição da linha Siàge Pro Cronology.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Ampola capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        39
+      ],
+      "ordem": 238,
+      "imagemOficial": "assets/images/catalogos/eudora/85755.webp",
+      "sku": "85755",
+      "linha": "Siàge Pro Cronology",
+      "apresentacao": "Produto regular",
+      "volume": "30 ml"
+    },
+    {
+      "id": "produto-85756",
+      "nome": "Ampola Capilar Reconstrução Siàge Pro Cronology",
+      "descricao": "Ampola capilar de reconstrução da linha Siàge Pro Cronology.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Ampola capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        39
+      ],
+      "ordem": 239,
+      "imagemOficial": "assets/images/catalogos/eudora/85756.webp",
+      "sku": "85756",
+      "linha": "Siàge Pro Cronology",
+      "apresentacao": "Produto regular",
+      "volume": "30 ml"
+    }
+  ]
+}

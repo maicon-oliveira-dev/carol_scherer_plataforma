@@ -1,0 +1,388 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-30199",
+      "nome": "Shampoo Siàge Hidratação Micelar",
+      "descricao": "Shampoo da linha Hidratação Micelar.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 260,
+      "imagemOficial": "assets/images/catalogos/eudora/30199.webp",
+      "sku": "30199",
+      "linha": "Siàge Hidratação Micelar",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-30302",
+      "nome": "Condicionador Siàge Hidratação Micelar",
+      "descricao": "Condicionador da linha Hidratação Micelar.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 261,
+      "imagemOficial": "assets/images/catalogos/eudora/30302.webp",
+      "sku": "30302",
+      "linha": "Siàge Hidratação Micelar",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-30203",
+      "nome": "Máscara de Hidratação Siàge Hidratação Micelar",
+      "descricao": "Máscara capilar de hidratação em pote.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 262,
+      "imagemOficial": "assets/images/catalogos/eudora/30203.webp",
+      "sku": "30203",
+      "linha": "Siàge Hidratação Micelar",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-30207",
+      "nome": "Leave-in Siàge Hidratação Micelar",
+      "descricao": "Tratamento capilar sem enxágue da linha Hidratação Micelar.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 263,
+      "imagemOficial": "assets/images/catalogos/eudora/30207.webp",
+      "sku": "30207",
+      "linha": "Siàge Hidratação Micelar",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-52204",
+      "nome": "Shampoo Limpeza Purificante Siàge Men",
+      "descricao": "Shampoo de limpeza purificante para os cabelos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 264,
+      "imagemOficial": "assets/images/catalogos/eudora/52204.webp",
+      "sku": "52204",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-90923",
+      "nome": "Shampoo Cabelo e Barba Siàge Men",
+      "descricao": "Shampoo para lavar o cabelo e a barba.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 265,
+      "imagemOficial": "assets/images/catalogos/eudora/90923.webp",
+      "sku": "90923",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-93542",
+      "nome": "Loção Hidratante Diva Esplêndida",
+      "descricao": "Loção hidratante corporal com a fragrância Diva Esplêndida.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        43
+      ],
+      "ordem": 266,
+      "imagemOficial": "assets/images/catalogos/eudora/93542.webp",
+      "sku": "93542",
+      "linha": "Diva",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-89267",
+      "nome": "Loção Hidratante Diva",
+      "descricao": "Loção hidratante corporal com a fragrância Diva.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        43
+      ],
+      "ordem": 267,
+      "imagemOficial": "assets/images/catalogos/eudora/89267.webp",
+      "sku": "89267",
+      "linha": "Diva",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-87807",
+      "nome": "Creme Acetinado Eudora",
+      "descricao": "Creme hidratante corporal acetinado em pote.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        44
+      ],
+      "ordem": 268,
+      "imagemOficial": "assets/images/catalogos/eudora/87807.webp",
+      "sku": "87807",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-52746",
+      "nome": "Refil Creme Acetinado Eudora",
+      "descricao": "Refil do creme hidratante corporal acetinado Eudora.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        44
+      ],
+      "ordem": 269,
+      "imagemOficial": "assets/images/catalogos/eudora/52746.webp",
+      "sku": "52746",
+      "linha": "Eudora",
+      "apresentacao": "Refil",
+      "volume": "200 g"
+    },
+    {
+      "id": "produto-88687",
+      "nome": "Creme Acetinado Eudora Noir",
+      "descricao": "Creme hidratante corporal acetinado com a fragrância Eudora Noir.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        44
+      ],
+      "ordem": 270,
+      "imagemOficial": "assets/images/catalogos/eudora/88687.webp",
+      "sku": "88687",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-86749",
+      "nome": "Creme Acetinado Eudora Rouge",
+      "descricao": "Creme hidratante corporal acetinado com a fragrância Eudora Rouge.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        45
+      ],
+      "ordem": 271,
+      "imagemOficial": "assets/images/catalogos/eudora/86749.webp",
+      "sku": "86749",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-50273",
+      "nome": "Loção Corporal Kiss Me Cabernet",
+      "descricao": "Loção corporal perfumada com a fragrância Kiss Me Cabernet.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 272,
+      "imagemOficial": "assets/images/catalogos/eudora/50273.webp",
+      "sku": "50273",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-50272",
+      "nome": "Loção Corporal Kiss Me Rosa Marcante",
+      "descricao": "Loção corporal perfumada com a fragrância Kiss Me Rosa Marcante.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        47
+      ],
+      "ordem": 273,
+      "imagemOficial": "assets/images/catalogos/eudora/50272.webp",
+      "sku": "50272",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-91009",
+      "nome": "Loção Hidratante Velvet Soul",
+      "descricao": "Loção hidratante corporal com a fragrância Velvet Soul.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        48
+      ],
+      "ordem": 274,
+      "imagemOficial": "assets/images/catalogos/eudora/91009.webp",
+      "sku": "91009",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-52745",
+      "nome": "Creme Hidratante Velvet Sensual",
+      "descricao": "Creme hidratante corporal aveludado com a fragrância Velvet Sensual.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        49
+      ],
+      "ordem": 275,
+      "imagemOficial": "assets/images/catalogos/eudora/52745.webp",
+      "sku": "52745",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-52748",
+      "nome": "Creme Acetinado La Victorie Intense",
+      "descricao": "Creme hidratante corporal acetinado com a fragrância La Victorie Intense.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        50
+      ],
+      "ordem": 276,
+      "imagemOficial": "assets/images/catalogos/eudora/52748.webp",
+      "sku": "52748",
+      "linha": "La Victorie",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-52747",
+      "nome": "Refil Creme Acetinado La Victorie",
+      "descricao": "Refil do creme hidratante corporal acetinado La Victorie clássico.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        50
+      ],
+      "ordem": 277,
+      "imagemOficial": "assets/images/catalogos/eudora/52747.webp",
+      "sku": "52747",
+      "linha": "La Victorie",
+      "apresentacao": "Refil",
+      "volume": "200 g"
+    },
+    {
+      "id": "produto-53141",
+      "nome": "Loção Hidratante Imensi Alive",
+      "descricao": "Loção hidratante corporal com a fragrância Imensi Alive.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        52
+      ],
+      "ordem": 278,
+      "imagemOficial": "assets/images/catalogos/eudora/53141.webp",
+      "sku": "53141",
+      "linha": "Imensi",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-53145",
+      "nome": "Loção Hidratante Imensi",
+      "descricao": "Loção hidratante corporal com a fragrância Imensi.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        52
+      ],
+      "ordem": 279,
+      "imagemOficial": "assets/images/catalogos/eudora/53145.webp",
+      "sku": "53145",
+      "linha": "Imensi",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    }
+  ]
+}

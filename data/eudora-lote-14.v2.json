@@ -1,0 +1,397 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-88303",
+      "nome": "Shampoo Siàge Nutri Diamond",
+      "descricao": "Shampoo para cabelos secos e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        28
+      ],
+      "ordem": 240,
+      "imagemOficial": "assets/images/catalogos/eudora/88303.webp",
+      "sku": "88303",
+      "linha": "Siàge Nutri Diamond",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-88304",
+      "nome": "Condicionador Siàge Nutri Diamond",
+      "descricao": "Condicionador para cabelos secos e com frizz.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        28
+      ],
+      "ordem": 241,
+      "imagemOficial": "assets/images/catalogos/eudora/88304.webp",
+      "sku": "88304",
+      "linha": "Siàge Nutri Diamond",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-55488",
+      "nome": "Shampoo Antioleosidade Siàge Hidratação Micelar",
+      "descricao": "Shampoo antioleosidade da linha Siàge Hidratação Micelar.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 242,
+      "imagemOficial": "assets/images/catalogos/eudora/55488.webp",
+      "sku": "55488",
+      "linha": "Siàge Hidratação Micelar",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53430",
+      "nome": "Condicionador Siàge Cauterização dos Fios",
+      "descricao": "Condicionador para cabelos secos e enfraquecidos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 243,
+      "imagemOficial": "assets/images/catalogos/eudora/53430.webp",
+      "sku": "53430",
+      "linha": "Siàge Cauterização dos Fios",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-55669",
+      "nome": "Refil Máscara Capilar Siàge Cauterização dos Fios",
+      "descricao": "Refil de máscara capilar para cabelos secos e enfraquecidos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 244,
+      "imagemOficial": "assets/images/catalogos/eudora/55669.webp",
+      "sku": "55669",
+      "linha": "Siàge Cauterização dos Fios",
+      "apresentacao": "Refil",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-53094",
+      "nome": "Shampoo Siàge Pro Cronology",
+      "descricao": "Shampoo para cabelos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        39
+      ],
+      "ordem": 245,
+      "imagemOficial": "assets/images/catalogos/eudora/53094.webp",
+      "sku": "53094",
+      "linha": "Siàge Pro Cronology",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53095",
+      "nome": "Condicionador Siàge Pro Cronology",
+      "descricao": "Condicionador para cabelos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        39
+      ],
+      "ordem": 246,
+      "imagemOficial": "assets/images/catalogos/eudora/53095.webp",
+      "sku": "53095",
+      "linha": "Siàge Pro Cronology",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-53096",
+      "nome": "Leave-in Capilar Siàge Pro Cronology",
+      "descricao": "Leave-in capilar para cabelos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        39
+      ],
+      "ordem": 247,
+      "imagemOficial": "assets/images/catalogos/eudora/53096.webp",
+      "sku": "53096",
+      "linha": "Siàge Pro Cronology",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-53355",
+      "nome": "Máscara Capilar Siàge Pro Cronology",
+      "descricao": "Máscara capilar para cabelos danificados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        39
+      ],
+      "ordem": 248,
+      "imagemOficial": "assets/images/catalogos/eudora/53355.webp",
+      "sku": "53355",
+      "linha": "Siàge Pro Cronology",
+      "apresentacao": "Produto regular",
+      "volume": "250 g"
+    },
+    {
+      "id": "produto-56294",
+      "nome": "Condicionador Siàge Men Cachos e Crespos",
+      "descricao": "Condicionador para cabelos cacheados e crespos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 249,
+      "imagemOficial": "assets/images/catalogos/eudora/56294.webp",
+      "sku": "56294",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-56295",
+      "nome": "Creme para Pentear Cachos Siàge Men Cachos e Crespos",
+      "descricao": "Creme para pentear cabelos cacheados.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Creme para pentear",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 250,
+      "imagemOficial": "assets/images/catalogos/eudora/56295.webp",
+      "sku": "56295",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Produto regular",
+      "volume": "450 g",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-56296",
+      "nome": "Creme para Pentear Crespos Siàge Men Cachos e Crespos",
+      "descricao": "Creme para pentear cabelos crespos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Creme para pentear",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 251,
+      "imagemOficial": "assets/images/catalogos/eudora/56296.webp",
+      "sku": "56296",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Produto regular",
+      "volume": "450 g",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-56297",
+      "nome": "Óleo Capilar Siàge Men Cachos e Crespos",
+      "descricao": "Óleo capilar para cabelos cacheados e crespos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Óleo capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 252,
+      "imagemOficial": "assets/images/catalogos/eudora/56297.webp",
+      "sku": "56297",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-56298",
+      "nome": "Ativador de Cachos Siàge Men Cachos e Crespos",
+      "descricao": "Ativador de cachos para cabelos cacheados e crespos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Ativador de cachos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 253,
+      "imagemOficial": "assets/images/catalogos/eudora/56298.webp",
+      "sku": "56298",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-52208",
+      "nome": "Tônico Capilar Estimula o Crescimento Siàge Men",
+      "descricao": "Tônico capilar da linha Estimula o Crescimento.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Tônico capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 254,
+      "imagemOficial": "assets/images/catalogos/eudora/52208.webp",
+      "sku": "52208",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-52213",
+      "nome": "Shampoo Estimula o Crescimento Siàge Men",
+      "descricao": "Shampoo da linha Estimula o Crescimento.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 255,
+      "imagemOficial": "assets/images/catalogos/eudora/52213.webp",
+      "sku": "52213",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-52212",
+      "nome": "Shampoo Combate à Caspa Siàge Men",
+      "descricao": "Shampoo para combate à caspa da linha Siàge Men.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 256,
+      "imagemOficial": "assets/images/catalogos/eudora/52212.webp",
+      "sku": "52212",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-52190",
+      "nome": "Condicionador Hidratação Intensa Siàge Men",
+      "descricao": "Condicionador para hidratação intensa da linha Siàge Men.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 257,
+      "imagemOficial": "assets/images/catalogos/eudora/52190.webp",
+      "sku": "52190",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-52214",
+      "nome": "Pomada Modeladora Siàge Men",
+      "descricao": "Pomada modeladora da linha Siàge Men.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Pomada modeladora",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 258,
+      "imagemOficial": "assets/images/catalogos/eudora/52214.webp",
+      "sku": "52214",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "90 g",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-57415",
+      "nome": "Gel Capilar Alta Fixação Siàge Men",
+      "descricao": "Gel capilar de alta fixação da linha Siàge Men.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Gel capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 259,
+      "imagemOficial": "assets/images/catalogos/eudora/57415.webp",
+      "sku": "57415",
+      "linha": "Siàge Men",
+      "apresentacao": "Produto regular",
+      "volume": "150 g",
+      "publico": "masculino"
+    }
+  ]
+}

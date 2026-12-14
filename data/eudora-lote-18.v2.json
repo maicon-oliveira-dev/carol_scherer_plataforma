@@ -1,0 +1,390 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-47400",
+      "nome": "Shampoo Siàge Nutri Rosé",
+      "descricao": "Shampoo Nutri Rosé em frasco com válvula.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        23
+      ],
+      "ordem": 320,
+      "imagemOficial": "assets/images/catalogos/eudora/47400.webp",
+      "sku": "47400",
+      "linha": "Siàge Nutri Rosé",
+      "apresentacao": "Produto regular",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-55805",
+      "nome": "Água Lamelar Acidificante Siàge Resgate Imediato",
+      "descricao": "Água lamelar acidificante da linha Resgate Imediato.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Água lamelar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        26
+      ],
+      "ordem": 321,
+      "imagemOficial": "assets/images/catalogos/eudora/55805.webp",
+      "sku": "55805",
+      "linha": "Siàge Resgate Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-57076",
+      "nome": "Leave-in Spray Siàge Resgate Imediato",
+      "descricao": "Leave-in capilar em spray.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Leave-in",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        26
+      ],
+      "ordem": 322,
+      "imagemOficial": "assets/images/catalogos/eudora/57076.webp",
+      "sku": "57076",
+      "linha": "Siàge Resgate Imediato",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-07066",
+      "nome": "Condicionador Siàge Cica Therapy",
+      "descricao": "Condicionador da linha Cica Therapy.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Condicionador",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        32
+      ],
+      "ordem": 323,
+      "imagemOficial": "assets/images/catalogos/eudora/07066.webp",
+      "sku": "07066",
+      "linha": "Siàge Cica Therapy",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-51746",
+      "nome": "Shampoo Siàge Cauterização dos Lisos",
+      "descricao": "Shampoo da linha Cauterização dos Lisos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        35
+      ],
+      "ordem": 324,
+      "imagemOficial": "assets/images/catalogos/eudora/51746.webp",
+      "sku": "51746",
+      "linha": "Siàge Cauterização dos Lisos",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53428",
+      "nome": "Shampoo Siàge Cauterização dos Fios",
+      "descricao": "Shampoo da linha Cauterização dos Fios.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 325,
+      "imagemOficial": "assets/images/catalogos/eudora/53428.webp",
+      "sku": "53428",
+      "linha": "Siàge Cauterização dos Fios",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml"
+    },
+    {
+      "id": "produto-53434",
+      "nome": "Sérum Autoaquecimento Siàge Cauterização dos Fios",
+      "descricao": "Sérum capilar com autoaquecimento.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Sérum capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        36
+      ],
+      "ordem": 326,
+      "imagemOficial": "assets/images/catalogos/eudora/53434.webp",
+      "sku": "53434",
+      "linha": "Siàge Cauterização dos Fios",
+      "apresentacao": "Produto regular",
+      "volume": "60 ml"
+    },
+    {
+      "id": "produto-57491",
+      "nome": "Máscara Capilar Fortalecedora Siàge DermoHair Resistência Antiqueda",
+      "descricao": "Máscara fortalecedora em pote.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Máscara capilar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        37
+      ],
+      "ordem": 327,
+      "imagemOficial": "assets/images/catalogos/eudora/57491.webp",
+      "sku": "57491",
+      "linha": "Siàge DermoHair Resistência Antiqueda",
+      "apresentacao": "Produto regular",
+      "peso": "250 g"
+    },
+    {
+      "id": "produto-56293",
+      "nome": "Shampoo Siàge Men Cachos e Crespos",
+      "descricao": "Shampoo para cabelos cacheados e crespos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Shampoo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 328,
+      "imagemOficial": "assets/images/catalogos/eudora/56293.webp",
+      "sku": "56293",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Produto regular",
+      "volume": "250 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-95367",
+      "nome": "Batom Líquido Matte Supreme Adam Canela",
+      "descricao": "Batom líquido de acabamento matte na cor Canela.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        77
+      ],
+      "ordem": 329,
+      "imagemOficial": "assets/images/catalogos/eudora/95367.webp",
+      "sku": "95367",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "volume": "4 ml",
+      "cor": "Canela"
+    },
+    {
+      "id": "produto-95888",
+      "nome": "Lapiseira Multifuncional Adam Canela",
+      "descricao": "Lapiseira multifuncional na cor Canela.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lapiseira multifuncional",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        77
+      ],
+      "ordem": 330,
+      "imagemOficial": "assets/images/catalogos/eudora/95888.webp",
+      "sku": "95888",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "peso": "0,3 g",
+      "cor": "Canela"
+    },
+    {
+      "id": "produto-85823",
+      "nome": "Lápis Multifuncional 3 em 1 Cherry Vermelho",
+      "descricao": "Lápis vermelho para lábios, olhos e bochechas.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lápis multifuncional",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        80
+      ],
+      "ordem": 331,
+      "imagemOficial": "assets/images/catalogos/eudora/85823.webp",
+      "sku": "85823",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "peso": "1,2 g",
+      "cor": "Vermelho"
+    },
+    {
+      "id": "produto-87404",
+      "nome": "Máscara para Sobrancelhas Forever à Prova d'Água",
+      "descricao": "Máscara à prova de água para sobrancelhas.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Máscara para sobrancelhas",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        81
+      ],
+      "ordem": 332,
+      "imagemOficial": "assets/images/catalogos/eudora/87404.webp",
+      "sku": "87404",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "peso": "4 g"
+    },
+    {
+      "id": "produto-55801",
+      "nome": "Blush Bronzer Compacto Gradient Metals",
+      "descricao": "Blush bronzer compacto em degradê.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Blush compacto",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        84
+      ],
+      "ordem": 333,
+      "imagemOficial": "assets/images/catalogos/eudora/55801.webp",
+      "sku": "55801",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "peso": "7 g"
+    },
+    {
+      "id": "produto-92312",
+      "nome": "Skin Perfection Primer Matte",
+      "descricao": "Primer facial de acabamento matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Primer facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        86
+      ],
+      "ordem": 334,
+      "imagemOficial": "assets/images/catalogos/eudora/92312.webp",
+      "sku": "92312",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "volume": "35 ml"
+    },
+    {
+      "id": "produto-59925",
+      "nome": "Paetê Shine Iluminador Compacto",
+      "descricao": "Iluminador facial compacto da linha Eudora Glam.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Iluminador facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        86
+      ],
+      "ordem": 335,
+      "imagemOficial": "assets/images/catalogos/eudora/59925.webp",
+      "sku": "59925",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "peso": "5 g"
+    },
+    {
+      "id": "produto-55882",
+      "nome": "Glam Primer Líquido Metals",
+      "descricao": "Primer facial líquido da coleção Metals.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Primer facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        87
+      ],
+      "ordem": 336,
+      "imagemOficial": "assets/images/catalogos/eudora/55882.webp",
+      "sku": "55882",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "volume": "32 ml"
+    },
+    {
+      "id": "produto-52579",
+      "nome": "Skin Protect Pó Compacto",
+      "descricao": "Pó facial compacto Skin Protect.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Pó facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        87
+      ],
+      "ordem": 337,
+      "imagemOficial": "assets/images/catalogos/eudora/52579.webp",
+      "sku": "52579",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "peso": "10 g"
+    },
+    {
+      "id": "produto-54600",
+      "nome": "Batom Cremoso Love You Niina Secrets com Anel",
+      "descricao": "Batom cremoso acompanhado de anel ajustável.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom cremoso",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        93
+      ],
+      "ordem": 338,
+      "imagemOficial": "assets/images/catalogos/eudora/54600.webp",
+      "sku": "54600",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "peso": "3 g"
+    },
+    {
+      "id": "produto-90083",
+      "nome": "Sérum Hidramake Drops Niina Skin",
+      "descricao": "Sérum facial em frasco com conta-gotas.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Sérum facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        103
+      ],
+      "ordem": 339,
+      "imagemOficial": "assets/images/catalogos/eudora/90083.webp",
+      "sku": "90083",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "30 ml"
+    }
+  ]
+}

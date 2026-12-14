@@ -14,6 +14,12 @@
     "data/eudora-lote-10.v2.json",
     "data/eudora-lote-11.v2.json",
     "data/eudora-lote-12.v2.json",
+    "data/eudora-lote-13.v2.json",
+    "data/eudora-lote-14.v2.json",
+    "data/eudora-lote-15.v2.json",
+    "data/eudora-lote-16.v2.json",
+    "data/eudora-lote-17.v2.json",
+    "data/eudora-lote-18.v2.json",
   ];
   const labels = { cor: "Cor", tom: "Tom", fragrancia: "Fragrância", faixaEtaria: "Faixa etária", fps: "FPS", apresentacao: "Apresentação" };
   const text = value => typeof value === "string" && value.trim() === value && !!value && !/[<>]/.test(value);

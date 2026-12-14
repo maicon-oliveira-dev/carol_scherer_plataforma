@@ -1,0 +1,386 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-58633",
+      "nome": "Desodorante Body Spray Eudora",
+      "descricao": "Desodorante corporal em spray da linha Eudora.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        44
+      ],
+      "ordem": 280,
+      "imagemOficial": "assets/images/catalogos/eudora/58633.webp",
+      "sku": "58633",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-89715",
+      "nome": "Desodorante Body Spray Eudora Absolu",
+      "descricao": "Desodorante corporal em spray da linha Eudora Absolu.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        44
+      ],
+      "ordem": 281,
+      "imagemOficial": "assets/images/catalogos/eudora/89715.webp",
+      "sku": "89715",
+      "linha": "Eudora",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-90141",
+      "nome": "Desodorante Body Spray Velvet Soul",
+      "descricao": "Desodorante corporal em spray da linha Velvet Soul.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        48
+      ],
+      "ordem": 282,
+      "imagemOficial": "assets/images/catalogos/eudora/90141.webp",
+      "sku": "90141",
+      "linha": "Velvet",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-58640",
+      "nome": "Desodorante Body Spray La Victorie Intense",
+      "descricao": "Desodorante corporal em spray da linha La Victorie Intense.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        50
+      ],
+      "ordem": 283,
+      "imagemOficial": "assets/images/catalogos/eudora/58640.webp",
+      "sku": "58640",
+      "linha": "La Victorie",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-57476",
+      "nome": "Desodorante Body Spray Magnific",
+      "descricao": "Desodorante corporal em spray da linha Magnific.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        51
+      ],
+      "ordem": 284,
+      "imagemOficial": "assets/images/catalogos/eudora/57476.webp",
+      "sku": "57476",
+      "linha": "Magnific",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-58641",
+      "nome": "Desodorante Body Spray Imensi",
+      "descricao": "Desodorante corporal em spray da linha Imensi.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        52
+      ],
+      "ordem": 285,
+      "imagemOficial": "assets/images/catalogos/eudora/58641.webp",
+      "sku": "58641",
+      "linha": "Imensi",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-58639",
+      "nome": "Desodorante Body Spray Lyra",
+      "descricao": "Desodorante corporal em spray da linha Lyra.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Body spray",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 286,
+      "imagemOficial": "assets/images/catalogos/eudora/58639.webp",
+      "sku": "58639",
+      "linha": "Lyra",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml"
+    },
+    {
+      "id": "produto-55630",
+      "nome": "Antitranspirante Roll-on La Piel Biosensitive",
+      "descricao": "Desodorante antitranspirante em roll-on da linha La Piel Biosensitive.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante roll-on",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 287,
+      "imagemOficial": "assets/images/catalogos/eudora/55630.webp",
+      "sku": "55630",
+      "linha": "La Piel Biosensitive",
+      "apresentacao": "Produto regular",
+      "volume": "55 ml"
+    },
+    {
+      "id": "produto-92730",
+      "nome": "Loção Hidratante Corporal Lyra",
+      "descricao": "Loção hidratante corporal com a fragrância Lyra.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 288,
+      "imagemOficial": "assets/images/catalogos/eudora/92730.webp",
+      "sku": "92730",
+      "linha": "Lyra",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-51780",
+      "nome": "Loção Hidratante Corporal Lyra Joy",
+      "descricao": "Loção hidratante corporal com a fragrância Lyra Joy.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        53
+      ],
+      "ordem": 289,
+      "imagemOficial": "assets/images/catalogos/eudora/51780.webp",
+      "sku": "51780",
+      "linha": "Lyra",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml"
+    },
+    {
+      "id": "produto-93062",
+      "nome": "Hidratante Desodorante Corporal La Piel Âmbar Dourado",
+      "descricao": "Hidratante corporal desodorante Âmbar Dourado em frasco com válvula.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        72
+      ],
+      "ordem": 290,
+      "imagemOficial": "assets/images/catalogos/eudora/93062.webp",
+      "sku": "93062",
+      "linha": "La Piel Âmbar Dourado",
+      "apresentacao": "Produto regular",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-47888",
+      "nome": "Refil Hidratante Corporal La Piel Âmbar Dourado",
+      "descricao": "Refil do hidratante corporal La Piel Âmbar Dourado.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        72
+      ],
+      "ordem": 291,
+      "imagemOficial": "assets/images/catalogos/eudora/47888.webp",
+      "sku": "47888",
+      "linha": "La Piel Âmbar Dourado",
+      "apresentacao": "Refil",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-93738",
+      "nome": "Sérum Concentrado Corporal Booster de Biocolágeno La Piel",
+      "descricao": "Sérum corporal concentrado de biocolágeno em frasco com conta-gotas.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sérum corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        72
+      ],
+      "ordem": 292,
+      "imagemOficial": "assets/images/catalogos/eudora/93738.webp",
+      "sku": "93738",
+      "linha": "La Piel",
+      "apresentacao": "Produto regular",
+      "volume": "25 ml"
+    },
+    {
+      "id": "produto-93065",
+      "nome": "Hidratante Desodorante Corporal La Piel Algas do Pacífico",
+      "descricao": "Hidratante corporal desodorante Algas do Pacífico em frasco com válvula.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 293,
+      "imagemOficial": "assets/images/catalogos/eudora/93065.webp",
+      "sku": "93065",
+      "linha": "La Piel Algas do Pacífico",
+      "apresentacao": "Produto regular",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-93747",
+      "nome": "Óleo Hidratante Corporal La Piel Algas do Pacífico",
+      "descricao": "Óleo hidratante desodorante corporal da linha Algas do Pacífico.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Óleo corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 294,
+      "imagemOficial": "assets/images/catalogos/eudora/93747.webp",
+      "sku": "93747",
+      "linha": "La Piel Algas do Pacífico",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-93749",
+      "nome": "Creme Hidratante para Colo e Pescoço La Piel Algas do Pacífico",
+      "descricao": "Creme para hidratação do colo e do pescoço.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 295,
+      "imagemOficial": "assets/images/catalogos/eudora/93749.webp",
+      "sku": "93749",
+      "linha": "La Piel Algas do Pacífico",
+      "apresentacao": "Produto regular",
+      "volume": "200 g"
+    },
+    {
+      "id": "produto-47608",
+      "nome": "Creme Esfoliante Corporal La Piel Algas do Pacífico",
+      "descricao": "Creme para esfoliação corporal da linha Algas do Pacífico.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Esfoliante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 296,
+      "imagemOficial": "assets/images/catalogos/eudora/47608.webp",
+      "sku": "47608",
+      "linha": "La Piel Algas do Pacífico",
+      "apresentacao": "Produto regular",
+      "volume": "200 g"
+    },
+    {
+      "id": "produto-58404",
+      "nome": "Hidratante Desodorante Corporal La Piel Biosensitive",
+      "descricao": "Hidratante corporal desodorante Biosensitive em frasco com válvula.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 297,
+      "imagemOficial": "assets/images/catalogos/eudora/58404.webp",
+      "sku": "58404",
+      "linha": "La Piel Biosensitive",
+      "apresentacao": "Produto regular",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-58405",
+      "nome": "Gel Hidratante de Banho Corporal La Piel Biosensitive",
+      "descricao": "Gel hidratante corporal para uso no banho.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Gel de banho",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 298,
+      "imagemOficial": "assets/images/catalogos/eudora/58405.webp",
+      "sku": "58405",
+      "linha": "La Piel Biosensitive",
+      "apresentacao": "Produto regular",
+      "volume": "200 g"
+    },
+    {
+      "id": "produto-58406",
+      "nome": "Balm Tripla Ação Intensiva Corporal La Piel Biosensitive",
+      "descricao": "Balm desodorante corporal de tripla ação intensiva.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Balm corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        73
+      ],
+      "ordem": 299,
+      "imagemOficial": "assets/images/catalogos/eudora/58406.webp",
+      "sku": "58406",
+      "linha": "La Piel Biosensitive",
+      "apresentacao": "Produto regular",
+      "volume": "100 g"
+    }
+  ]
+}

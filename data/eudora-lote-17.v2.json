@@ -1,0 +1,404 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-96626",
+      "nome": "Creme Acetinado Corporal Eudora Royal",
+      "descricao": "Creme hidratante corporal acetinado em pote.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        54
+      ],
+      "ordem": 300,
+      "imagemOficial": "assets/images/catalogos/eudora/96626.webp",
+      "sku": "96626",
+      "linha": "Royal",
+      "apresentacao": "Produto regular",
+      "peso": "200 g"
+    },
+    {
+      "id": "produto-91000",
+      "nome": "Loção Hidratante Corporal Eudora Royal Feminina",
+      "descricao": "Loção corporal com a fragrância Royal Feminino.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        55
+      ],
+      "ordem": 301,
+      "imagemOficial": "assets/images/catalogos/eudora/91000.webp",
+      "sku": "91000",
+      "linha": "Royal",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml",
+      "publico": "feminino"
+    },
+    {
+      "id": "produto-94969",
+      "nome": "Loção Hidratante Corporal Eudora Royal Masculina",
+      "descricao": "Loção corporal com a fragrância Royal Masculino.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        55
+      ],
+      "ordem": 302,
+      "imagemOficial": "assets/images/catalogos/eudora/94969.webp",
+      "sku": "94969",
+      "linha": "Royal",
+      "apresentacao": "Produto regular",
+      "volume": "150 ml",
+      "publico": "masculino"
+    },
+    {
+      "id": "produto-87135",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Obsessão por Baunilha",
+      "descricao": "Creme hidratante corporal em frasco com válvula.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        66
+      ],
+      "ordem": 303,
+      "imagemOficial": "assets/images/catalogos/eudora/87135.webp",
+      "sku": "87135",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Obsessão por Baunilha",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87136",
+      "nome": "Refil Creme Hidratante Desodorante Corporal Instance Obsessão por Baunilha",
+      "descricao": "Refil do creme hidratante corporal Obsessão por Baunilha.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        66
+      ],
+      "ordem": 304,
+      "imagemOficial": "assets/images/catalogos/eudora/87136.webp",
+      "sku": "87136",
+      "linha": "Instance",
+      "apresentacao": "Refil",
+      "fragrancia": "Obsessão por Baunilha",
+      "volume": "350 ml"
+    },
+    {
+      "id": "produto-87137",
+      "nome": "Creme Hidratante Desodorante Corporal Instance Obsessão por Baunilha",
+      "descricao": "Creme hidratante corporal em bisnaga.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        66
+      ],
+      "ordem": 305,
+      "imagemOficial": "assets/images/catalogos/eudora/87137.webp",
+      "sku": "87137",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Obsessão por Baunilha",
+      "volume": "180 ml"
+    },
+    {
+      "id": "produto-87256",
+      "nome": "Sabonete Líquido Perfumado Instance Obsessão por Baunilha",
+      "descricao": "Sabonete líquido com a fragrância Obsessão por Baunilha.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        66
+      ],
+      "ordem": 306,
+      "imagemOficial": "assets/images/catalogos/eudora/87256.webp",
+      "sku": "87256",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Obsessão por Baunilha",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-87759",
+      "nome": "Body Splash Desodorante Colônia Instance Obsessão por Baunilha",
+      "descricao": "Body splash com a fragrância Obsessão por Baunilha.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        66
+      ],
+      "ordem": 307,
+      "imagemOficial": "assets/images/catalogos/eudora/87759.webp",
+      "sku": "87759",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Obsessão por Baunilha",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-86030",
+      "nome": "Antitranspirante em Creme Instance Obsessão por Baunilha",
+      "descricao": "Antitranspirante em creme com a fragrância Obsessão por Baunilha.",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante em creme",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        66
+      ],
+      "ordem": 308,
+      "imagemOficial": "assets/images/catalogos/eudora/86030.webp",
+      "sku": "86030",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Obsessão por Baunilha",
+      "peso": "80 g"
+    },
+    {
+      "id": "produto-86227",
+      "nome": "Sabonete Líquido Perfumado Instance Baunilha Intensa",
+      "descricao": "Sabonete líquido com a fragrância Baunilha Intensa.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        67
+      ],
+      "ordem": 309,
+      "imagemOficial": "assets/images/catalogos/eudora/86227.webp",
+      "sku": "86227",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Baunilha Intensa",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-86226",
+      "nome": "Creme para Mãos Instance Baunilha Intensa",
+      "descricao": "Creme para mãos com a fragrância Baunilha Intensa.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme para mãos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        67
+      ],
+      "ordem": 310,
+      "imagemOficial": "assets/images/catalogos/eudora/86226.webp",
+      "sku": "86226",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Baunilha Intensa",
+      "peso": "30 g"
+    },
+    {
+      "id": "produto-95093",
+      "nome": "Body Splash Desodorante Colônia Instance Âmbar Precioso",
+      "descricao": "Body splash com a fragrância Âmbar Precioso.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        68
+      ],
+      "ordem": 311,
+      "imagemOficial": "assets/images/catalogos/eudora/95093.webp",
+      "sku": "95093",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Âmbar Precioso",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-95094",
+      "nome": "Body Splash Desodorante Colônia Instance Tâmara Negra",
+      "descricao": "Body splash com a fragrância Tâmara Negra.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        68
+      ],
+      "ordem": 312,
+      "imagemOficial": "assets/images/catalogos/eudora/95094.webp",
+      "sku": "95094",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Tâmara Negra",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-87259",
+      "nome": "Sabonete Líquido Perfumado Instance Karité",
+      "descricao": "Sabonete líquido com a fragrância Karité.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 313,
+      "imagemOficial": "assets/images/catalogos/eudora/87259.webp",
+      "sku": "87259",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Karité",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-85317",
+      "nome": "Creme para Mãos Instance Karité",
+      "descricao": "Creme para mãos com a fragrância Karité.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Creme para mãos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 314,
+      "imagemOficial": "assets/images/catalogos/eudora/85317.webp",
+      "sku": "85317",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Karité",
+      "peso": "30 g"
+    },
+    {
+      "id": "produto-53196",
+      "nome": "Antitranspirante Desodorante Aerossol Instance Karité",
+      "descricao": "Desodorante antitranspirante em aerossol de 150 ml (90 g).",
+      "marca": "Eudora",
+      "categoria": "Desodorantes",
+      "tipo": "Antitranspirante aerossol",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 315,
+      "imagemOficial": "assets/images/catalogos/eudora/53196.webp",
+      "sku": "53196",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Karité",
+      "volume": "150 ml",
+      "peso": "90 g"
+    },
+    {
+      "id": "produto-85313",
+      "nome": "Sabonete em Barra Instance Maracujá",
+      "descricao": "Quatro sabonetes em barra de 80 g cada.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Sabonete em barra",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        70
+      ],
+      "ordem": 316,
+      "imagemOficial": "assets/images/catalogos/eudora/85313.webp",
+      "sku": "85313",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Maracujá",
+      "peso": "4 unidades de 80 g"
+    },
+    {
+      "id": "produto-95619",
+      "nome": "Body Splash Desodorante Colônia Instance Morango Irresistível",
+      "descricao": "Body splash com a fragrância Morango Irresistível.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        71
+      ],
+      "ordem": 317,
+      "imagemOficial": "assets/images/catalogos/eudora/95619.webp",
+      "sku": "95619",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "fragrancia": "Morango Irresistível",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-01073",
+      "nome": "Loção Hidratante Corporal Niina Secrets",
+      "descricao": "Loção hidratante corporal com a fragrância Niina Secrets.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        99
+      ],
+      "ordem": 318,
+      "imagemOficial": "assets/images/catalogos/eudora/01073.webp",
+      "sku": "01073",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    },
+    {
+      "id": "produto-52344",
+      "nome": "Loção Hidratante Corporal Niina Bloom",
+      "descricao": "Loção hidratante corporal com a fragrância Niina Bloom.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Loção corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        99
+      ],
+      "ordem": 319,
+      "imagemOficial": "assets/images/catalogos/eudora/52344.webp",
+      "sku": "52344",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml"
+    }
+  ]
+}
