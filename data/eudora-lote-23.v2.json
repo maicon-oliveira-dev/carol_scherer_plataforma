@@ -1,0 +1,173 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p086-18",
+      "nome": "Base Líquida Semi Matte Skin Sculpt",
+      "descricao": "Base líquida de cobertura média e acabamento semi matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Base",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        86
+      ],
+      "ordem": 347,
+      "imagemOficial": "assets/images/catalogos/eudora/55891.webp",
+      "volume": "30 ml",
+      "linha": "Glam Skin Sculpt",
+      "apresentacao": "Produto regular",
+      "acabamento": "Semi matte",
+      "cobertura": "Média",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-00",
+          "nome": "00",
+          "sku": "55891",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/55891.webp"
+        },
+        {
+          "id": "cor-03",
+          "nome": "03",
+          "sku": "55889",
+          "disponivel": true
+        },
+        {
+          "id": "cor-05",
+          "nome": "05",
+          "sku": "55887",
+          "disponivel": true
+        },
+        {
+          "id": "cor-10",
+          "nome": "10",
+          "sku": "55894",
+          "disponivel": true
+        },
+        {
+          "id": "cor-15",
+          "nome": "15",
+          "sku": "55903",
+          "disponivel": true
+        },
+        {
+          "id": "cor-25",
+          "nome": "25",
+          "sku": "55890",
+          "disponivel": true
+        },
+        {
+          "id": "cor-35",
+          "nome": "35",
+          "sku": "55885",
+          "disponivel": true
+        },
+        {
+          "id": "cor-50",
+          "nome": "50",
+          "sku": "55899",
+          "disponivel": true
+        },
+        {
+          "id": "cor-65",
+          "nome": "65",
+          "sku": "55893",
+          "disponivel": true
+        },
+        {
+          "id": "cor-83",
+          "nome": "83",
+          "sku": "55884",
+          "disponivel": true
+        },
+        {
+          "id": "cor-85",
+          "nome": "85",
+          "sku": "55888",
+          "disponivel": true
+        },
+        {
+          "id": "cor-100",
+          "nome": "100",
+          "sku": "55902",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p078-01",
+      "nome": "Batom Hidratante Kiss Me",
+      "descricao": "Batom hidratante de acabamento cremoso em oito cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        78
+      ],
+      "ordem": 348,
+      "imagemOficial": "assets/images/catalogos/eudora/84862.webp",
+      "peso": "3,7 g",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "acabamento": "Cremoso",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-vermelho-arraso",
+          "nome": "Vermelho Arraso",
+          "sku": "86534",
+          "disponivel": true
+        },
+        {
+          "id": "cor-malva-da-moda",
+          "nome": "Malva da Moda",
+          "sku": "84862",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/84862.webp"
+        },
+        {
+          "id": "cor-rosa-atitude",
+          "nome": "Rosa Atitude",
+          "sku": "84864",
+          "disponivel": true
+        },
+        {
+          "id": "cor-castanho-passarela",
+          "nome": "Castanho Passarela",
+          "sku": "84860",
+          "disponivel": true
+        },
+        {
+          "id": "cor-look-do-dia",
+          "nome": "Look do Dia",
+          "sku": "84861",
+          "disponivel": true
+        },
+        {
+          "id": "cor-nude-veludo",
+          "nome": "Nude Veludo",
+          "sku": "84863",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-desfile",
+          "nome": "Marrom Desfile",
+          "sku": "86524",
+          "disponivel": true
+        },
+        {
+          "id": "cor-avela",
+          "nome": "Avelã",
+          "sku": "84859",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

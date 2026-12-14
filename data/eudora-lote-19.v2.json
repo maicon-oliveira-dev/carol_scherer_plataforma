@@ -1,0 +1,170 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p088-21",
+      "nome": "Corretivo Daily Tint Niina Secrets",
+      "descricao": "Corretivo líquido em oito cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Corretivo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        88
+      ],
+      "ordem": 340,
+      "imagemOficial": "assets/images/catalogos/eudora/94789.webp",
+      "volume": "10 ml",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-0",
+          "nome": "0 · 100 F",
+          "sku": "94789",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/94789.webp"
+        },
+        {
+          "id": "cor-05",
+          "nome": "05 · 130 Q",
+          "sku": "94800",
+          "disponivel": true
+        },
+        {
+          "id": "cor-10",
+          "nome": "10 · 140 Q",
+          "sku": "94803",
+          "disponivel": true
+        },
+        {
+          "id": "cor-25",
+          "nome": "25 · 210 Q",
+          "sku": "94817",
+          "disponivel": true
+        },
+        {
+          "id": "cor-45",
+          "nome": "45 · 230 Q",
+          "sku": "94812",
+          "disponivel": true
+        },
+        {
+          "id": "cor-65",
+          "nome": "65 · 280 Q",
+          "sku": "94813",
+          "disponivel": true
+        },
+        {
+          "id": "cor-85",
+          "nome": "85 · 290 N",
+          "sku": "94814",
+          "disponivel": true
+        },
+        {
+          "id": "cor-95",
+          "nome": "95 · 330 Q",
+          "sku": "94818",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p089-22",
+      "nome": "Base Líquida Daily Tint Cream Niina Secrets",
+      "descricao": "Base líquida de acabamento matte em doze cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Base líquida",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        89
+      ],
+      "ordem": 341,
+      "imagemOficial": "assets/images/catalogos/eudora/48108.webp",
+      "volume": "25 ml",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-0",
+          "nome": "0",
+          "sku": "48101",
+          "disponivel": true
+        },
+        {
+          "id": "cor-03",
+          "nome": "03",
+          "sku": "48106",
+          "disponivel": true
+        },
+        {
+          "id": "cor-05",
+          "nome": "05",
+          "sku": "48107",
+          "disponivel": true
+        },
+        {
+          "id": "cor-13",
+          "nome": "13",
+          "sku": "48102",
+          "disponivel": true
+        },
+        {
+          "id": "cor-25",
+          "nome": "25",
+          "sku": "54525",
+          "disponivel": true
+        },
+        {
+          "id": "cor-35",
+          "nome": "35",
+          "sku": "48104",
+          "disponivel": true
+        },
+        {
+          "id": "cor-48",
+          "nome": "48",
+          "sku": "48108",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/48108.webp"
+        },
+        {
+          "id": "cor-60",
+          "nome": "60",
+          "sku": "54527",
+          "disponivel": true
+        },
+        {
+          "id": "cor-70",
+          "nome": "70",
+          "sku": "48105",
+          "disponivel": true
+        },
+        {
+          "id": "cor-85",
+          "nome": "85",
+          "sku": "48103",
+          "disponivel": true
+        },
+        {
+          "id": "cor-95",
+          "nome": "95",
+          "sku": "49459",
+          "disponivel": true
+        },
+        {
+          "id": "cor-100",
+          "nome": "100",
+          "sku": "49460",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

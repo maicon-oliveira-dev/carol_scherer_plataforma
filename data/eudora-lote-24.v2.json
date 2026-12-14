@@ -1,0 +1,236 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p085-16",
+      "nome": "Pó Compacto Facial Ultra Matte",
+      "descricao": "Pó facial compacto de acabamento ultra matte em nove cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Pó facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        85
+      ],
+      "ordem": 349,
+      "imagemOficial": "assets/images/catalogos/eudora/85076.webp",
+      "peso": "10 g",
+      "linha": "Skin Perfection",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-100",
+          "nome": "100",
+          "sku": "85075",
+          "disponivel": true
+        },
+        {
+          "id": "cor-170",
+          "nome": "170",
+          "sku": "85076",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/85076.webp"
+        },
+        {
+          "id": "cor-235",
+          "nome": "235",
+          "sku": "85077",
+          "disponivel": true
+        },
+        {
+          "id": "cor-270",
+          "nome": "270",
+          "sku": "85078",
+          "disponivel": true
+        },
+        {
+          "id": "cor-288",
+          "nome": "288",
+          "sku": "85079",
+          "disponivel": true
+        },
+        {
+          "id": "cor-300",
+          "nome": "300",
+          "sku": "85080",
+          "disponivel": true
+        },
+        {
+          "id": "cor-325",
+          "nome": "325",
+          "sku": "85081",
+          "disponivel": true
+        },
+        {
+          "id": "cor-335",
+          "nome": "335",
+          "sku": "85082",
+          "disponivel": true
+        },
+        {
+          "id": "cor-345",
+          "nome": "345",
+          "sku": "89472",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p085-17",
+      "nome": "Pó Solto Matificante Skin Perfection",
+      "descricao": "Pó facial solto matificante em dois tons.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Pó facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        85
+      ],
+      "ordem": 350,
+      "imagemOficial": "assets/images/catalogos/eudora/92647.webp",
+      "peso": "20 g",
+      "linha": "Skin Perfection",
+      "apresentacao": "Produto regular",
+      "seletor": "tom",
+      "variantes": [
+        {
+          "id": "tom-medio-claro",
+          "nome": "Médio-Claro",
+          "sku": "92647",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/92647.webp"
+        },
+        {
+          "id": "tom-medio-escuro",
+          "nome": "Médio-Escuro",
+          "sku": "92648",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p078-02",
+      "nome": "Batom Líquido Turbo Semi Matte",
+      "descricao": "Batom líquido de acabamento semi matte em três cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        78
+      ],
+      "ordem": 351,
+      "imagemOficial": "assets/images/catalogos/eudora/58334.webp",
+      "volume": "5,2 ml",
+      "linha": "Turbo",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-rosa-pink",
+          "nome": "Rosa Pink",
+          "sku": "58334",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/58334.webp"
+        },
+        {
+          "id": "cor-vermelho-turbinado",
+          "nome": "Vermelho Turbinado",
+          "sku": "58333",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-turbinado",
+          "nome": "Marrom Turbinado",
+          "sku": "58335",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p078-03",
+      "nome": "Tint Mood",
+      "descricao": "Tint labial da linha Kiss Me em três cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Tint labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        78
+      ],
+      "ordem": 352,
+      "imagemOficial": "assets/images/catalogos/eudora/86605.webp",
+      "volume": "5,5 ml",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-rosado-energy",
+          "nome": "Rosado Energy",
+          "sku": "84908",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-happy",
+          "nome": "Vermelho Happy",
+          "sku": "84907",
+          "disponivel": true
+        },
+        {
+          "id": "cor-uva-relax",
+          "nome": "Uva Relax",
+          "sku": "86605",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/86605.webp"
+        }
+      ]
+    },
+    {
+      "id": "p079-05",
+      "nome": "Gloss Kiss Me",
+      "descricao": "Gloss labial da linha Kiss Me em três cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Gloss labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        79
+      ],
+      "ordem": 353,
+      "imagemOficial": "assets/images/catalogos/eudora/86611.webp",
+      "volume": "5,2 ml",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-incolor",
+          "nome": "Incolor",
+          "sku": "85006",
+          "disponivel": true
+        },
+        {
+          "id": "cor-pessego-flash",
+          "nome": "Pêssego Flash",
+          "sku": "86611",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/86611.webp"
+        },
+        {
+          "id": "cor-rosa-holofote",
+          "nome": "Rosa Holofote",
+          "sku": "86555",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

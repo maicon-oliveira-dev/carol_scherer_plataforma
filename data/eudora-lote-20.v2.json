@@ -1,0 +1,170 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p090-23",
+      "nome": "Base Líquida Hidra Glow Niina Secrets",
+      "descricao": "Base líquida em 17 cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Base líquida",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        90
+      ],
+      "ordem": 342,
+      "imagemOficial": "assets/images/catalogos/eudora/93274.webp",
+      "volume": "30 ml",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-00",
+          "nome": "00",
+          "sku": "93274",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/93274.webp"
+        },
+        {
+          "id": "cor-05",
+          "nome": "05",
+          "sku": "93275",
+          "disponivel": true
+        },
+        {
+          "id": "cor-10",
+          "nome": "10",
+          "sku": "93277",
+          "disponivel": true
+        },
+        {
+          "id": "cor-13",
+          "nome": "13",
+          "sku": "93278",
+          "disponivel": true
+        },
+        {
+          "id": "cor-25",
+          "nome": "25",
+          "sku": "93279",
+          "disponivel": true
+        },
+        {
+          "id": "cor-30",
+          "nome": "30",
+          "sku": "93280",
+          "disponivel": true
+        },
+        {
+          "id": "cor-35",
+          "nome": "35",
+          "sku": "93281",
+          "disponivel": true
+        },
+        {
+          "id": "cor-40",
+          "nome": "40",
+          "sku": "93282",
+          "disponivel": true
+        },
+        {
+          "id": "cor-45",
+          "nome": "45",
+          "sku": "93283",
+          "disponivel": true
+        },
+        {
+          "id": "cor-55",
+          "nome": "55",
+          "sku": "93284",
+          "disponivel": true
+        },
+        {
+          "id": "cor-65",
+          "nome": "65",
+          "sku": "93285",
+          "disponivel": true
+        },
+        {
+          "id": "cor-70",
+          "nome": "70",
+          "sku": "93286",
+          "disponivel": true
+        },
+        {
+          "id": "cor-75",
+          "nome": "75",
+          "sku": "93287",
+          "disponivel": true
+        },
+        {
+          "id": "cor-80",
+          "nome": "80",
+          "sku": "93288",
+          "disponivel": true
+        },
+        {
+          "id": "cor-90",
+          "nome": "90",
+          "sku": "93289",
+          "disponivel": true
+        },
+        {
+          "id": "cor-95",
+          "nome": "95",
+          "sku": "93498",
+          "disponivel": true
+        },
+        {
+          "id": "cor-100",
+          "nome": "100",
+          "sku": "93499",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p097-37",
+      "nome": "Lapiseira para Sobrancelhas 3 em 1 Niina Secrets",
+      "descricao": "Lapiseira 3 em 1 para sobrancelhas em três tons.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lapiseira para sobrancelhas",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        97
+      ],
+      "ordem": 343,
+      "imagemOficial": "assets/images/catalogos/eudora/54514.webp",
+      "peso": "1,1 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "tom",
+      "variantes": [
+        {
+          "id": "tom-clara",
+          "nome": "Clara",
+          "sku": "54513",
+          "disponivel": true
+        },
+        {
+          "id": "tom-media",
+          "nome": "Média",
+          "sku": "54514",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/54514.webp"
+        },
+        {
+          "id": "tom-escura",
+          "nome": "Escura",
+          "sku": "54515",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

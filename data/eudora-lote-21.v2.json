@@ -1,0 +1,149 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p085-14",
+      "nome": "Base Líquida Matte Skin Perfection FPS 25",
+      "descricao": "Base líquida de acabamento matte em 20 cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Base líquida",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        85
+      ],
+      "ordem": 344,
+      "imagemOficial": "assets/images/catalogos/eudora/85017.webp",
+      "volume": "30 ml",
+      "linha": "Skin Perfection",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-100-f",
+          "nome": "100 F",
+          "sku": "85008",
+          "disponivel": true
+        },
+        {
+          "id": "cor-120-n",
+          "nome": "120 N",
+          "sku": "85011",
+          "disponivel": true
+        },
+        {
+          "id": "cor-140-q",
+          "nome": "140 Q",
+          "sku": "85007",
+          "disponivel": true
+        },
+        {
+          "id": "cor-170-q",
+          "nome": "170 Q",
+          "sku": "85012",
+          "disponivel": true
+        },
+        {
+          "id": "cor-185-f",
+          "nome": "185 F",
+          "sku": "85013",
+          "disponivel": true
+        },
+        {
+          "id": "cor-200-q",
+          "nome": "200 Q",
+          "sku": "85014",
+          "disponivel": true
+        },
+        {
+          "id": "cor-210-q",
+          "nome": "210 Q",
+          "sku": "85015",
+          "disponivel": true
+        },
+        {
+          "id": "cor-215-n",
+          "nome": "215 N",
+          "sku": "85016",
+          "disponivel": true
+        },
+        {
+          "id": "cor-225-n",
+          "nome": "225 N",
+          "sku": "85017",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/85017.webp"
+        },
+        {
+          "id": "cor-235-n",
+          "nome": "235 N",
+          "sku": "85018",
+          "disponivel": true
+        },
+        {
+          "id": "cor-250-q",
+          "nome": "250 Q",
+          "sku": "85021",
+          "disponivel": true
+        },
+        {
+          "id": "cor-260-n",
+          "nome": "260 N",
+          "sku": "85022",
+          "disponivel": true
+        },
+        {
+          "id": "cor-270-q",
+          "nome": "270 Q",
+          "sku": "85023",
+          "disponivel": true
+        },
+        {
+          "id": "cor-275-n",
+          "nome": "275 N",
+          "sku": "85024",
+          "disponivel": true
+        },
+        {
+          "id": "cor-288-q",
+          "nome": "288 Q",
+          "sku": "85026",
+          "disponivel": true
+        },
+        {
+          "id": "cor-300-q",
+          "nome": "300 Q",
+          "sku": "85027",
+          "disponivel": true
+        },
+        {
+          "id": "cor-320-q",
+          "nome": "320 Q",
+          "sku": "85029",
+          "disponivel": true
+        },
+        {
+          "id": "cor-325-f",
+          "nome": "325 F",
+          "sku": "85030",
+          "disponivel": true
+        },
+        {
+          "id": "cor-335-f",
+          "nome": "335 F",
+          "sku": "85031",
+          "disponivel": true
+        },
+        {
+          "id": "cor-345-n",
+          "nome": "345 N",
+          "sku": "85032",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/85032.webp"
+        }
+      ]
+    }
+  ]
+}

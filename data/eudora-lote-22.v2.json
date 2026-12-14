@@ -1,0 +1,170 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p085-15",
+      "nome": "Corretivo Líquido Skin Perfection",
+      "descricao": "Corretivo líquido em 12 cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Corretivo",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        85
+      ],
+      "ordem": 345,
+      "imagemOficial": "assets/images/catalogos/eudora/94229.webp",
+      "volume": "4 ml",
+      "linha": "Skin Perfection",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-120-n",
+          "nome": "120 N",
+          "sku": "94220",
+          "disponivel": true
+        },
+        {
+          "id": "cor-150-q",
+          "nome": "150 Q",
+          "sku": "94221",
+          "disponivel": true
+        },
+        {
+          "id": "cor-190-q",
+          "nome": "190 Q",
+          "sku": "94222",
+          "disponivel": true
+        },
+        {
+          "id": "cor-210-q",
+          "nome": "210 Q",
+          "sku": "94226",
+          "disponivel": true
+        },
+        {
+          "id": "cor-225-q",
+          "nome": "225 Q",
+          "sku": "94227",
+          "disponivel": true
+        },
+        {
+          "id": "cor-250-n",
+          "nome": "250 N",
+          "sku": "94228",
+          "disponivel": true
+        },
+        {
+          "id": "cor-260-q",
+          "nome": "260 Q",
+          "sku": "94229",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/94229.webp"
+        },
+        {
+          "id": "cor-270-q",
+          "nome": "270 Q",
+          "sku": "94230",
+          "disponivel": true
+        },
+        {
+          "id": "cor-290-q",
+          "nome": "290 Q",
+          "sku": "94231",
+          "disponivel": true
+        },
+        {
+          "id": "cor-325-f",
+          "nome": "325 F",
+          "sku": "94232",
+          "disponivel": true
+        },
+        {
+          "id": "cor-335-f",
+          "nome": "335 F",
+          "sku": "94233",
+          "disponivel": true
+        },
+        {
+          "id": "cor-345-n",
+          "nome": "345 N",
+          "sku": "94234",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p094-32",
+      "nome": "Batom Líquido Skinny Matte Niina Secrets",
+      "descricao": "Batom líquido de acabamento matte em oito cores.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        94
+      ],
+      "ordem": 346,
+      "imagemOficial": "assets/images/catalogos/eudora/85400.webp",
+      "volume": "5 ml",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-pink-peonia",
+          "nome": "Pink Peônia",
+          "sku": "54000",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rose-gardenia",
+          "nome": "Rose Gardênia",
+          "sku": "54001",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-hibisco",
+          "nome": "Vermelho Hibisco",
+          "sku": "54003",
+          "disponivel": true
+        },
+        {
+          "id": "cor-terracota-orquidea",
+          "nome": "Terracota Orquídea",
+          "sku": "54004",
+          "disponivel": true
+        },
+        {
+          "id": "cor-castanho-begonia",
+          "nome": "Castanho Begônia",
+          "sku": "85403",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rosa-lotus",
+          "nome": "Rosa Lótus",
+          "sku": "85400",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/85400.webp"
+        },
+        {
+          "id": "cor-malva-camelia",
+          "nome": "Malva Camélia",
+          "sku": "85404",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-lirio",
+          "nome": "Marrom Lírio",
+          "sku": "85402",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}
