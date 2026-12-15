@@ -90,6 +90,136 @@
     return manifest.ativo ? manifest.produtos.filter(p => manifest.versao === 1 || p.ativo) : [];
   }
 
+  // Amostras aproximadas das faixas de cor do PDF C16, por SKU Eudora.
+  const swatchesC16 = {
+    // Pág. 85 · Base Líquida Matte Skin Perfection FPS 25
+    "85008": "#C6A893",
+    "85011": "#C9A082",
+    "85007": "#B99271",
+    "85012": "#A87D59",
+    "85013": "#B07A60",
+    "85014": "#B37C58",
+    "85015": "#B47D48",
+    "85016": "#AC7B5B",
+    "85017": "#916646",
+    "85018": "#BB885C",
+    "85021": "#C68F63",
+    "85022": "#AD7A4E",
+    "85023": "#B47849",
+    "85024": "#A76C3F",
+    "85026": "#985F3A",
+    "85027": "#77482C",
+    "85029": "#743D1B",
+    "85030": "#50250E",
+    "85031": "#43180B",
+    "85032": "#442617",
+    // Pág. 85 · Corretivo Líquido Skin Perfection
+    "94220": "#997F74",
+    "94221": "#A28270",
+    "94222": "#9F7765",
+    "94226": "#9B6F5A",
+    "94227": "#A37962",
+    "94228": "#986D5D",
+    "94229": "#986952",
+    "94230": "#926652",
+    "94231": "#7F5140",
+    "94232": "#57312C",
+    "94233": "#572A23",
+    "94234": "#4E2C26",
+    // Pág. 85 · Pó Compacto Facial Ultra Matte
+    "85075": "#E2C7B3",
+    "85076": "#E8C4A1",
+    "85077": "#E0B58D",
+    "85078": "#E1A678",
+    "85079": "#DFA97A",
+    "85080": "#DEA881",
+    "85081": "#956D53",
+    "85082": "#8C5F49",
+    "89472": "#7A5442",
+    // Pág. 85 · Pó Solto Matificante Skin Perfection
+    "92647": "#FBCDA8",
+    "92648": "#C87D4A",
+    // Pág. 86 · Base Líquida Semi Matte Skin Sculpt
+    "55891": "#FBDFC2",
+    "55889": "#F3D6BD",
+    "55887": "#F2D4B8",
+    "55894": "#F3D3AF",
+    "55903": "#FBD1A9",
+    "55890": "#FAC389",
+    "55885": "#F2B97D",
+    "55899": "#F0BC85",
+    "55893": "#E3A15F",
+    "55884": "#B26C44",
+    "55888": "#915E3B",
+    "55902": "#704A37",
+    // Pág. 88 · Corretivo Daily Tint Niina Secrets
+    "94789": "#DEB99A",
+    "94800": "#DDB586",
+    "94803": "#DCAA7E",
+    "94817": "#C39568",
+    "94812": "#B98C64",
+    "94813": "#9B7149",
+    "94814": "#79593D",
+    "94818": "#61483A",
+    // Pág. 89 · Base Líquida Daily Tint Cream Niina Secrets
+    "48101": "#EED6BF",
+    "48106": "#E1C4A8",
+    "48107": "#D9AF8F",
+    "48102": "#D3AB8D",
+    "54525": "#D0A07B",
+    "48104": "#C78E67",
+    "48108": "#BE8D6D",
+    "54527": "#CC8442",
+    "48105": "#976841",
+    "48103": "#65371C",
+    "49459": "#532A06",
+    "49460": "#3C1806",
+    // Pág. 90 · Pó Solto Perfect Match
+    "55731": "#D7B7A8",
+    "55732": "#C9A691",
+    "55733": "#D8B8AA",
+    "55734": "#C08B63",
+    "55735": "#9D573D",
+    "55736": "#965342",
+    // Pág. 90 · Base Líquida Hidra Glow Niina Secrets
+    "93274": "#E7CFB7",
+    "93275": "#D9AF8F",
+    "93277": "#D8A986",
+    "93278": "#D3AB8D",
+    "93279": "#D0A07B",
+    "93280": "#C1916D",
+    "93281": "#C78E67",
+    "93282": "#BB9167",
+    "93283": "#C49271",
+    "93284": "#BB8865",
+    "93285": "#AF7A53",
+    "93286": "#976841",
+    "93287": "#925F37",
+    "93288": "#7C4826",
+    "93289": "#633515",
+    "93498": "#532A06",
+    "93499": "#3C1806",
+    // Pág. 91 · Blush Stick Daily
+    "59883": "#E76B85",
+    "59884": "#7E2F41",
+    "59885": "#BF6A5C",
+    "89315": "#44101C",
+    // Pág. 91 · Contorno Stick
+    "87455": "#B4876B",
+    "87456": "#945A40",
+    "87457": "#65382B",
+    "86737": "#371619",
+    // Pág. 97 · Lapiseira para Sobrancelhas 3 em 1 Niina Secrets
+    "54513": "#6E3A22",
+    "54514": "#613A24",
+    "54515": "#4B2E21",
+    // Pág. 109 · Protetor Solar com Cor FPS 70
+    "56462": "#DEBAAC",
+    "56463": "#C9987E",
+    "56464": "#AB7A64",
+    "56465": "#76472F",
+  };
+
   function adapt(p) {
     return {
       id: "eudora-" + p.id, brand: "Eudora", code: p.sku, name: p.nome, shortDescription: p.descricao,
@@ -97,7 +227,13 @@
       volume: p.volume || p.peso, weight: p.peso, image: p.imagemOficial, audience: p.publico,
       presentation: p.apresentacao, finish: p.acabamento, shade: p.tom || p.cor, fragrance: p.fragrancia,
       cycle: p.ciclo, pages: p.paginas, order: p.ordem, optionLabel: labels[p.seletor],
-      variations: p.variantes?.map(v => ({ id: v.id, name: v.nome, code: v.sku, image: v.imagemOficial, available: v.disponivel, imageSource: v.procedenciaImagem, approximateShade: v.tomAproximado, cropApproved: v.recorteAprovado }))
+      variations: p.variantes?.map(v => ({
+        id: v.id, name: v.nome, code: v.sku, image: v.imagemOficial,
+        available: v.disponivel, imageSource: v.procedenciaImagem,
+        approximateShade: v.tomAproximado, cropApproved: v.recorteAprovado,
+        swatch: p.ciclo === "C16" && ["cor", "tom"].includes(p.seletor)
+          ? swatchesC16[v.sku] : undefined,
+      }))
     };
   }
 

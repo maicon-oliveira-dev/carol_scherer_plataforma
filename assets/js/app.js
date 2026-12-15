@@ -1578,6 +1578,62 @@ if (menuNav && menuButton) {
 const productPickers = new WeakMap();
 const productSelections = new WeakMap();
 
+// O menu acompanha o botão, sem alterar a altura das linhas do catálogo.
+const filterSwatches = new WeakMap();
+let variationMenuId = 0;
+let closeCurrentToneMenu;
+
+function trackToneMenu(button, popup, close) {
+  closeCurrentToneMenu?.();
+  closeCurrentToneMenu = close;
+  const header = document.querySelector("body > header");
+  const viewport = window.visualViewport;
+  const gap = 7;
+  const inset = 10;
+  let frame = 0;
+
+  function place() {
+    frame = 0;
+    if (!button.isConnected || !button.getClientRects().length) {
+      close();
+      return;
+    }
+    const rect = button.getBoundingClientRect();
+    const x = viewport?.offsetLeft || 0;
+    const y = viewport?.offsetTop || 0;
+    const width = viewport?.width || document.documentElement.clientWidth;
+    const bottom = y + (viewport?.height || window.innerHeight);
+    const top = Math.max(y, header?.getBoundingClientRect().bottom || 0);
+    const below = bottom - rect.bottom - gap - inset;
+    const above = rect.top - top - gap - inset;
+    const limit = popup.classList.contains("shade-popup") ? 284 : 278;
+    const target = Math.min(limit, popup.scrollHeight + 2);
+    const up = below < target && above > below;
+    const menuWidth = Math.min(Math.max(rect.width, 268), width - 2 * inset);
+    const left = Math.min(Math.max(x + inset, rect.left), x + width - inset - menuWidth);
+    popup.parentElement.classList.toggle("opens-up", up);
+    popup.style.left = Math.round(left - rect.left) + "px";
+    popup.style.width = Math.floor(menuWidth) + "px";
+    popup.style.maxHeight = Math.max(0, Math.min(limit, Math.floor(up ? above : below))) + "px";
+  }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(place);
+  }
+  place();
+  window.addEventListener("resize", schedule);
+  window.addEventListener("scroll", schedule, { passive: true });
+  viewport?.addEventListener("resize", schedule);
+  viewport?.addEventListener("scroll", schedule);
+  return () => {
+    if (closeCurrentToneMenu === close) closeCurrentToneMenu = undefined;
+    cancelAnimationFrame(frame);
+    window.removeEventListener("resize", schedule);
+    window.removeEventListener("scroll", schedule);
+    viewport?.removeEventListener("resize", schedule);
+    viewport?.removeEventListener("scroll", schedule);
+  };
+}
+
 function productCard(product, query) {
   const card = document.createElement("article");
   card.className = "favorite-card";
@@ -1705,7 +1761,9 @@ function productCard(product, query) {
     trigger.type = "button";
     trigger.className = "variation-trigger";
     const isEudora = product.brand === "Eudora";
-    trigger.textContent = isEudora ? product.optionLabel + " · " + product.variations.length + " opções ▾" : `${product.variations.length} tons disponíveis ▾`;
+    trigger.textContent = isEudora
+      ? product.optionLabel + " · " + product.variations.length + " opções"
+      : product.variations.length + " tons disponíveis";
     trigger.setAttribute("aria-expanded", "false");
     trigger.setAttribute("aria-haspopup", "listbox");
     const selected = document.createElement("p");
@@ -1725,22 +1783,28 @@ function productCard(product, query) {
     menu.setAttribute("aria-label", isEudora ? product.optionLabel + " de " + product.name : `Tons de ${product.name}`);
     menu.hidden = true;
     const optionButtons = [];
-    let suppressFocusOpen = false;
-    let menuWasOpenOnPointerDown = null;
-    let hoverCloseTimer;
+    menu.id = "variation-menu-" + ++variationMenuId;
+    selected.id = menu.id + "-selection";
+    selected.setAttribute("aria-live", "polite");
+    trigger.setAttribute("aria-controls", menu.id);
+    trigger.setAttribute("aria-describedby", selected.id);
+    trigger.setAttribute("aria-label", trigger.textContent + " de " + product.name);
+    let stopTracking;
     const setOpen = (open) => {
-      if (isAvon && open && !menu.hidden) return;
+      if (open === !menu.hidden) return;
       picker.classList.toggle("is-open", open);
       trigger.setAttribute("aria-expanded", String(open));
       menu.hidden = !open;
       if (open) {
-        const triggerBounds = trigger.getBoundingClientRect();
-        const menuHeight = menu.getBoundingClientRect().height;
-        const opensUp =
-          window.innerHeight - triggerBounds.bottom < menuHeight + 12 &&
-          triggerBounds.top > menuHeight + 12;
-        picker.classList.toggle("opens-up", opensUp);
-      } else picker.classList.remove("opens-up");
+        stopTracking = trackToneMenu(trigger, menu, () => setOpen(false));
+        const current = menu.querySelector(".is-selected") || optionButtons[0];
+        for (const option of optionButtons) option.tabIndex = option === current ? 0 : -1;
+        menu.scrollTop = current.offsetTop - Math.floor(menu.clientHeight / (2 * current.offsetHeight)) * current.offsetHeight - 6;
+      } else {
+        stopTracking?.();
+        stopTracking = undefined;
+        picker.classList.remove("opens-up");
+      }
     };
     const selectVariation = (variation, option, restoreFocus = true) => {
       optionButtons.forEach((button) => {
@@ -1761,13 +1825,7 @@ function productCard(product, query) {
       if (image.src !== src) image.src = src;
       link.href = whatsappHref(variation);
       setOpen(false);
-      if (restoreFocus) {
-        suppressFocusOpen = true;
-        trigger.focus();
-        requestAnimationFrame(() => {
-          suppressFocusOpen = false;
-        });
-      }
+      if (restoreFocus) trigger.focus();
     };
     product.variations.forEach((variation) => {
       const option = document.createElement("button");
@@ -1788,6 +1846,7 @@ function productCard(product, query) {
       const variationCode = document.createElement("span");
       variationCode.className = "variation-code";
       variationCode.textContent = variation.code;
+      option.setAttribute("aria-label", tone.textContent + ", código " + variation.code);
       option.append(tone, variationCode);
       option.addEventListener("click", () => {
         productSelections.set(product, variation.code);
@@ -1811,68 +1870,48 @@ function productCard(product, query) {
     };
     productPickers.set(card, { updateQuery, close: () => setOpen(false) });
     updateQuery(query);
-    trigger.addEventListener("pointerdown", () => {
-      menuWasOpenOnPointerDown = !menu.hidden;
-    });
-    trigger.addEventListener("click", () => {
-      if (menuWasOpenOnPointerDown !== null) {
-        setOpen(!menuWasOpenOnPointerDown);
-        menuWasOpenOnPointerDown = null;
-      } else setOpen(true);
-    });
-    trigger.addEventListener("keydown", (event) => {
-      if (event.key === "ArrowDown") {
-        event.preventDefault();
-        setOpen(true);
-        optionButtons[0]?.focus();
-      }
+    trigger.addEventListener("click", (event) => {
+      setOpen(menu.hidden);
+      if (!menu.hidden && event.detail === 0)
+        menu.querySelector('[tabindex="0"]')?.focus();
     });
     picker.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
+      if (event.key === "Escape" && !menu.hidden) {
         event.preventDefault();
-        suppressFocusOpen = true;
         setOpen(false);
-        trigger.focus();
-        suppressFocusOpen = false;
+        trigger.focus({ preventScroll: true });
+        return;
       }
-      const index = optionButtons.indexOf(event.target);
-      if (index < 0 || !["ArrowDown", "ArrowUp"].includes(event.key)) return;
+      if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) return;
       event.preventDefault();
-      const next = index + (event.key === "ArrowDown" ? 1 : -1);
-      optionButtons[
-        (next + optionButtons.length) % optionButtons.length
-      ].focus();
-    });
-    picker.addEventListener("focusin", () => {
-      if (!suppressFocusOpen) setOpen(true);
+      setOpen(true);
+      const index = optionButtons.indexOf(event.target);
+      const last = optionButtons.length - 1;
+      let next;
+      if (event.key === "Home") next = 0;
+      else if (event.key === "End") next = last;
+      else if (index === -1) next = event.key === "ArrowUp" ? last : 0;
+      else next = (index + (event.key === "ArrowDown" ? 1 : -1) + optionButtons.length) % optionButtons.length;
+      for (const item of optionButtons) item.tabIndex = -1;
+      optionButtons[next].tabIndex = 0;
+      optionButtons[next].focus();
     });
     picker.addEventListener("focusout", () =>
       requestAnimationFrame(() => {
         if (!picker.contains(document.activeElement)) setOpen(false);
       }),
     );
-    if (!isEudora && window.matchMedia?.("(hover: hover)").matches) {
-      const cancelHoverClose = () => {
-        window.clearTimeout(hoverCloseTimer);
-      };
-      const scheduleHoverClose = () => {
-        cancelHoverClose();
-        hoverCloseTimer = window.setTimeout(() => {
-          if (
-            !picker.matches(":hover") &&
-            !picker.contains(document.activeElement)
-          )
-            setOpen(false);
-        }, 220);
-      };
-      picker.addEventListener("mouseenter", () => {
-        cancelHoverClose();
-        setOpen(true);
-      });
-      picker.addEventListener("mouseleave", scheduleHoverClose);
-    }
-    picker.append(trigger, selected, menu);
+    picker.append(trigger, menu);
     body.append(picker);
+    if (isEudora && product.variations.some(option => option.swatch)) {
+      const note = document.createElement("small");
+      note.className = "tone-note";
+      note.textContent = "Cores aproximadas";
+      note.id = menu.id + "-note";
+      menu.setAttribute("aria-describedby", note.id);
+      body.append(note);
+    }
+    body.append(selected);
     if (clear) {
       clear.addEventListener("click", () => {
         productSelections.set(product, null);
@@ -2103,6 +2142,17 @@ if (brandGrid) {
             .filter(Boolean),
         ),
       ].sort((a, b) => a.localeCompare(b, "pt-BR"));
+      if (id === "shade") {
+        // Um nome repetido não garante a mesma cor em produtos diferentes.
+        const colors = new Map();
+        for (const product of items) {
+          for (const name of productValues(product, "shade").filter(Boolean)) {
+            const color = product.variations?.find(item => item.name === name)?.swatch;
+            colors.set(name, colors.has(name) ? null : color);
+          }
+        }
+        filterSwatches.set(select, colors);
+      }
       const previous = select.value;
       select.replaceChildren(
         new Option(filterLabels[id], ""),
@@ -2252,6 +2302,8 @@ if (brandGrid) {
     if (next.length !== brandGrid.children.length ||
         next.some((card, index) => card !== brandGrid.children[index]))
       brandGrid.replaceChildren(...next);
+    for (const [product, card] of visibleCards)
+      if (!nextCards.has(product)) productPickers.get(card)?.close();
     visibleCards = nextCards;
     const summary = results.length
       ? `Exibindo ${number.format(first + 1)} a ${number.format(first + products.length)} de ${number.format(results.length)} ${results.length === 1 ? "produto" : "produtos"}`
@@ -2567,6 +2619,136 @@ if (brandGrid) {
   refreshCatalog();
 }
 
+// A busca no painel filtra apenas os nomes de tons. "Aplicar filtros"
+// continua sendo responsável por atualizar a grade e o histórico.
+function setupShadeFilter(select, shell, button, list) {
+  shell.classList.add("shade-select");
+  const popup = document.createElement("div");
+  popup.className = "shade-popup";
+  popup.id = "catalog-shade-popup";
+  popup.hidden = true;
+  const search = document.createElement("input");
+  search.type = "search";
+  search.autocomplete = "off";
+  search.placeholder = "Buscar tom";
+  search.setAttribute("aria-label", "Buscar entre os tons");
+  search.setAttribute("aria-controls", list.id);
+  const empty = document.createElement("p");
+  empty.className = "shade-empty";
+  empty.textContent = "Nenhum tom encontrado";
+  empty.setAttribute("role", "status");
+  list.setAttribute("aria-label", "Tons disponíveis");
+  list.hidden = false;
+  popup.append(search, list, empty);
+  shell.append(popup);
+  button.setAttribute("aria-controls", popup.id);
+  let stopTracking;
+  let options = [];
+  const note = document.createElement("small");
+  note.className = "tone-note";
+  note.textContent = "Amostras aproximadas";
+  popup.insertBefore(note, list);
+  function close() {
+    stopTracking?.();
+    stopTracking = undefined;
+    popup.hidden = true;
+    shell.classList.remove("is-open", "opens-up");
+    button.setAttribute("aria-expanded", "false");
+  }
+  function render() {
+    const query = normalizeSearch(search.value);
+    options = [...select.options].filter(option =>
+      !option.disabled && (!query || (option.value && normalizeSearch(option.text).includes(query)))
+    ).map(option => {
+      const row = document.createElement("button");
+      row.type = "button";
+      row.className = "premium-select-option";
+      row.tabIndex = -1;
+      row.dataset.value = option.value;
+      const color = filterSwatches.get(select)?.get(option.value);
+      if (color) {
+        const chip = document.createElement("span");
+        chip.className = "variation-swatch";
+        chip.style.backgroundColor = color;
+        chip.setAttribute("aria-hidden", "true");
+        row.append(chip);
+      }
+      row.append(option.text);
+      row.setAttribute("role", "option");
+      row.setAttribute("aria-selected", String(option.selected));
+      return row;
+    });
+    list.replaceChildren(...options);
+    note.hidden = !list.querySelector(".variation-swatch");
+    list.scrollTop = 0;
+    empty.hidden = options.length > 0;
+  }
+  function sync() {
+    button.disabled = select.disabled;
+    button.textContent = select.selectedOptions[0]?.text || "Todos os tons";
+    button.setAttribute("aria-label", "Tom, " + button.textContent);
+    if (!popup.hidden) close();
+  }
+  function open() {
+    if (!popup.hidden || select.disabled) return;
+    document.querySelectorAll(".premium-select.is-open .premium-select-trigger")
+      .forEach(other => other.click());
+    search.value = "";
+    render();
+    popup.hidden = false;
+    shell.classList.add("is-open");
+    button.setAttribute("aria-expanded", "true");
+    stopTracking = trackToneMenu(button, popup, close);
+    search.focus({ preventScroll: true });
+    const selected = list.querySelector('[aria-selected="true"]');
+    if (selected) list.scrollTop = selected.offsetTop - list.clientHeight / 2;
+  }
+  button.addEventListener("click", () => popup.hidden ? open() : close());
+  search.addEventListener("input", render);
+  list.addEventListener("click", event => {
+    const row = event.target.closest(".premium-select-option");
+    if (!row) return;
+    select.value = row.dataset.value;
+    close();
+    select.dispatchEvent(new Event("change", { bubbles: true }));
+    button.focus({ preventScroll: true });
+  });
+  shell.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !popup.hidden) {
+      event.preventDefault();
+      close();
+      button.focus({ preventScroll: true });
+      return;
+    }
+    if (event.target === search && event.key === "Enter") {
+      event.preventDefault();
+      options[0]?.click();
+      return;
+    }
+    const index = options.indexOf(event.target);
+    if (!["ArrowDown", "ArrowUp"].includes(event.key) &&
+        !(index >= 0 && ["Home", "End"].includes(event.key))) return;
+    event.preventDefault();
+    open();
+    if (!options.length) return;
+    let next = index + (event.key === "ArrowUp" ? -1 : 1);
+    if (event.key === "Home") next = 0;
+    if (event.key === "End" || (index < 0 && event.key === "ArrowUp")) next = options.length - 1;
+    if (next < 0) search.focus();
+    else options[next % options.length].focus();
+  });
+  shell.addEventListener("focusout", () => requestAnimationFrame(() => {
+    if (!shell.contains(document.activeElement)) close();
+  }));
+  document.addEventListener("pointerdown", event => {
+    if (!shell.contains(event.target)) close();
+  });
+  select.addEventListener("change", sync);
+  select.addEventListener("catalog-selection-update", sync);
+  new MutationObserver(sync).observe(select, { childList: true, attributes: true, attributeFilter: ["disabled"] });
+  sync();
+}
+
 function upgradeSelects() {
   document.querySelectorAll("select").forEach((select) => {
     if (select.dataset.premiumSelect) return;
@@ -2589,6 +2771,10 @@ function upgradeSelects() {
     select.classList.add("premium-select-native");
     select.tabIndex = -1;
     select.setAttribute("aria-hidden", "true");
+    if (select.id === "catalog-shade-filter") {
+      setupShadeFilter(select, shell, button, list);
+      return;
+    }
     const close = () => {
       list.hidden = true;
       button.setAttribute("aria-expanded", "false");
