@@ -1,0 +1,258 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p093-30",
+      "nome": "Palette Multifuncional Luminous Summer Niina Secrets",
+      "descricao": "Duo cremoso de blush e bronzer para contorno, com acabamento semi matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Paleta multifuncional",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        93
+      ],
+      "ordem": 354,
+      "imagemOficial": "assets/images/catalogos/eudora/P093-30.webp",
+      "peso": "7 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-1",
+          "nome": "Cor 1",
+          "sku": "89081",
+          "disponivel": true
+        },
+        {
+          "id": "cor-2",
+          "nome": "Cor 2",
+          "sku": "89082",
+          "disponivel": true
+        },
+        {
+          "id": "cor-3",
+          "nome": "Cor 3",
+          "sku": "89483",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p093-28",
+      "nome": "Gloss Labial Luminous Summer Niina Secrets",
+      "descricao": "Gloss com efeito laqueado e brilho intenso.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Gloss labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        93
+      ],
+      "ordem": 355,
+      "imagemOficial": "assets/images/catalogos/eudora/89085.webp",
+      "peso": "12 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-1",
+          "nome": "Cor 1",
+          "sku": "89084",
+          "disponivel": true
+        },
+        {
+          "id": "cor-2",
+          "nome": "Cor 2",
+          "sku": "89085",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/89085.webp"
+        }
+      ]
+    },
+    {
+      "id": "p093-29",
+      "nome": "Iluminador Líquido Luminous Niina Secrets",
+      "descricao": "Iluminador líquido para realçar os pontos de luz do rosto.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Iluminador facial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        88,
+        91,
+        93
+      ],
+      "ordem": 356,
+      "imagemOficial": "assets/images/catalogos/eudora/P093-29.webp",
+      "volume": "10 ml",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-bronze",
+          "nome": "Bronze",
+          "sku": "59887",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rose",
+          "nome": "Rosé",
+          "sku": "59886",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p094-33",
+      "nome": "Hidra Balm Niina Secrets",
+      "descricao": "Balm labial em bastão com três opções de cor.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Balm labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        94
+      ],
+      "ordem": 357,
+      "imagemOficial": "assets/images/catalogos/eudora/52581.webp",
+      "peso": "3,2 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-caramelo",
+          "nome": "Caramelo",
+          "sku": "52581",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/52581.webp"
+        },
+        {
+          "id": "cor-vinho",
+          "nome": "Vinho",
+          "sku": "52583",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rosa",
+          "nome": "Rosa",
+          "sku": "52584",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p095-34",
+      "nome": "Batom Soft Petals Niina Secrets",
+      "descricao": "Batom de toque aveludado e acabamento semi matte, com relevo floral.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        95
+      ],
+      "ordem": 358,
+      "imagemOficial": "assets/images/catalogos/eudora/90093.webp",
+      "peso": "3,8 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-rosa-secreta",
+          "nome": "Rosa Secreta",
+          "sku": "90100",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-aveludado",
+          "nome": "Marrom Aveludado",
+          "sku": "95312",
+          "disponivel": true
+        },
+        {
+          "id": "cor-castanho-encantado",
+          "nome": "Castanho Encantado",
+          "sku": "90102",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-romantico",
+          "nome": "Vermelho Romântico",
+          "sku": "90101",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rose-petala",
+          "nome": "Rosé Pétala",
+          "sku": "90093",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/90093.webp"
+        }
+      ]
+    },
+    {
+      "id": "p095-35",
+      "nome": "Lapiseira para Contorno dos Lábios Soft Petals Niina Secrets",
+      "descricao": "Lapiseira para definir o contorno dos lábios com acabamento matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lapiseira labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        95
+      ],
+      "ordem": 359,
+      "imagemOficial": "assets/images/catalogos/eudora/90105.webp",
+      "peso": "1,1 g",
+      "linha": "Niina Secrets",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-rosa-secreta",
+          "nome": "Rosa Secreta",
+          "sku": "90104",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-aveludado",
+          "nome": "Marrom Aveludado",
+          "sku": "95313",
+          "disponivel": true
+        },
+        {
+          "id": "cor-castanho-encantado",
+          "nome": "Castanho Encantado",
+          "sku": "90106",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-romantico",
+          "nome": "Vermelho Romântico",
+          "sku": "90105",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/90105.webp"
+        },
+        {
+          "id": "cor-rose-petala",
+          "nome": "Rosé Pétala",
+          "sku": "90103",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

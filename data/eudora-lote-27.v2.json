@@ -1,0 +1,239 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "n97809",
+      "nome": "Batom Líquido Matte Blur",
+      "descricao": "Batom líquido de edição limitada com acabamento blur.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        74
+      ],
+      "ordem": 367,
+      "imagemOficial": "assets/images/catalogos/eudora/N97809.webp",
+      "volume": "5 ml",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-nude-rosado",
+          "nome": "Nude Rosado",
+          "sku": "97809",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom",
+          "nome": "Marrom",
+          "sku": "97811",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho",
+          "nome": "Vermelho",
+          "sku": "97812",
+          "disponivel": true
+        },
+        {
+          "id": "cor-malva",
+          "nome": "Malva",
+          "sku": "97815",
+          "disponivel": true
+        }
+      ],
+      "acabamento": "Blur"
+    },
+    {
+      "id": "n93350",
+      "nome": "Gloss Treat Ácido Hialurônico",
+      "descricao": "Gloss labial com ácido hialurônico em dois tons.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Gloss labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        75,
+        111
+      ],
+      "ordem": 368,
+      "imagemOficial": "assets/images/catalogos/eudora/93351.webp",
+      "volume": "5,4 ml",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-avela-sutil",
+          "nome": "Avelã Sutil",
+          "sku": "93350",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rose-natural",
+          "nome": "Rose Natural",
+          "sku": "93351",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/93351.webp"
+        }
+      ]
+    },
+    {
+      "id": "n94212",
+      "nome": "Lapiseira Contorno Labial Micro Injection",
+      "descricao": "Lapiseira para definir o contorno dos lábios.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lapiseira labial",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        75
+      ],
+      "ordem": 369,
+      "imagemOficial": "assets/images/catalogos/eudora/94213.webp",
+      "peso": "0,3 g",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-soft-rose",
+          "nome": "Soft Rose",
+          "sku": "94212",
+          "disponivel": true
+        },
+        {
+          "id": "cor-bare-brown",
+          "nome": "Bare Brown",
+          "sku": "94213",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/94213.webp"
+        }
+      ]
+    },
+    {
+      "id": "n50480",
+      "nome": "Glam Batom Micro Plump",
+      "descricao": "Batom em bastão com dois acabamentos por tom, semi mate e vinílico.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        76
+      ],
+      "ordem": 370,
+      "imagemOficial": "assets/images/catalogos/eudora/50483.webp",
+      "peso": "18 g",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-avela-magnifico",
+          "nome": "Avelã Magnífico",
+          "sku": "50480",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-unico",
+          "nome": "Vermelho Único",
+          "sku": "50481",
+          "disponivel": true
+        },
+        {
+          "id": "cor-terracota-retro",
+          "nome": "Terracota Retrô",
+          "sku": "50482",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rosado-nobre",
+          "nome": "Rosado Nobre",
+          "sku": "50483",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/50483.webp"
+        },
+        {
+          "id": "cor-malva-essencial",
+          "nome": "Malva Essencial",
+          "sku": "50484",
+          "disponivel": true
+        }
+      ],
+      "acabamento": "Semi mate / Vinílico"
+    },
+    {
+      "id": "n53019",
+      "nome": "Batom Líquido Duo Clinical",
+      "descricao": "Duo 2 em 1 com balm labial preenchedor e batom líquido matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        77
+      ],
+      "ordem": 371,
+      "imagemOficial": "assets/images/catalogos/eudora/84880.webp",
+      "peso": "3,5 g",
+      "linha": "Eudora Make",
+      "apresentacao": "Duo 2 em 1",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-pink-unico",
+          "nome": "Pink Único",
+          "sku": "53019",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-imprescindivel",
+          "nome": "Vermelho Imprescindível",
+          "sku": "56761",
+          "disponivel": true
+        },
+        {
+          "id": "cor-canela-sublime",
+          "nome": "Canela Sublime",
+          "sku": "84878",
+          "disponivel": true
+        },
+        {
+          "id": "cor-magenta-enigmatico",
+          "nome": "Magenta Enigmático",
+          "sku": "84879",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rosado-essencial",
+          "nome": "Rosado Essencial",
+          "sku": "84881",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-magnifico",
+          "nome": "Vermelho Magnífico",
+          "sku": "84882",
+          "disponivel": true
+        },
+        {
+          "id": "cor-mascavo-irresistivel",
+          "nome": "Mascavo Irresistível",
+          "sku": "84880",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/84880.webp"
+        }
+      ],
+      "acabamento": "Matte"
+    }
+  ]
+}

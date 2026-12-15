@@ -1,0 +1,195 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "n56636",
+      "nome": "Refil Batom Amulips",
+      "descricao": "Refil para a case Amulips, vendida separadamente. Os quatro primeiros tons têm efeito matte e os quatro seguintes, semi matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        74
+      ],
+      "ordem": 372,
+      "imagemOficial": "assets/images/catalogos/eudora/56640.webp",
+      "peso": "3,4 g",
+      "linha": "Eudora Glam",
+      "apresentacao": "Refil",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-alaranjado-destemido",
+          "nome": "Alaranjado Destemido",
+          "sku": "56646",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vinho-atitude",
+          "nome": "Vinho Atitude",
+          "sku": "56637",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-coragem",
+          "nome": "Vermelho Coragem",
+          "sku": "56644",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-determinado",
+          "nome": "Marrom Determinado",
+          "sku": "56645",
+          "disponivel": true
+        },
+        {
+          "id": "cor-malva-incomparavel",
+          "nome": "Malva Incomparável",
+          "sku": "56640",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/56640.webp"
+        },
+        {
+          "id": "cor-vermelho-envolvente",
+          "nome": "Vermelho Envolvente",
+          "sku": "56636",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rosa-autentico",
+          "nome": "Rosa Autêntico",
+          "sku": "56639",
+          "disponivel": true
+        },
+        {
+          "id": "cor-marrom-confiante",
+          "nome": "Marrom Confiante",
+          "sku": "56638",
+          "disponivel": true
+        }
+      ],
+      "acabamento": "Matte / Semi matte"
+    },
+    {
+      "id": "n79363",
+      "nome": "Batom Matte Supreme",
+      "descricao": "Batom líquido com acabamento matte e textura ultrafina.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        20,
+        76
+      ],
+      "ordem": 373,
+      "imagemOficial": "assets/images/catalogos/eudora/87439.webp",
+      "volume": "4 ml",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-marrom-precioso",
+          "nome": "Marrom Precioso",
+          "sku": "87439",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/87439.webp"
+        },
+        {
+          "id": "cor-rosado-suave",
+          "nome": "Rosado Suave",
+          "sku": "87442",
+          "disponivel": true
+        },
+        {
+          "id": "cor-bordo-aveludado",
+          "nome": "Bordô Aveludado",
+          "sku": "79364",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vermelho-ambar",
+          "nome": "Vermelho Âmbar",
+          "sku": "79365",
+          "disponivel": true
+        },
+        {
+          "id": "cor-fucsia-valioso",
+          "nome": "Fúcsia Valioso",
+          "sku": "79363",
+          "disponivel": true
+        },
+        {
+          "id": "cor-nude-conforto",
+          "nome": "Nude Conforto",
+          "sku": "87440",
+          "disponivel": true
+        }
+      ],
+      "acabamento": "Matte"
+    },
+    {
+      "id": "p087-20",
+      "nome": "Glam CC Cream Second Skin",
+      "descricao": "CC Cream com cobertura leve e acabamento natural.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "CC Cream",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        87
+      ],
+      "ordem": 374,
+      "imagemOficial": "assets/images/catalogos/eudora/P087-20.webp",
+      "volume": "30 ml",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-00",
+          "nome": "00",
+          "sku": "55796",
+          "disponivel": true
+        },
+        {
+          "id": "cor-10",
+          "nome": "10",
+          "sku": "55795",
+          "disponivel": true
+        },
+        {
+          "id": "cor-35",
+          "nome": "35",
+          "sku": "55797",
+          "disponivel": true
+        },
+        {
+          "id": "cor-50",
+          "nome": "50",
+          "sku": "55798",
+          "disponivel": true
+        },
+        {
+          "id": "cor-65",
+          "nome": "65",
+          "sku": "56708",
+          "disponivel": true
+        },
+        {
+          "id": "cor-85",
+          "nome": "85",
+          "sku": "56709",
+          "disponivel": true
+        }
+      ],
+      "acabamento": "Natural"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-52864",
+      "nome": "Niina Skin Protetor Solar Facial Antioleosidade FPS 70",
+      "descricao": "Protetor solar facial em bisnaga com FPS 70.",
+      "marca": "Eudora",
+      "categoria": "Cuidados faciais",
+      "tipo": "Protetor solar",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        103
+      ],
+      "ordem": 375,
+      "imagemOficial": "assets/images/catalogos/eudora/52864.webp",
+      "sku": "52864",
+      "linha": "Niina Skin",
+      "apresentacao": "Produto regular",
+      "volume": "40 ml",
+      "subcategoria": "Proteção solar"
+    },
+    {
+      "id": "produto-53138",
+      "nome": "Desodorante colônia Imensi Infinite",
+      "descricao": "Desodorante colônia Imensi Infinite da família floriental frutal.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Desodorante colônia",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        52
+      ],
+      "ordem": 376,
+      "imagemOficial": "assets/images/catalogos/eudora/53138.webp",
+      "sku": "53138",
+      "linha": "Imensi",
+      "apresentacao": "Produto regular",
+      "volume": "100 ml",
+      "fragrancia": "Floriental frutal"
+    },
+    {
+      "id": "produto-87765",
+      "nome": "Body Splash Instance Karité",
+      "descricao": "Body splash desodorante colônia de Karité.",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tipo": "Body splash",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        69
+      ],
+      "ordem": 377,
+      "imagemOficial": "assets/images/catalogos/eudora/87765.webp",
+      "sku": "87765",
+      "linha": "Instance",
+      "apresentacao": "Produto regular",
+      "volume": "200 ml",
+      "fragrancia": "Karité"
+    },
+    {
+      "id": "produto-93067",
+      "nome": "Hidratante La Piel Cristais do Himalaia",
+      "descricao": "Hidratante desodorante corporal em frasco com válvula.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        72
+      ],
+      "ordem": 378,
+      "imagemOficial": "assets/images/catalogos/eudora/93067.webp",
+      "sku": "93067",
+      "linha": "La Piel Cristais do Himalaia",
+      "apresentacao": "Produto regular",
+      "volume": "400 ml"
+    },
+    {
+      "id": "produto-50406",
+      "nome": "Refil hidratante La Piel Cristais do Himalaia",
+      "descricao": "Refil do hidratante desodorante corporal La Piel Cristais do Himalaia.",
+      "marca": "Eudora",
+      "categoria": "Corpo e banho",
+      "tipo": "Hidratante corporal",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        72
+      ],
+      "ordem": 379,
+      "imagemOficial": "assets/images/catalogos/eudora/50406.webp",
+      "sku": "50406",
+      "linha": "La Piel Cristais do Himalaia",
+      "apresentacao": "Refil",
+      "volume": "350 ml"
+    }
+  ]
+}

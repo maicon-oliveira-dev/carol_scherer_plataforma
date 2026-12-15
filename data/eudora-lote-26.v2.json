@@ -1,0 +1,279 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "p080-06",
+      "nome": "Batom Cremoso Metals",
+      "descricao": "Batom em bastão com acabamento cremoso.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        80
+      ],
+      "ordem": 360,
+      "imagemOficial": "assets/images/catalogos/eudora/P080-06.webp",
+      "peso": "2 g",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-vermelho-precioso",
+          "nome": "Vermelho Precioso",
+          "sku": "55880",
+          "disponivel": true
+        },
+        {
+          "id": "cor-nude-nobre",
+          "nome": "Nude Nobre",
+          "sku": "55881",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p080-07",
+      "nome": "Lip Oil Kiss Me Tint Charm",
+      "descricao": "Lip oil com efeito tint para lábios e bochechas.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lip oil",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        80
+      ],
+      "ordem": 361,
+      "imagemOficial": "assets/images/catalogos/eudora/89846.webp",
+      "volume": "2 ml",
+      "linha": "Kiss Me",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-brown",
+          "nome": "Brown",
+          "sku": "89846",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/89846.webp"
+        },
+        {
+          "id": "cor-red",
+          "nome": "Red",
+          "sku": "89848",
+          "disponivel": true
+        },
+        {
+          "id": "cor-pink",
+          "nome": "Pink",
+          "sku": "89849",
+          "disponivel": true
+        },
+        {
+          "id": "cor-peach",
+          "nome": "Peach",
+          "sku": "89845",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p081-08",
+      "nome": "Batom Líquido Matte Tint Forever",
+      "descricao": "Batom líquido com acabamento matte.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Batom líquido",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        81
+      ],
+      "ordem": 362,
+      "imagemOficial": "assets/images/catalogos/eudora/87436.webp",
+      "volume": "4 ml",
+      "linha": "Eudora Make",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-vermelho-radiante",
+          "nome": "Vermelho Radiante",
+          "sku": "87435",
+          "disponivel": true
+        },
+        {
+          "id": "cor-bordo-intenso",
+          "nome": "Bordô Intenso",
+          "sku": "87444",
+          "disponivel": true
+        },
+        {
+          "id": "cor-nude-iconico",
+          "nome": "Nude Icônico",
+          "sku": "87437",
+          "disponivel": true
+        },
+        {
+          "id": "cor-vinho-sublime",
+          "nome": "Vinho Sublime",
+          "sku": "87446",
+          "disponivel": true
+        },
+        {
+          "id": "cor-rose-vintage",
+          "nome": "Rosê Vintage",
+          "sku": "87436",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/87436.webp"
+        }
+      ]
+    },
+    {
+      "id": "p081-09",
+      "nome": "Lápis para Sobrancelhas",
+      "descricao": "Lápis para sobrancelhas com escova na tampa.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lápis para sobrancelhas",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        81
+      ],
+      "ordem": 363,
+      "imagemOficial": "assets/images/catalogos/eudora/84921.webp",
+      "peso": "1,1 g",
+      "linha": "Turbo",
+      "apresentacao": "Produto regular",
+      "seletor": "tom",
+      "variantes": [
+        {
+          "id": "tom-claro",
+          "nome": "Claro",
+          "sku": "84921",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/84921.webp"
+        },
+        {
+          "id": "tom-medio",
+          "nome": "Médio",
+          "sku": "84922",
+          "disponivel": true
+        },
+        {
+          "id": "tom-escuro",
+          "nome": "Escuro",
+          "sku": "90663",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p081-10",
+      "nome": "Lapiseira Retrátil para Sobrancelhas",
+      "descricao": "Lapiseira retrátil com escova para esfumar as sobrancelhas.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lapiseira para sobrancelhas",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        81
+      ],
+      "ordem": 364,
+      "imagemOficial": "assets/images/catalogos/eudora/P081-10.webp",
+      "peso": "0,35 g",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "seletor": "tom",
+      "variantes": [
+        {
+          "id": "tom-claro",
+          "nome": "Claro",
+          "sku": "57021",
+          "disponivel": true
+        },
+        {
+          "id": "tom-escuro",
+          "nome": "Escuro",
+          "sku": "57023",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p082-11",
+      "nome": "Lápis Kajal com Esfumador",
+      "descricao": "Lápis kajal para olhos com ponta para esfumar.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lápis para olhos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        82,
+        111
+      ],
+      "ordem": 365,
+      "imagemOficial": "assets/images/catalogos/eudora/70878.webp",
+      "peso": "1,1 g",
+      "linha": "Eudora Glam",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-preto-absoluto",
+          "nome": "Preto Absoluto",
+          "sku": "70878",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/70878.webp"
+        },
+        {
+          "id": "cor-marrom-intenso",
+          "nome": "Marrom Intenso",
+          "sku": "70877",
+          "disponivel": true
+        }
+      ]
+    },
+    {
+      "id": "p082-12",
+      "nome": "Lápis Retrátil Turbo",
+      "descricao": "Lápis retrátil para os olhos nas cores preto e marrom.",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tipo": "Lápis para olhos",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        82
+      ],
+      "ordem": 366,
+      "imagemOficial": "assets/images/catalogos/eudora/84926.webp",
+      "peso": "3,5 g",
+      "linha": "Turbo",
+      "apresentacao": "Produto regular",
+      "seletor": "cor",
+      "variantes": [
+        {
+          "id": "cor-preto",
+          "nome": "Preto",
+          "sku": "84926",
+          "disponivel": true,
+          "imagemOficial": "assets/images/catalogos/eudora/84926.webp"
+        },
+        {
+          "id": "cor-marrom",
+          "nome": "Marrom",
+          "sku": "84928",
+          "disponivel": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "versao": 2,
+  "ativo": true,
+  "produtos": [
+    {
+      "id": "produto-86893",
+      "nome": "Kit Siàge Hair-Plastia",
+      "descricao": "Kit com três miniaturas para fios ásperos e porosos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Kit",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        33
+      ],
+      "ordem": 380,
+      "imagemOficial": "assets/images/catalogos/eudora/86893.webp",
+      "sku": "86893",
+      "linha": "Siàge Hair-Plastia",
+      "apresentacao": "Kit",
+      "volume": "Shampoo 50 ml + condicionador 50 ml + máscara 50 ml"
+    },
+    {
+      "id": "produto-52216",
+      "nome": "Promopack Siàge Men Combate à Caspa",
+      "descricao": "Duas unidades do shampoo Siàge Men Combate à Caspa.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Kit",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 381,
+      "imagemOficial": "assets/images/catalogos/eudora/52216.webp",
+      "sku": "52216",
+      "linha": "Siàge Men",
+      "apresentacao": "Promopack",
+      "volume": "2 shampoos de 250 ml cada"
+    },
+    {
+      "id": "produto-59565",
+      "nome": "Promopack Siàge Men Cachos e Crespos",
+      "descricao": "Dupla para cabelos ondulados, cacheados e crespos.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Kit",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        40
+      ],
+      "ordem": 382,
+      "imagemOficial": "assets/images/catalogos/eudora/59565.webp",
+      "sku": "59565",
+      "linha": "Siàge Men Cachos e Crespos",
+      "apresentacao": "Promopack",
+      "volume": "Shampoo 250 ml + condicionador 200 ml"
+    },
+    {
+      "id": "produto-90924",
+      "nome": "Promopack Siàge Barba e Cabelo Men",
+      "descricao": "Conjunto Siàge Men para cabelo e barba.",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tipo": "Kit",
+      "ativo": true,
+      "ciclo": "C16",
+      "paginas": [
+        41
+      ],
+      "ordem": 383,
+      "imagemOficial": "assets/images/catalogos/eudora/90924.webp",
+      "sku": "90924",
+      "linha": "Siàge Men",
+      "apresentacao": "Promopack",
+      "volume": "Shampoo Cabelo e Barba 250 ml + condicionador Hidratação Intensa 200 ml"
+    }
+  ]
+}
