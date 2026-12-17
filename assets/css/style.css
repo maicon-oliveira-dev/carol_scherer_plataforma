@@ -1484,9 +1484,6 @@ input {
   object-fit: cover;
   object-position: center;
 }
-.brands-page .brands-grid .card:nth-child(8) .brand-card-image img {
-  object-fit: contain;
-}
 .brands-page .brands-grid .card > .eyebrow {
   margin: 20px 24px 0;
 }
@@ -1598,9 +1595,6 @@ input {
     object-position: center;
     filter: drop-shadow(0 5px 8px rgba(83, 55, 50, 0.08));
   }
-  .brands-page .brands-grid .card:nth-child(8) .brand-card-image img {
-    object-fit: contain;
-  }
   .brands-page .brands-grid .card > .eyebrow {
     margin: 14px 14px 0;
     font-size: 9px;
@@ -1622,11 +1616,6 @@ input {
     background: #fffdfb;
     font-size: 12px;
     box-shadow: 0 5px 12px rgba(83, 55, 50, 0.09);
-  }
-  .brands-page .brand-text-mark {
-    padding: 0;
-    font-size: 25px;
-    line-height: 1.1;
   }
 }
 
@@ -1869,16 +1858,6 @@ html[data-theme="light"] body > header {
   .favorite-card[data-brand="Jequiti"] .favorite-body {
     min-height: 0;
   }
-}
-.brand-text-mark {
-  display: grid;
-  place-items: center;
-  height: 100%;
-  color: #603e43;
-  font:
-    28px "Playfair Display",
-    serif;
-  text-align: center;
 }
 
 /* Navegação expandida no cabeçalho */
@@ -3390,7 +3369,6 @@ body > header {
 h1,
 h2,
 h3,
-.brand-text-mark,
 .site-footer-name {
   color: var(--color-text);
 }
